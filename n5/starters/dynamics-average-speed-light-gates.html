@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Average speed and light gates · N5 · Sloss Physics</title>
+  <meta name="description" content="National 5 Physics starter (Dynamics): average speed with d = v̄t, changing km and minutes first, what the timer measures with two light gates, finding a distance, then extra questions including activity and half-life.">
+  <link rel="stylesheet" href="../../assets/css/main.css">
+  <link rel="stylesheet" href="../../assets/css/starter.css">
+  <script src="../../assets/js/starter.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../../index.html"><svg viewBox="0 0 34 22" aria-hidden="true"><path d="M2 11Q9.5-3 17 11T32 11" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Sloss<span>Physics</span></a>
+      <nav class="level-nav" aria-label="Levels">
+        <ul>
+          <li><a data-level="bge" href="../../bge/index.html">BGE</a></li>
+          <li><a data-level="n4" href="../../n4/index.html">N4</a></li>
+          <li><a data-level="n5" href="../index.html" aria-current="true">N5</a></li>
+          <li><a data-level="higher" href="../../higher/index.html">Higher</a></li>
+          <li><a data-level="ah" href="../../ah/index.html">AH</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap starter" data-level="n5">
+    <ol class="crumbs">
+      <li><a href="../../index.html">All levels</a></li>
+      <li><a href="../index.html">National 5 Physics</a></li>
+      <li><a href="index.html">Starters</a></li>
+      <li>Dynamics</li>
+    </ol>
+
+    <p class="spec-ref">N5 · Dynamics · Vectors and scalars</p>
+    <h1>Average speed and light gates</h1>
+    <div class="lisc">
+      <p><strong>LI:</strong> I am recalling how to use d = v̄t and what a light gate timer measures.</p>
+      <p><strong>SC:</strong> I can calculate an average speed · I can change km and minutes first · I can find a distance or a time · I can set out my working in my jotter.</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="timer" data-timer>
+        <select aria-label="Timer length">
+          <option value="5">5 min</option>
+          <option value="7" selected>7 min</option>
+          <option value="10">10 min</option>
+        </select>
+        <output class="timer-display">7:00</output>
+        <button type="button" class="tool" data-timer-toggle>Start</button>
+      </div>
+      <button type="button" class="tool" data-reset>Reset</button>
+    </div>
+
+      <div class="q q-input" data-answer="8">
+        <p class="q-prompt"><span class="q-num">1.</span>A cyclist travels 240 m in 30 s. Calculate her average speed.</p>
+        <div class="answer-row">
+          <label class="answer-label" for="sp-cyclist">v̄ =</label>
+          <input class="answer" id="sp-cyclist" type="text" inputmode="decimal" autocomplete="off">
+          <span class="answer-unit">m/s</span>
+          <button type="button" class="tool q-check">Check</button>
+        </div>
+        <p class="mistake" data-value="7200">You've multiplied. Rearrange d = v̄t to get v̄ on its own.</p>
+        <p class="mistake" data-value="0.125">You've divided the wrong way up: time ÷ distance. Average speed is distance ÷ time.</p>
+        <details class="hint"><summary>Hint</summary><p>Write d = v̄t in your jotter. Which two of d, v̄ and t does the question give you?</p><details class="hint"><summary>Another hint</summary><p>d = 240 m and t = 30 s. Put them in: 240 = v̄ × 30.</p></details></details>
+        <div class="q-explain">
+          <ul class="working">
+            <li>d = v̄t</li>
+            <li>240 = v̄ × 30</li>
+            <li>v̄ = 8.0 m/s</li>
+          </ul>
+        </div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-input" data-answer="20">
+        <p class="q-prompt"><span class="q-num">2.</span>A bus travels 6 km in 5 minutes. Calculate its average speed in m/s.</p>
+        <div class="answer-row">
+          <label class="answer-label" for="sp-bus">v̄ =</label>
+          <input class="answer" id="sp-bus" type="text" inputmode="decimal" autocomplete="off">
+          <span class="answer-unit">m/s</span>
+          <button type="button" class="tool q-check">Check</button>
+        </div>
+        <p class="mistake" data-value="1.2">That's 6 ÷ 5: the units haven't been changed. Change km into m and minutes into s first.</p>
+        <p class="mistake" data-value="1200">You've changed the km into m, but not the minutes into seconds.</p>
+        <p class="mistake" data-value="0.02">You've changed the minutes into seconds, but not the km into m.</p>
+        <p class="mistake" data-value="0.05">You've divided the wrong way up: time ÷ distance. Average speed is distance ÷ time.</p>
+        <p class="mistake" data-value="1800000">You've multiplied. Rearrange d = v̄t to get v̄ on its own.</p>
+        <details class="hint"><summary>Hint</summary><p>Change the units before you use d = v̄t. How many metres in 1 km? How many seconds in 1 minute?</p><details class="hint"><summary>Another hint</summary><p>d = 6 × 10³ m and t = 5 × 60 = 300 s.</p><details class="hint"><summary>Another hint</summary><p>Now put them in: 6 × 10³ = v̄ × 300.</p></details></details></details>
+        <div class="q-explain">
+          <p>d = 6 × 10³ m &nbsp;&nbsp; t = 5 × 60 = 300 s</p>
+          <ul class="working">
+            <li>d = v̄t</li>
+            <li>6 × 10³ = v̄ × 300</li>
+            <li>v̄ = 20 m/s</li>
+          </ul>
+        </div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-mcq">
+        <p class="q-prompt"><span class="q-num">3.</span>A trolley rolls down a ramp through two light gates. What does the timer measure?</p>
+        <div class="options">
+          <button type="button" class="option" data-feedback="The timer doesn't start at the top of the ramp. What starts it?">The time for the trolley to roll down the whole ramp</button>
+          <button type="button" class="option" data-correct>The time for the trolley to go from the first gate to the second gate</button>
+          <button type="button" class="option" data-feedback="A timer measures a time, not a speed. We work out the speed afterwards with d = v̄t.">The speed of the trolley</button>
+          <button type="button" class="option" data-feedback="With two gates, the timer keeps going after the first one. What stops it?">The time for the trolley to pass through the first gate</button>
+        </div>
+        <div class="q-explain">The timer <strong>starts</strong> when the trolley breaks the beam at the first gate and <strong>stops</strong> when it breaks the beam at the second gate. So it measures the time to go between the gates.</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-input" data-answer="1.5">
+        <p class="q-prompt"><span class="q-num">4.</span>A trolley rolls at 0.60 m/s for 2.5 s. Calculate how far it goes.</p>
+        <div class="answer-row">
+          <label class="answer-label" for="sp-trolley">d =</label>
+          <input class="answer" id="sp-trolley" type="text" inputmode="decimal" autocomplete="off">
+          <span class="answer-unit">m</span>
+          <button type="button" class="tool q-check">Check</button>
+        </div>
+        <p class="mistake" data-value="0.24">You've divided. d = v̄t means multiply the speed by the time.</p>
+        <p class="mistake" data-value="4.17">You've divided the time by the speed. d = v̄t means multiply the speed by the time.</p>
+        <details class="hint"><summary>Hint</summary><p>This time you are finding d. Write d = v̄t and put in v̄ and t.</p></details>
+        <div class="q-explain">
+          <ul class="working">
+            <li>d = v̄t</li>
+            <li>d = 0.60 × 2.5</li>
+            <li>d = 1.5 m</li>
+          </ul>
+        </div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <h2 class="q-section">Finished? Keep going</h2>
+
+      <div class="q q-input" data-answer="80">
+        <p class="q-prompt"><span class="q-num">5.</span>A runner runs 400 m at an average speed of 5.0 m/s. Calculate how long this takes.</p>
+        <div class="answer-row">
+          <label class="answer-label" for="sp-runner">t =</label>
+          <input class="answer" id="sp-runner" type="text" inputmode="decimal" autocomplete="off">
+          <span class="answer-unit">s</span>
+          <button type="button" class="tool q-check">Check</button>
+        </div>
+        <p class="mistake" data-value="2000">You've multiplied. Rearrange d = v̄t to get t on its own.</p>
+        <p class="mistake" data-value="0.0125">You've divided the wrong way up. Put the numbers into d = v̄t first: 400 = 5.0 × t.</p>
+        <details class="hint"><summary>Hint</summary><p>Write d = v̄t and put in the numbers you know: 400 = 5.0 × t.</p></details>
+        <div class="q-explain">
+          <ul class="working">
+            <li>d = v̄t</li>
+            <li>400 = 5.0 × t</li>
+            <li>t = 80 s</li>
+          </ul>
+        </div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-input" data-answer="2">
+        <p class="q-prompt"><span class="q-num">6.</span>Two light gates are 0.60 m apart. A trolley is timed three times between them: 0.31 s, 0.29 s and 0.30 s. Calculate its average speed.</p>
+        <div class="answer-row">
+          <label class="answer-label" for="sp-gates">v̄ =</label>
+          <input class="answer" id="sp-gates" type="text" inputmode="decimal" autocomplete="off">
+          <span class="answer-unit">m/s</span>
+          <button type="button" class="tool q-check">Check</button>
+        </div>
+        <p class="mistake" data-value="0.667">You've used all three times added together. Divide that total by 3 to get the average time first.</p>
+        <p class="mistake" data-value="0.857">You've divided only the last time by 3. Add all three times first, then divide by 3.</p>
+        <p class="mistake" data-value="1.94">That uses only the first time. Find the average of all three times first.</p>
+        <p class="mistake" data-value="0.18">You've multiplied. Rearrange d = v̄t to get v̄ on its own.</p>
+        <details class="hint"><summary>Hint</summary><p>Find the average time first: add the three times, then divide by 3.</p><details class="hint"><summary>Another hint</summary><p>Average time = (0.31 + 0.29 + 0.30) ÷ 3 = 0.30 s. Now use d = v̄t with d = 0.60 m.</p></details></details>
+        <div class="q-explain">
+          <p>Average time = (0.31 + 0.29 + 0.30) ÷ 3 = 0.30 s</p>
+          <ul class="working">
+            <li>d = v̄t</li>
+            <li>0.60 = v̄ × 0.30</li>
+            <li>v̄ = 2.0 m/s</li>
+          </ul>
+        </div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-input" data-answer="1.5">
+        <p class="q-prompt"><span class="q-num">7.</span>Two light gates are 45 cm apart. A trolley takes 0.30 s to go from one gate to the other. Calculate its average speed in m/s.</p>
+        <div class="answer-row">
+          <label class="answer-label" for="sp-cm">v̄ =</label>
+          <input class="answer" id="sp-cm" type="text" inputmode="decimal" autocomplete="off">
+          <span class="answer-unit">m/s</span>
+          <button type="button" class="tool q-check">Check</button>
+        </div>
+        <p class="mistake" data-value="150">You've used 45 cm as it is. Change cm into m first.</p>
+        <p class="mistake" data-value="0.135">You've multiplied. Rearrange d = v̄t to get v̄ on its own.</p>
+        <p class="mistake" data-value="15">Check the power of ten: centi means × 10⁻², so 45 cm = 45 × 10⁻² m.</p>
+        <details class="hint"><summary>Hint</summary><p>Centi means × 10⁻². What is 45 cm in metres?</p></details>
+        <div class="q-explain">
+          <p>d = 45 × 10⁻² m = 0.45 m</p>
+          <ul class="working">
+            <li>d = v̄t</li>
+            <li>0.45 = v̄ × 0.30</li>
+            <li>v̄ = 1.5 m/s</li>
+          </ul>
+        </div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-input" data-answer="30">
+        <p class="q-prompt"><span class="q-num">8.</span>A radioactive source has 3600 decays in 2 minutes. Calculate its activity.</p>
+        <div class="answer-row">
+          <label class="answer-label" for="sp-activity">A =</label>
+          <input class="answer" id="sp-activity" type="text" inputmode="decimal" autocomplete="off">
+          <span class="answer-unit">Bq</span>
+          <button type="button" class="tool q-check">Check</button>
+        </div>
+        <p class="mistake" data-value="1800">You haven't changed the minutes into seconds. Activity is decays per second.</p>
+        <p class="mistake" data-value="432000">You've multiplied. A = N/t means divide the number of decays by the time.</p>
+        <p class="mistake" data-value="0.0333">You've divided the wrong way up: time ÷ decays. Activity is decays ÷ time.</p>
+        <details class="hint"><summary>Hint</summary><p>Use A = N/t, with the time in seconds.</p><details class="hint"><summary>Another hint</summary><p>t = 2 × 60 = 120 s. Now A = 3600 ÷ 120.</p></details></details>
+        <div class="q-explain">
+          <p>t = 2 × 60 = 120 s</p>
+          <ul class="working">
+            <li>A = N/t</li>
+            <li>A = 3600 ÷ 120</li>
+            <li>A = 30 Bq</li>
+          </ul>
+        </div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-input" data-answer="100">
+        <p class="q-prompt"><span class="q-num">9.</span>Iodine-131 has a half-life of 8 days. A sample has an activity of 800 Bq. Calculate its activity after 24 days.</p>
+        <div class="answer-row">
+          <label class="answer-label" for="sp-halflife">Activity =</label>
+          <input class="answer" id="sp-halflife" type="text" inputmode="decimal" autocomplete="off">
+          <span class="answer-unit">Bq</span>
+          <button type="button" class="tool q-check">Check</button>
+        </div>
+        <p class="mistake" data-value="266.7">You've divided by 3. The activity halves three times: halve it, halve the answer, then halve again.</p>
+        <p class="mistake" data-value="400">That's the activity after one half-life. How many half-lives are there in 24 days?</p>
+        <p class="mistake" data-value="200">That's the activity after two half-lives. How many lots of 8 days fit into 24 days?</p>
+        <p class="mistake" data-value="50">That's four halvings. How many lots of 8 days fit into 24 days?</p>
+        <p class="mistake" data-value="33.3">You've divided the activity by the time. Work out the number of half-lives first, then halve that many times.</p>
+        <details class="hint"><summary>Hint</summary><p>Start with the number of half-lives. How many lots of 8 days fit into 24 days?</p><details class="hint"><summary>Another hint</summary><p>24 ÷ 8 = 3 half-lives. Write 800 Bq and draw three arrows after it, halving at each one.</p></details></details>
+        <div class="q-explain">
+          <p>Number of half-lives = 24 ÷ 8 = 3</p>
+          <ul class="working">
+            <li>800 Bq → 400 Bq → 200 Bq → 100 Bq</li>
+            <li>Activity after 24 days = 100 Bq</li>
+          </ul>
+        </div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-input q-challenge" data-answer="6.67">
+        <p class="q-prompt"><span class="q-tag">Challenge</span><span class="q-num">10.</span>A cyclist rides 3.0 km at 5.0 m/s, then another 3.0 km at 10 m/s. Calculate her average speed for the whole 6.0 km.</p>
+        <div class="answer-row">
+          <label class="answer-label" for="sp-challenge">v̄ =</label>
+          <input class="answer" id="sp-challenge" type="text" inputmode="decimal" autocomplete="off">
+          <span class="answer-unit">m/s</span>
+          <button type="button" class="tool q-check">Check</button>
+        </div>
+        <p class="mistake" data-value="7.5">That's the average of the two speeds. She spends longer riding at 5.0 m/s, so find the time for each part first.</p>
+        <p class="mistake" data-value="0.00667">Check the units: change the km into m before you divide.</p>
+        <details class="hint"><summary>Hint</summary><p>Average speed is total distance ÷ total time. Find the time for each part first.</p><details class="hint"><summary>Another hint</summary><p>First part: 3.0 × 10³ = 5.0 × t, so t = 600 s. Second part: 3.0 × 10³ = 10 × t, so t = 300 s.</p><details class="hint"><summary>Another hint</summary><p>Total distance = 6.0 × 10³ m. Total time = 600 + 300 = 900 s.</p></details></details></details>
+        <div class="q-explain">
+          <p>Time for the first part = 3.0 × 10³ ÷ 5.0 = 600 s. Time for the second part = 3.0 × 10³ ÷ 10 = 300 s. Total time = 900 s.</p>
+          <ul class="working">
+            <li>d = v̄t</li>
+            <li>6.0 × 10³ = v̄ × 900</li>
+            <li>v̄ = 6.7 m/s</li>
+          </ul>
+          <p>It is less than 7.5 m/s because she spends twice as long at the slower speed.</p>
+        </div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">Free for teachers to use. No logins, no tracking.</div>
+  </footer>
+</body>
+</html>

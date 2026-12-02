@@ -102,10 +102,12 @@
         <div class="q-feedback" aria-live="polite"></div>
       </div>
 
-      <div class="q q-input" data-qid="bej8a" data-answer="3.0">
-        <p class="q-prompt"><span class="q-num">3.</span>The battery supplies 12 V. Voltmeter P reads 5.0 V across the lamp and voltmeter Q reads 4.0 V across the motor. What does voltmeter R read across the resistor?</p>
+      <div class="q q-input" data-qid="bej8a" data-answer="3.0" data-v-answer="R"
+        data-vary="S = 6 | 9 | 12; P = 1.0..8.0 by 0.5; Q = 1.0..8.0 by 0.5; R = S - P - Q;
+          keep R >= 1 && P != Q && R != P && R != Q && R != S / 3 && R != abs(P - Q) && R != P + Q && S / 3 != abs(P - Q) && S / 3 != P + Q">
+        <p class="q-prompt"><span class="q-num">3.</span>The battery supplies <span data-v="S">12</span> V. Voltmeter P reads <span data-v="P">5.0</span> V across the lamp and voltmeter Q reads <span data-v="Q">4.0</span> V across the motor. What does voltmeter R read across the resistor?</p>
         <figure class="figure">
-          <svg class="circuit" viewBox="0 0 400 220" role="img" aria-label="A 12 volt battery with a lamp, a motor and a resistor in series. Voltmeter P is across the lamp, Q across the motor and R across the resistor.">
+          <svg class="circuit" viewBox="0 0 400 220" role="img" aria-label="A 12 volt battery with a lamp, a motor and a resistor in series. Voltmeter P is across the lamp, Q across the motor and R across the resistor." data-vt-aria-label="{S|A} volt battery with a lamp, a motor and a resistor in series. Voltmeter P is across the lamp, Q across the motor and R across the resistor.">
             <path class="wire" d="M170 190H20V100H50M110 100H170M230 100H290M350 100H380V190H230M35 100V45H50M110 45H130V100M150 100V45H170M230 45H250V100M270 100V45H290M350 45H365V100"/>
             <use href="#sym-lamp" x="50" y="80" width="60" height="40"/>
             <use href="#sym-motor" x="170" y="80" width="60" height="40"/>
@@ -123,7 +125,7 @@
             <text class="label" x="80" y="18" text-anchor="middle">P</text>
             <text class="label" x="200" y="18" text-anchor="middle">Q</text>
             <text class="label" x="320" y="18" text-anchor="middle">R</text>
-            <text class="label" x="200" y="164" text-anchor="middle">12 V</text>
+            <text class="label" x="200" y="164" text-anchor="middle"><tspan data-v="S">12</tspan> V</text>
           </svg>
         </figure>
         <div class="answer-row">
@@ -132,18 +134,19 @@
           <span class="answer-unit">V</span>
           <button type="button" class="tool q-check">Check</button>
         </div>
-        <p class="mistake" data-value="12">That’s the battery voltage. In series it is <strong>shared</strong> between the three components.</p>
-        <p class="mistake" data-value="9">That’s P and Q added together. How much of the 12 V is left for the resistor?</p>
-        <p class="mistake" data-value="21">The voltages across the components add up to 12 V, so R must be less than 12 V.</p>
-        <p class="mistake" data-value="4">The three components are different, so they don’t share the 12 V equally. Use P and Q.</p>
-        <p class="mistake" data-value="1">R isn’t the difference between P and Q. All three voltages add up to the battery voltage.</p>
+        <p class="mistake" data-value="12" data-v-value="S">That’s the battery voltage. In series it is <strong>shared</strong> between the three components.</p>
+        <p class="mistake" data-value="9" data-v-value="P + Q">That’s P and Q added together. How much of the <span data-v="S">12</span> V is left for the resistor?</p>
+        <p class="mistake" data-value="21" data-v-value="S + P + Q">The voltages across the components add up to <span data-v="S">12</span> V, so R must be less than <span data-v="S">12</span> V.</p>
+        <p class="mistake" data-value="4" data-v-value="S / 3">The three components are different, so they don’t share the <span data-v="S">12</span> V equally. Use P and Q.</p>
+        <p class="mistake" data-value="1" data-v-value="abs(P - Q)">R isn’t the difference between P and Q. All three voltages add up to the battery voltage.</p>
         <details class="hint"><summary>Hint</summary><p>In a series circuit, what must P, Q and R add up to?</p></details>
-        <div class="q-explain">In series the voltages <strong>add up</strong> to the supply: 5.0 V + 4.0 V + R = 12 V, so R = 12 − 9.0 = <strong>3.0 V</strong>.</div>
+        <div class="q-explain">In series the voltages <strong>add up</strong> to the supply: <span data-v="P">5.0</span> V + <span data-v="Q">4.0</span> V + R = <span data-v="S">12</span> V, so R = <span data-v="S">12</span> − <span data-v="P + Q|1dp">9.0</span> = <strong><span data-v="R|1dp">3.0</span> V</strong>.</div>
         <div class="q-feedback" aria-live="polite"></div>
       </div>
 
-      <div class="q q-input" data-qid="be9gp" data-answer="0.50">
-        <p class="q-prompt"><span class="q-num">4.</span>The two lamps are different. Ammeter Z, next to the cell, reads 0.90 A. Ammeter X reads 0.40 A. What does ammeter Y read?</p>
+      <div class="q q-input" data-qid="be9gp" data-answer="0.50" data-v-answer="Y"
+        data-vary="Z = 0.40..1.20 by 0.10; X = 0.10..1.00 by 0.10; Y = round(Z - X, 2); keep Y >= 0.1 && Y != X">
+        <p class="q-prompt"><span class="q-num">4.</span>The two lamps are different. Ammeter Z, next to the cell, reads <span data-v="Z">0.90</span> A. Ammeter X reads <span data-v="X">0.40</span> A. What does ammeter Y read?</p>
         <figure class="figure">
           <svg class="circuit" viewBox="0 0 380 220" role="img" aria-label="Two lamps on separate parallel branches. Ammeter X is on the top branch, ammeter Y on the bottom branch, and ammeter Z next to the cell.">
             <path class="wire" d="M30 40V180H90M150 180H210M270 180H350V40H270M210 40H150M90 40H30M30 110H90M150 110H210M270 110H350"/>
@@ -166,12 +169,12 @@
           <span class="answer-unit">A</span>
           <button type="button" class="tool q-check">Check</button>
         </div>
-        <p class="mistake" data-value="0.9">The current is only the same everywhere in a <strong>series</strong> circuit. Here the current from the cell splits between two branches.</p>
-        <p class="mistake" data-value="1.3">The branch currents add up to Z, so Y must be less than 0.90 A.</p>
-        <p class="mistake" data-value="0.45">The lamps are different, so the current doesn’t split equally. Use X’s reading.</p>
-        <p class="mistake" data-value="0.4">The lamps are different, so the two branches don’t carry the same current.</p>
+        <p class="mistake" data-value="0.9" data-v-value="Z">The current is only the same everywhere in a <strong>series</strong> circuit. Here the current from the cell splits between two branches.</p>
+        <p class="mistake" data-value="1.3" data-v-value="Z + X">The branch currents add up to Z, so Y must be less than <span data-v="Z">0.90</span> A.</p>
+        <p class="mistake" data-value="0.45" data-v-value="Z / 2">The lamps are different, so the current doesn’t split equally. Use X’s reading.</p>
+        <p class="mistake" data-value="0.4" data-v-value="X">The lamps are different, so the two branches don’t carry the same current.</p>
         <details class="hint"><summary>Hint</summary><p>The current from the cell splits between the two branches. What do X and Y add up to?</p></details>
-        <div class="q-explain">In parallel the branch currents <strong>add up</strong> to the current from the cell: 0.40 A + Y = 0.90 A, so Y = <strong>0.50 A</strong>.</div>
+        <div class="q-explain">In parallel the branch currents <strong>add up</strong> to the current from the cell: <span data-v="X">0.40</span> A + Y = <span data-v="Z">0.90</span> A, so Y = <strong><span data-v="Y|2dp">0.50</span> A</strong>.</div>
         <div class="q-feedback" aria-live="polite"></div>
       </div>
 
@@ -223,8 +226,9 @@
         <div class="q-feedback" aria-live="polite"></div>
       </div>
 
-      <div class="q q-input q-challenge" data-qid="bp631" data-answer="0.40">
-        <p class="q-prompt"><span class="q-tag">Challenge</span><span class="q-num">8.</span>All three lamps are identical. Ammeter Z, next to the battery, reads 0.60 A. Ammeter Y, on the branch with two lamps, reads 0.20 A. What is the current through the top lamp?</p>
+      <div class="q q-input q-challenge" data-qid="bp631" data-answer="0.40" data-v-answer="I"
+        data-vary="Y = 0.10..0.40 by 0.05; Z = round(3 * Y, 2); I = round(2 * Y, 2)">
+        <p class="q-prompt"><span class="q-tag">Challenge</span><span class="q-num">8.</span>All three lamps are identical. Ammeter Z, next to the battery, reads <span data-v="Z|2dp">0.60</span> A. Ammeter Y, on the branch with two lamps, reads <span data-v="Y">0.20</span> A. What is the current through the top lamp?</p>
         <figure class="figure">
           <svg class="circuit" viewBox="0 0 380 250" role="img" aria-label="A battery and ammeter Z in the main loop. The top branch has one lamp. The middle branch has ammeter Y and two lamps in series.">
             <path class="wire" d="M30 40H160M220 40H350M30 120H60M120 120H160M220 120H260M320 120H350M30 40V210H100M160 210H220M280 210H350V40"/>
@@ -246,13 +250,13 @@
           <span class="answer-unit">A</span>
           <button type="button" class="tool q-check">Check</button>
         </div>
-        <p class="mistake" data-value="0.6">That’s the current from the battery. It splits between the two branches.</p>
-        <p class="mistake" data-value="0.8">The branch currents add up to Z, so the top lamp’s current must be less than 0.60 A.</p>
-        <p class="mistake" data-value="0.3">The branches are different (one lamp and two lamps), so the current doesn’t split equally. Use Y’s reading.</p>
-        <p class="mistake" data-value="0.2">The top branch has only one lamp, so it doesn’t carry the same current as the branch with two lamps.</p>
-        <p class="mistake" data-value="0.1">The two lamps in Y’s branch are in series, so they each carry Y’s current. The question asks about the top lamp.</p>
+        <p class="mistake" data-value="0.6" data-v-value="Z">That’s the current from the battery. It splits between the two branches.</p>
+        <p class="mistake" data-value="0.8" data-v-value="Z + Y">The branch currents add up to Z, so the top lamp’s current must be less than <span data-v="Z|2dp">0.60</span> A.</p>
+        <p class="mistake" data-value="0.3" data-v-value="Z / 2">The branches are different (one lamp and two lamps), so the current doesn’t split equally. Use Y’s reading.</p>
+        <p class="mistake" data-value="0.2" data-v-value="Y">The top branch has only one lamp, so it doesn’t carry the same current as the branch with two lamps.</p>
+        <p class="mistake" data-value="0.1" data-v-value="Y / 2">The two lamps in Y’s branch are in series, so they each carry Y’s current. The question asks about the top lamp.</p>
         <details class="hint"><summary>Hint</summary><p>The current from the battery splits between the two branches. What must the top branch and Y add up to?</p></details>
-        <div class="q-explain">The branch currents add up to Z: I + 0.20 A = 0.60 A, so I = <strong>0.40 A</strong>. The top branch has only one lamp, so it is easier for the current to flow there: it carries twice as much as the branch with two lamps.</div>
+        <div class="q-explain">The branch currents add up to Z: I + <span data-v="Y">0.20</span> A = <span data-v="Z|2dp">0.60</span> A, so I = <strong><span data-v="I|2dp">0.40</span> A</strong>. The top branch has only one lamp, so it is easier for the current to flow there: it carries twice as much as the branch with two lamps.</div>
         <div class="q-feedback" aria-live="polite"></div>
       </div>
   </main>

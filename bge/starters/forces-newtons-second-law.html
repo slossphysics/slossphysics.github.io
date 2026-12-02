@@ -86,22 +86,23 @@
         <div class="q-feedback" aria-live="polite"></div>
       </div>
 
-      <div class="q q-input" data-qid="bq734" data-answer="15">
-        <p class="q-prompt"><span class="q-num">3.</span>A 5 kg trolley accelerates at 3 m/s². Calculate the unbalanced force on the trolley.</p>
+      <div class="q q-input" data-qid="bq734" data-answer="15" data-v-answer="m * a"
+        data-vary="m = 2..10; a = 2..6; keep m != a">
+        <p class="q-prompt"><span class="q-num">3.</span>A <span data-v="m">5</span> kg trolley accelerates at <span data-v="a">3</span> m/s². Calculate the unbalanced force on the trolley.</p>
         <div class="answer-row">
           <label class="answer-label" for="fma-trolley">F =</label>
           <input class="answer" id="fma-trolley" type="text" inputmode="decimal" autocomplete="off">
           <span class="answer-unit">N</span>
           <button type="button" class="tool q-check">Check</button>
         </div>
-        <p class="mistake" data-value="1.67">You've divided the mass by the acceleration. F = ma means mass <strong>times</strong> acceleration.</p>
-        <p class="mistake" data-value="0.6">You've divided the acceleration by the mass. F = ma means mass <strong>times</strong> acceleration.</p>
-        <p class="mistake" data-value="8">You've added. F = ma means mass <strong>times</strong> acceleration.</p>
+        <p class="mistake" data-value="1.67" data-v-value="m / a">You've divided the mass by the acceleration. F = ma means mass <strong>times</strong> acceleration.</p>
+        <p class="mistake" data-value="0.6" data-v-value="a / m">You've divided the acceleration by the mass. F = ma means mass <strong>times</strong> acceleration.</p>
+        <p class="mistake" data-value="8" data-v-value="m + a">You've added. F = ma means mass <strong>times</strong> acceleration.</p>
         <div class="q-explain">
           <ul class="working">
             <li>F = ma</li>
-            <li>F = 5 × 3</li>
-            <li>F = 15 N</li>
+            <li>F = <span data-v="m">5</span> × <span data-v="a">3</span></li>
+            <li>F = <span data-v="m * a|g">15</span> N</li>
           </ul>
         </div>
         <div class="q-feedback" aria-live="polite"></div>
@@ -158,22 +159,23 @@
         <div class="q-feedback" aria-live="polite"></div>
       </div>
 
-      <div class="q q-input" data-qid="b44m3" data-answer="4">
-        <p class="q-prompt"><span class="q-num">6.</span>A go-kart and its driver have a total mass of 50 kg. The unbalanced force on the go-kart is 200 N. Calculate its acceleration.</p>
+      <div class="q q-input" data-qid="b44m3" data-answer="4" data-v-answer="a"
+        data-vary="m = 50..150 by 10; a = 2..5; F = m * a">
+        <p class="q-prompt"><span class="q-num">6.</span>A go-kart and its driver have a total mass of <span data-v="m">50</span> kg. The unbalanced force on the go-kart is <span data-v="F|g">200</span> N. Calculate its acceleration.</p>
         <div class="answer-row">
           <label class="answer-label" for="fma-kart">a =</label>
           <input class="answer" id="fma-kart" type="text" inputmode="decimal" autocomplete="off">
           <span class="answer-unit">m/s²</span>
           <button type="button" class="tool q-check">Check</button>
         </div>
-        <p class="mistake" data-value="0.25">You've divided the mass by the force. Rearrange F = ma to get a on its own: a = F / m.</p>
-        <p class="mistake" data-value="10000">You've multiplied. That would be the force for an acceleration of 200 m/s². Rearrange F = ma to get a on its own.</p>
+        <p class="mistake" data-value="0.25" data-v-value="m / F">You've divided the mass by the force. Rearrange F = ma to get a on its own: a = F / m.</p>
+        <p class="mistake" data-value="10000" data-v-value="F * m">You've multiplied. That would be the force for an acceleration of <span data-v="F|g">200</span> m/s². Rearrange F = ma to get a on its own.</p>
         <details class="hint"><summary>Hint</summary><p>You know F and m. In <code>F = ma</code>, a is being multiplied by m. What do you do to both sides to get a on its own?</p></details>
         <div class="q-explain">
           <ul class="working">
             <li>F = ma</li>
-            <li>200 = 50 × a</li>
-            <li>a = 4 m/s²</li>
+            <li><span data-v="F|g">200</span> = <span data-v="m">50</span> × a</li>
+            <li>a = <span data-v="a">4</span> m/s²</li>
           </ul>
         </div>
         <div class="q-feedback" aria-live="polite"></div>
@@ -201,40 +203,43 @@
         <div class="q-feedback" aria-live="polite"></div>
       </div>
 
-      <div class="q q-input" data-qid="b9ggj" data-answer="300">
-        <p class="q-prompt"><span class="q-num">8.</span>An unbalanced force of 600 N gives a motorbike and its rider an acceleration of 2 m/s². Calculate the total mass of the motorbike and rider.</p>
+      <div class="q q-input" data-qid="b9ggj" data-answer="300" data-v-answer="m"
+        data-vary="m = 200..400 by 50; a = 2..5; F = m * a">
+        <p class="q-prompt"><span class="q-num">8.</span>An unbalanced force of <span data-v="F|g">600</span> N gives a motorbike and its rider an acceleration of <span data-v="a">2</span> m/s². Calculate the total mass of the motorbike and rider.</p>
         <div class="answer-row">
           <label class="answer-label" for="fma-mass">m =</label>
           <input class="answer" id="fma-mass" type="text" inputmode="decimal" autocomplete="off">
           <span class="answer-unit">kg</span>
           <button type="button" class="tool q-check">Check</button>
         </div>
-        <p class="mistake" data-value="1200">You've multiplied. Rearrange F = ma to get m on its own: m = F / a.</p>
-        <p class="mistake" data-value="0.00333">You've divided the acceleration by the force. Rearrange F = ma to get m on its own: m = F / a.</p>
+        <p class="mistake" data-value="1200" data-v-value="F * a">You've multiplied. Rearrange F = ma to get m on its own: m = F / a.</p>
+        <p class="mistake" data-value="0.00333" data-v-value="a / F">You've divided the acceleration by the force. Rearrange F = ma to get m on its own: m = F / a.</p>
         <details class="hint"><summary>Hint</summary><p>You know F and a. In <code>F = ma</code>, m is being multiplied by a. What do you do to both sides to get m on its own?</p></details>
         <div class="q-explain">
           <ul class="working">
             <li>F = ma</li>
-            <li>600 = m × 2</li>
-            <li>m = 300 kg</li>
+            <li><span data-v="F|g">600</span> = m × <span data-v="a">2</span></li>
+            <li>m = <span data-v="m">300</span> kg</li>
           </ul>
         </div>
         <div class="q-feedback" aria-live="polite"></div>
       </div>
 
-      <div class="q q-input q-challenge" data-qid="bli7e" data-answer="3">
-        <p class="q-prompt"><span class="q-tag">Challenge</span><span class="q-num">9.</span>An 800 kg car has a forward engine force of 3000 N. Friction and air resistance together are 600 N. Calculate the car's acceleration.</p>
+      <div class="q q-input q-challenge" data-qid="bli7e" data-answer="3" data-v-answer="a"
+        data-vary="art, m = An, 800 | A, 1000 | A, 1200 | A, 1500; a = 1..4; Fb = 200..1000 by 100; Fe = a * m + Fb;
+          keep Fe <= 5000 && Fb != a * m">
+        <p class="q-prompt"><span class="q-tag">Challenge</span><span class="q-num">9.</span><span data-v="art">An</span> <span data-v="m">800</span> kg car has a forward engine force of <span data-v="Fe|g">3000</span> N. Friction and air resistance together are <span data-v="Fb">600</span> N. Calculate the car's acceleration.</p>
         <figure class="figure">
-          <svg class="circuit" viewBox="0 0 340 150" role="img" aria-label="An 800 kilogram car on a road. A 3000 newton forward force acts to the right. A 600 newton backwards force acts to the left.">
+          <svg class="circuit" viewBox="0 0 340 150" role="img" aria-label="An 800 kilogram car on a road. A 3000 newton forward force acts to the right. A 600 newton backwards force acts to the left." data-vt-aria-label="{m|A} kilogram car on a road. {Fe|A} newton forward force acts to the right. {Fb|A} newton backwards force acts to the left.">
             <path class="wire" d="M20 134H320"/>
             <path d="M100 120V96H130L148 74H202L222 96H250V120Z" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
             <circle cx="125" cy="122" r="11" fill="currentColor" fill-opacity="0.35" stroke="currentColor" stroke-width="2"/>
             <circle cx="225" cy="122" r="11" fill="currentColor" fill-opacity="0.35" stroke="currentColor" stroke-width="2"/>
-            <text class="label" x="175" y="112" text-anchor="middle" style="font-size:15px">800 kg</text>
+            <text class="label" x="175" y="112" text-anchor="middle" style="font-size:15px"><tspan data-v="m">800</tspan> kg</text>
             <path class="wire" d="M250 104H308M100 104H82"/>
             <path d="M306 95L320 104L306 113ZM84 95L70 104L84 113Z" fill="currentColor"/>
-            <text class="label" x="285" y="88" text-anchor="middle">3000 N</text>
-            <text class="label" x="82" y="80" text-anchor="middle">600 N</text>
+            <text class="label" x="285" y="88" text-anchor="middle"><tspan data-v="Fe|g">3000</tspan> N</text>
+            <text class="label" x="82" y="80" text-anchor="middle"><tspan data-v="Fb">600</tspan> N</text>
           </svg>
         </figure>
         <div class="answer-row">
@@ -243,16 +248,16 @@
           <span class="answer-unit">m/s²</span>
           <button type="button" class="tool q-check">Check</button>
         </div>
-        <p class="mistake" data-value="3.75">You've used the engine force only. F in F = ma is the <strong>unbalanced</strong> force: take away the backwards force first.</p>
-        <p class="mistake" data-value="4.5">You've added the two forces. They act in opposite directions, so the unbalanced force is the difference.</p>
-        <p class="mistake" data-value="0.75">You've used only the backwards force. Find the unbalanced force first: forward force minus backwards force.</p>
+        <p class="mistake" data-value="3.75" data-v-value="Fe / m">You've used the engine force only. F in F = ma is the <strong>unbalanced</strong> force: take away the backwards force first.</p>
+        <p class="mistake" data-value="4.5" data-v-value="(Fe + Fb) / m">You've added the two forces. They act in opposite directions, so the unbalanced force is the difference.</p>
+        <p class="mistake" data-value="0.75" data-v-value="Fb / m">You've used only the backwards force. Find the unbalanced force first: forward force minus backwards force.</p>
         <details class="hint"><summary>Hint</summary><p>F in <code>F = ma</code> is the unbalanced force. Work that out from the two arrows first.</p></details>
         <div class="q-explain">
-          <p>Unbalanced force = 3000 − 600 = 2400 N.</p>
+          <p>Unbalanced force = <span data-v="Fe|g">3000</span> − <span data-v="Fb">600</span> = <span data-v="a * m|g">2400</span> N.</p>
           <ul class="working">
             <li>F = ma</li>
-            <li>2400 = 800 × a</li>
-            <li>a = 3 m/s²</li>
+            <li><span data-v="a * m|g">2400</span> = <span data-v="m">800</span> × a</li>
+            <li>a = <span data-v="a">3</span> m/s²</li>
           </ul>
         </div>
         <div class="q-feedback" aria-live="polite"></div>

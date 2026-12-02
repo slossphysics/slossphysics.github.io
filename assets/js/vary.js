@@ -30,6 +30,11 @@
 //                        anything else keeps the significant figures of the text written in the page
 //                        (a whole number there means at least 2 significant figures).
 //   data-v-NAME="expr"   sets the attribute data-NAME to the value (data-v-answer, data-v-value).
+//   data-vt-NAME="text"  sets the attribute NAME to the text with each {expr|fmt} filled in, for words
+//                        in attributes: data-vt-data-feedback="The dose is {D|2sf} mGy" next to
+//                        data-feedback="The dose is 2.0 mGy", or data-vt-aria-label on a diagram.
+//                        A plain name shows as its range or list writes it; give anything else a format
+//                        (without one it shows 2 significant figures).
 // A .mistake that comes out the same as the answer is removed, so it can't mark a right answer wrong.
 //
 // tools/check-vary.js checks every recipe: the page's own numbers must come out of it, and many
@@ -285,6 +290,13 @@
       return x;
     }
     if (typeof x !== 'number' || !isFinite(x)) throw new Error('"' + expr + '" is not a number');
+    if (fmt === 'a' || fmt === 'A') {
+      // "an 800 N force", "an 11 kg bag", "a 1500 kg car": by how the number is said
+      const s = typeof got.shown[expr] === 'string' ? got.shown[expr] : String(Number(x.toPrecision(10)));
+      const digits = s.replace(/\D.*$/, '');
+      const an = /^8/.test(digits) || (/^1[18]/.test(digits) && digits.length % 3 === 2);
+      return (fmt === 'A' ? (an ? 'An ' : 'A ') : (an ? 'an ' : 'a ')) + s;
+    }
     let m;
     if ((m = /^(\d+)sf$/.exec(fmt))) return showSf(x, Number(m[1]));
     if ((m = /^(\d+)dp$/.exec(fmt))) return fixed(x, Number(m[1]));
@@ -295,6 +307,11 @@
     if (typeof s === 'string') return s.replace(/^-/, '−');
     if (s) return fixed(x, s.dp);
     return showSf(x, writtenSf(written || ''));
+  }
+
+  // Text with {expr|fmt} in it, for data-vt-* (a plain name shows as written; give others a format)
+  function template(text, got) {
+    return text.replace(/\{([^{}]+)\}/g, (m, e) => show(e, got, ''));
   }
 
   // A value for an attribute: plain digits, so starter.js can read it
@@ -326,6 +343,8 @@
       [...el.attributes].forEach((a) => {
         if (a.name.indexOf('data-v-') === 0) {
           el.setAttribute('data-' + a.name.slice(7), raw(compile(a.value)(got.values)));
+        } else if (a.name.indexOf('data-vt-') === 0) {
+          el.setAttribute(a.name.slice(8), template(a.value, got));
         }
       });
     });
@@ -339,7 +358,7 @@
     return true;
   }
 
-  const api = { apply, key, parse, roll, run, show, raw, compile, writtenSf };
+  const api = { apply, key, parse, roll, run, show, raw, compile, writtenSf, template };
   if (typeof module === 'object' && module.exports) module.exports = api;
   else root.SlossVary = api;
 })(typeof window !== 'undefined' ? window : globalThis);

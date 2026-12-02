@@ -100,16 +100,17 @@
         <div class="q-feedback" aria-live="polite"></div>
       </div>
 
-      <div class="q q-input" data-qid="bcczn" data-answer="20">
+      <div class="q q-input" data-qid="bcczn" data-answer="20" data-v-answer="R - L"
+        data-vary="L = 10..50 by 5; R = 20..80 by 5; keep R - L >= 10">
         <p class="q-prompt"><span class="q-num">3.</span>Two forces act on a box, as shown. Calculate the size of the unbalanced force on the box.</p>
         <figure class="figure">
-          <svg class="circuit" viewBox="0 0 340 150" role="img" aria-label="A box on the floor. A 30 newton force pulls it to the left and a 50 newton force pulls it to the right.">
+          <svg class="circuit" viewBox="0 0 340 150" role="img" aria-label="A box on the floor. A 30 newton force pulls it to the left and a 50 newton force pulls it to the right." data-vt-aria-label="A box on the floor. {L|A} newton force pulls it to the left and {R|a} newton force pulls it to the right.">
             <path class="wire" d="M20 130H320"/>
             <rect x="130" y="70" width="80" height="60" rx="4" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="2.5"/>
             <path class="wire" d="M210 100H298M130 100H82"/>
             <path d="M296 91L310 100L296 109ZM84 91L70 100L84 109Z" fill="currentColor"/>
-            <text class="label" x="260" y="86" text-anchor="middle">50 N</text>
-            <text class="label" x="100" y="86" text-anchor="middle">30 N</text>
+            <text class="label" x="260" y="86" text-anchor="middle"><tspan data-v="R">50</tspan> N</text>
+            <text class="label" x="100" y="86" text-anchor="middle"><tspan data-v="L">30</tspan> N</text>
           </svg>
         </figure>
         <div class="answer-row">
@@ -118,9 +119,9 @@
           <span class="answer-unit">N</span>
           <button type="button" class="tool q-check">Check</button>
         </div>
-        <p class="mistake" data-value="80">You've added the forces. They act in opposite directions, so one cancels out part of the other.</p>
+        <p class="mistake" data-value="80" data-v-value="R + L">You've added the forces. They act in opposite directions, so one cancels out part of the other.</p>
         <details class="hint"><summary>Hint</summary><p>The forces point in opposite directions. How much bigger is one than the other?</p></details>
-        <div class="q-explain">The forces act in opposite directions, so take the smaller from the bigger: 50 − 30 = <strong>20 N to the right</strong>.</div>
+        <div class="q-explain">The forces act in opposite directions, so take the smaller from the bigger: <span data-v="R">50</span> − <span data-v="L">30</span> = <strong><span data-v="R - L|g">20</span> N to the right</strong>.</div>
         <div class="q-feedback" aria-live="polite"></div>
       </div>
 
@@ -199,17 +200,19 @@
         <div class="q-feedback" aria-live="polite"></div>
       </div>
 
-      <div class="q q-input" data-qid="bjzuh" data-answer="15">
+      <div class="q q-input" data-qid="bjzuh" data-answer="15" data-v-answer="A + B - F"
+        data-vary="A = 20..50 by 5; B = 15..45 by 5; F = 20..80 by 5;
+          keep A > B && F > A && A + B - F >= 5 && A - B != A + B - F">
         <p class="q-prompt"><span class="q-num">8.</span>Two pupils push a heavy crate to the right. Friction acts to the left. Calculate the size of the unbalanced force on the crate.</p>
         <figure class="figure">
-          <svg class="circuit" viewBox="0 0 340 150" role="img" aria-label="A crate on the floor. Two forces of 30 newtons and 25 newtons push it to the right. A friction force of 40 newtons acts to the left.">
+          <svg class="circuit" viewBox="0 0 340 150" role="img" aria-label="A crate on the floor. Two forces of 30 newtons and 25 newtons push it to the right. A friction force of 40 newtons acts to the left." data-vt-aria-label="A crate on the floor. Two forces of {A} newtons and {B} newtons push it to the right. A friction force of {F} newtons acts to the left.">
             <path class="wire" d="M20 130H320"/>
             <rect x="130" y="70" width="80" height="60" rx="4" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="2.5"/>
             <path class="wire" d="M210 86H258M210 114H248M130 100H62"/>
             <path d="M256 78L270 86L256 94ZM246 106L260 114L246 122ZM64 91L50 100L64 109Z" fill="currentColor"/>
-            <text class="label" x="276" y="92">30 N</text>
-            <text class="label" x="266" y="120">25 N</text>
-            <text class="label" x="90" y="86" text-anchor="middle">40 N</text>
+            <text class="label" x="276" y="92"><tspan data-v="A">30</tspan> N</text>
+            <text class="label" x="266" y="120"><tspan data-v="B">25</tspan> N</text>
+            <text class="label" x="90" y="86" text-anchor="middle"><tspan data-v="F">40</tspan> N</text>
             <text class="label" x="90" y="124" text-anchor="middle" style="font-size:14px">friction</text>
           </svg>
         </figure>
@@ -219,25 +222,26 @@
           <span class="answer-unit">N</span>
           <button type="button" class="tool q-check">Check</button>
         </div>
-        <p class="mistake" data-value="95">You've added all three forces. Friction acts the opposite way, so it should be taken away.</p>
-        <p class="mistake" data-value="55">That's the total push to the right. Friction acts the other way, so take it away.</p>
-        <p class="mistake" data-value="5">You've subtracted the two pushes. They both act to the right, so add them together first.</p>
+        <p class="mistake" data-value="95" data-v-value="A + B + F">You've added all three forces. Friction acts the opposite way, so it should be taken away.</p>
+        <p class="mistake" data-value="55" data-v-value="A + B">That's the total push to the right. Friction acts the other way, so take it away.</p>
+        <p class="mistake" data-value="5" data-v-value="A - B">You've subtracted the two pushes. They both act to the right, so add them together first.</p>
         <details class="hint"><summary>Hint</summary><p>First add up the forces that act in the same direction. Then compare with the force acting the other way.</p></details>
-        <div class="q-explain">Forces to the right: 30 + 25 = 55 N. Force to the left: 40 N. Unbalanced force = 55 − 40 = <strong>15 N to the right</strong>.</div>
+        <div class="q-explain">Forces to the right: <span data-v="A">30</span> + <span data-v="B">25</span> = <span data-v="A + B|g">55</span> N. Force to the left: <span data-v="F">40</span> N. Unbalanced force = <span data-v="A + B|g">55</span> − <span data-v="F">40</span> = <strong><span data-v="A + B - F|g">15</span> N to the right</strong>.</div>
         <div class="q-feedback" aria-live="polite"></div>
       </div>
 
-      <div class="q q-input q-challenge" data-qid="bbfks" data-answer="700">
-        <p class="q-prompt"><span class="q-tag">Challenge</span><span class="q-num">9.</span>A skydiver with a weight of 700 N jumps from a plane. At one moment the air resistance on her is 250 N. As she falls faster, the air resistance increases, until she falls at a steady speed. What is the air resistance on her when she is falling at a steady speed?</p>
+      <div class="q q-input q-challenge" data-qid="bbfks" data-answer="700" data-v-answer="W"
+        data-vary="W = 500..900 by 50; A = 100..400 by 50; keep W - A != A">
+        <p class="q-prompt"><span class="q-tag">Challenge</span><span class="q-num">9.</span>A skydiver with a weight of <span data-v="W">700</span> N jumps from a plane. At one moment the air resistance on her is <span data-v="A">250</span> N. As she falls faster, the air resistance increases, until she falls at a steady speed. What is the air resistance on her when she is falling at a steady speed?</p>
         <figure class="figure">
-          <svg class="circuit" viewBox="0 0 340 200" role="img" aria-label="A skydiver. Her weight of 700 newtons acts downwards. Air resistance acts upwards.">
+          <svg class="circuit" viewBox="0 0 340 200" role="img" aria-label="A skydiver. Her weight of 700 newtons acts downwards. Air resistance acts upwards." data-vt-aria-label="A skydiver. Her weight of {W} newtons acts downwards. Air resistance acts upwards.">
             <circle cx="170" cy="72" r="12" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="2.5"/>
             <rect x="160" y="86" width="20" height="40" rx="4" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="2.5"/>
             <path class="wire" d="M160 92L132 76M180 92L208 76M165 126L152 150M175 126L188 150"/>
             <path class="wire" d="M170 58V26M170 128V174"/>
             <path d="M161 28L170 14L179 28ZM161 172L170 186L179 172Z" fill="currentColor"/>
             <text class="label" x="184" y="32">air resistance</text>
-            <text class="label" x="186" y="178">weight = 700 N</text>
+            <text class="label" x="186" y="178">weight = <tspan data-v="W">700</tspan> N</text>
           </svg>
         </figure>
         <div class="answer-row">
@@ -246,12 +250,12 @@
           <span class="answer-unit">N</span>
           <button type="button" class="tool q-check">Check</button>
         </div>
-        <p class="mistake" data-value="250">That's the air resistance earlier, while she is still speeding up. What must it be once her speed stops changing?</p>
-        <p class="mistake" data-value="450">That's the unbalanced force at the moment the air resistance is 250 N. At a steady speed there is no unbalanced force.</p>
+        <p class="mistake" data-value="250" data-v-value="A">That's the air resistance earlier, while she is still speeding up. What must it be once her speed stops changing?</p>
+        <p class="mistake" data-value="450" data-v-value="W - A">That's the unbalanced force at the moment the air resistance is <span data-v="A">250</span> N. At a steady speed there is no unbalanced force.</p>
         <p class="mistake" data-value="0">At a steady speed the unbalanced force is zero, but the air resistance itself isn't. It has to match something.</p>
-        <p class="mistake" data-value="950">You've added the forces. At a steady speed the forces are balanced.</p>
+        <p class="mistake" data-value="950" data-v-value="W + A">You've added the forces. At a steady speed the forces are balanced.</p>
         <details class="hint"><summary>Hint</summary><p>Falling at a steady speed means her motion is not changing. What does that tell you about the upwards and downwards forces?</p></details>
-        <div class="q-explain">A steady speed means the forces are <strong>balanced</strong>, so the air resistance upwards equals her weight downwards: <strong>700 N</strong>. She does not stop: she keeps falling, but at a constant speed.</div>
+        <div class="q-explain">A steady speed means the forces are <strong>balanced</strong>, so the air resistance upwards equals her weight downwards: <strong><span data-v="W">700</span> N</strong>. She does not stop: she keeps falling, but at a constant speed.</div>
         <div class="q-feedback" aria-live="polite"></div>
       </div>
   </main>

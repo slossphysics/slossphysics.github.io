@@ -84,8 +84,10 @@
         <div class="q-feedback" aria-live="polite"></div>
       </div>
 
-      <div class="q q-input" data-qid="5ueop" data-answer="0.04">
-        <p class="q-prompt"><span class="q-num">3.</span>A sample of tissue receives an absorbed dose of 2.0 mGy from alpha radiation. The radiation weighting factor for alpha is 20. Calculate the equivalent dose. Type powers of ten like this: 2.5x10-4.</p>
+      <div class="q q-input" data-qid="5ueop" data-answer="0.04" data-v-answer="H"
+        data-vary="rad, rname, w, lo, hi = alpha radiation, alpha, 20, 1.0, 4.5 | fast neutrons, fast neutrons, 10, 1.0, 9.5 | slow neutrons, slow neutrons, 3, 4.0, 9.0;
+          D = lo..hi by 0.5; H = D * w / 1000; keep H >= 0.01 && H < 0.1 && nice(H * 100, 2)">
+        <p class="q-prompt"><span class="q-num">3.</span>A sample of tissue receives an absorbed dose of <span data-v="D">2.0</span> mGy from <span data-v="rad">alpha radiation</span>. The radiation weighting factor for <span data-v="rname">alpha</span> is <span data-v="w">20</span>. Calculate the equivalent dose. Type powers of ten like this: 2.5x10-4.</p>
         <ol class="steps">
           <li class="step" data-then="Write it in your jotter, then put the numbers in.">
             <span class="step-name">Formula</span>
@@ -98,9 +100,9 @@
           <li class="step" data-then="Write that line underneath, then solve it. Don't forget the unit.">
             <span class="step-name">Substitute</span>
             <div class="options">
-              <button type="button" class="option" data-correct><span class="eq">H = 2.0 × 10⁻³ × 20</span></button>
-              <button type="button" class="option" data-feedback="D and w<sub>R</sub> are written side by side, which means they are multiplied."><span class="eq">H = <span class="frac"><span>2.0 × 10⁻³</span><span>20</span></span></span></button>
-              <button type="button" class="option" data-feedback="The absorbed dose is 2.0 <strong>milli</strong>grays. Change it into grays before you substitute."><span class="eq">H = 2.0 × 20</span></button>
+              <button type="button" class="option" data-correct><span class="eq">H = <span data-v="D">2.0</span> × 10⁻³ × <span data-v="w">20</span></span></button>
+              <button type="button" class="option" data-feedback="D and w<sub>R</sub> are written side by side, which means they are multiplied."><span class="eq">H = <span class="frac"><span><span data-v="D">2.0</span> × 10⁻³</span><span data-v="w">20</span></span></span></button>
+              <button type="button" class="option" data-feedback="The absorbed dose is 2.0 <strong>milli</strong>grays. Change it into grays before you substitute." data-vt-data-feedback="The absorbed dose is {D} <strong>milli</strong>grays. Change it into grays before you substitute."><span class="eq">H = <span data-v="D">2.0</span> × <span data-v="w">20</span></span></button>
             </div>
           </li>
           <li class="step">
@@ -113,22 +115,23 @@
             </div>
           </li>
         </ol>
-        <p class="mistake" data-value="40">Have you changed mGy into Gy? Milli means × 10⁻³.</p>
-        <p class="mistake" data-value="0.0001">You've divided. Equivalent dose is absorbed dose <strong>multiplied</strong> by the weighting factor.</p>
-        <p class="mistake" data-value="0.1">You've divided. Equivalent dose is absorbed dose <strong>multiplied</strong> by the weighting factor, and mGy needs changing into Gy.</p>
-        <p class="mistake" data-value="0.002">That's the absorbed dose from the question. Multiply it by the weighting factor.</p>
+        <p class="mistake" data-value="40" data-v-value="D * w">Have you changed mGy into Gy? Milli means × 10⁻³.</p>
+        <p class="mistake" data-value="0.0001" data-v-value="D / 1000 / w">You've divided. Equivalent dose is absorbed dose <strong>multiplied</strong> by the weighting factor.</p>
+        <p class="mistake" data-value="0.1" data-v-value="D / w">You've divided. Equivalent dose is absorbed dose <strong>multiplied</strong> by the weighting factor, and mGy needs changing into Gy.</p>
+        <p class="mistake" data-value="0.002" data-v-value="D / 1000">That's the absorbed dose from the question. Multiply it by the weighting factor.</p>
         <div class="q-explain">
           <ul class="working">
             <li>H = Dw<sub>R</sub></li>
-            <li>H = 2.0 × 10⁻³ × 20</li>
-            <li>H = 4.0 × 10⁻² Sv</li>
+            <li>H = <span data-v="D">2.0</span> × 10⁻³ × <span data-v="w">20</span></li>
+            <li>H = <span data-v="H * 100">4.0</span> × 10⁻² Sv</li>
           </ul>
         </div>
         <div class="q-feedback" aria-live="polite"></div>
       </div>
 
-      <div class="q q-input" data-qid="53xej" data-answer="0.015">
-        <p class="q-prompt"><span class="q-num">4.</span>A worker receives an absorbed dose of 5.0 mGy from slow neutrons. Use the table to calculate the equivalent dose. Type powers of ten like this: 2.5x10-4.</p>
+      <div class="q q-input" data-qid="53xej" data-answer="0.015" data-v-answer="H"
+        data-vary="D = 4.0..9.5 by 0.5; H = D * 3 / 1000; keep nice(H * 100, 2)">
+        <p class="q-prompt"><span class="q-num">4.</span>A worker receives an absorbed dose of <span data-v="D">5.0</span> mGy from slow neutrons. Use the table to calculate the equivalent dose. Type powers of ten like this: 2.5x10-4.</p>
         <table class="data-table">
           <tr><th>Type of radiation</th><th>Radiation weighting factor</th></tr>
           <tr><td>alpha</td><td>20</td></tr>
@@ -143,16 +146,16 @@
           <span class="answer-unit">Sv</span>
           <button type="button" class="tool q-check">Check</button>
         </div>
-        <p class="mistake" data-value="15">Have you changed mGy into Gy? Milli means × 10⁻³.</p>
-        <p class="mistake" data-value="0.05">That's the weighting factor for <strong>fast</strong> neutrons. Check the table again.</p>
-        <p class="mistake" data-value="0.005">You haven't used the weighting factor. Find slow neutrons in the table.</p>
-        <p class="mistake" data-value="0.00167">You've divided. Equivalent dose is absorbed dose <strong>multiplied</strong> by the weighting factor.</p>
-        <p class="mistake" data-value="0.1">That's the weighting factor for alpha. Find slow neutrons in the table.</p>
+        <p class="mistake" data-value="15" data-v-value="D * 3">Have you changed mGy into Gy? Milli means × 10⁻³.</p>
+        <p class="mistake" data-value="0.05" data-v-value="D * 10 / 1000">That's the weighting factor for <strong>fast</strong> neutrons. Check the table again.</p>
+        <p class="mistake" data-value="0.005" data-v-value="D / 1000">You haven't used the weighting factor. Find slow neutrons in the table.</p>
+        <p class="mistake" data-value="0.00167" data-v-value="D / 1000 / 3">You've divided. Equivalent dose is absorbed dose <strong>multiplied</strong> by the weighting factor.</p>
+        <p class="mistake" data-value="0.1" data-v-value="D * 20 / 1000">That's the weighting factor for alpha. Find slow neutrons in the table.</p>
         <div class="q-explain">
           <ul class="working">
             <li>H = Dw<sub>R</sub></li>
-            <li>H = 5.0 × 10⁻³ × 3</li>
-            <li>H = 1.5 × 10⁻² Sv</li>
+            <li>H = <span data-v="D">5.0</span> × 10⁻³ × 3</li>
+            <li>H = <span data-v="H * 100">1.5</span> × 10⁻² Sv</li>
           </ul>
         </div>
         <div class="q-feedback" aria-live="polite"></div>
@@ -170,33 +173,36 @@
         <div class="q-feedback" aria-live="polite"></div>
       </div>
 
-      <div class="q q-input" data-qid="5vhe9" data-answer="0.4">
-        <p class="q-prompt"><span class="q-num">6.</span>A sample of tissue of mass 0.50 kg absorbs 0.010 J of energy from alpha radiation. The radiation weighting factor for alpha is 20. Calculate the equivalent dose.</p>
+      <div class="q q-input" data-qid="5vhe9" data-answer="0.4" data-v-answer="H"
+        data-vary="rad, rname, w = alpha radiation, alpha, 20 | fast neutrons, fast neutrons, 10 | slow neutrons, slow neutrons, 3;
+          m = 0.20..0.80 by 0.10; E = 0.010..0.050 by 0.005; D = E / m; H = D * w; keep nice(D, 2) && nice(H, 2) && H >= 0.05 && H <= 1">
+        <p class="q-prompt"><span class="q-num">6.</span>A sample of tissue of mass <span data-v="m">0.50</span> kg absorbs <span data-v="E">0.010</span> J of energy from <span data-v="rad">alpha radiation</span>. The radiation weighting factor for <span data-v="rname">alpha</span> is <span data-v="w">20</span>. Calculate the equivalent dose.</p>
         <div class="answer-row">
           <label class="answer-label" for="ed-two-step">H =</label>
           <input class="answer" id="ed-two-step" type="text" inputmode="decimal" autocomplete="off">
           <span class="answer-unit">Sv</span>
           <button type="button" class="tool q-check">Check</button>
         </div>
-        <p class="mistake" data-value="0.02">That's the absorbed dose, in Gy. Now use the weighting factor.</p>
-        <p class="mistake" data-value="0.2">You've multiplied the energy by the weighting factor. Find the absorbed dose first.</p>
-        <p class="mistake" data-value="0.1">You've multiplied the energy by the mass. Absorbed dose is energy <strong>divided</strong> by mass.</p>
-        <p class="mistake" data-value="0.001">You've divided by the weighting factor. Equivalent dose is absorbed dose <strong>multiplied</strong> by it.</p>
-        <p class="mistake" data-value="1000">You've divided the mass by the energy. Absorbed dose is energy divided by mass.</p>
+        <p class="mistake" data-value="0.02" data-v-value="D">That's the absorbed dose, in Gy. Now use the weighting factor.</p>
+        <p class="mistake" data-value="0.2" data-v-value="E * w">You've multiplied the energy by the weighting factor. Find the absorbed dose first.</p>
+        <p class="mistake" data-value="0.1" data-v-value="E * m * w">You've multiplied the energy by the mass. Absorbed dose is energy <strong>divided</strong> by mass.</p>
+        <p class="mistake" data-value="0.001" data-v-value="D / w">You've divided by the weighting factor. Equivalent dose is absorbed dose <strong>multiplied</strong> by it.</p>
+        <p class="mistake" data-value="1000" data-v-value="m / E * w">You've divided the mass by the energy. Absorbed dose is energy divided by mass.</p>
         <details class="hint"><summary>Hint</summary><p>This takes two steps. You can't use H = Dw<sub>R</sub> until you know D. Which relationship gives D from an energy and a mass?</p></details>
         <div class="q-explain">
           <ul class="working">
-            <li>D = <span class="frac"><span>E</span><span>m</span></span> = <span class="frac"><span>0.010</span><span>0.50</span></span> = 0.020 Gy</li>
+            <li>D = <span class="frac"><span>E</span><span>m</span></span> = <span class="frac"><span data-v="E">0.010</span><span data-v="m">0.50</span></span> = <span data-v="D">0.020</span> Gy</li>
             <li>H = Dw<sub>R</sub></li>
-            <li>H = 0.020 × 20</li>
-            <li>H = 0.40 Sv</li>
+            <li>H = <span data-v="D">0.020</span> × <span data-v="w">20</span></li>
+            <li>H = <span data-v="H">0.40</span> Sv</li>
           </ul>
         </div>
         <div class="q-feedback" aria-live="polite"></div>
       </div>
 
-      <div class="q q-input q-challenge" data-qid="5qntu" data-answer="0.004">
-        <p class="q-prompt"><span class="q-tag">Challenge</span><span class="q-num">7.</span>In one year a worker receives an absorbed dose of 2.0 mGy from gamma radiation and 0.10 mGy from alpha radiation. Use the table to calculate the worker's total equivalent dose. Type powers of ten like this: 2.5x10-4.</p>
+      <div class="q q-input q-challenge" data-qid="5qntu" data-answer="0.004" data-v-answer="2 * Dg / 1000"
+        data-vary="Dg = 1.0..4.8 by 0.2; Da = Dg / 20; keep nice(Da, 2)">
+        <p class="q-prompt"><span class="q-tag">Challenge</span><span class="q-num">7.</span>In one year a worker receives an absorbed dose of <span data-v="Dg">2.0</span> mGy from gamma radiation and <span data-v="Da">0.10</span> mGy from alpha radiation. Use the table to calculate the worker's total equivalent dose. Type powers of ten like this: 2.5x10-4.</p>
         <table class="data-table">
           <tr><th>Type of radiation</th><th>Radiation weighting factor</th></tr>
           <tr><td>alpha</td><td>20</td></tr>
@@ -211,17 +217,17 @@
           <span class="answer-unit">Sv</span>
           <button type="button" class="tool q-check">Check</button>
         </div>
-        <p class="mistake" data-value="4">Have you changed mGy into Gy? Milli means × 10⁻³.</p>
-        <p class="mistake" data-value="0.0021">You've added the absorbed doses. Find the equivalent dose from each radiation first, then add those.</p>
-        <p class="mistake" data-value="0.002">That's the equivalent dose from just one of the radiations. Find the other one and add them together.</p>
-        <p class="mistake" data-value="0.042">You've added the absorbed doses, then used the alpha weighting factor for both. Work out each radiation separately.</p>
-        <p class="mistake" data-value="0.0401">You've swapped the weighting factors. Check which one belongs to alpha and which to gamma.</p>
+        <p class="mistake" data-value="4" data-v-value="2 * Dg">Have you changed mGy into Gy? Milli means × 10⁻³.</p>
+        <p class="mistake" data-value="0.0021" data-v-value="(Dg + Da) / 1000">You've added the absorbed doses. Find the equivalent dose from each radiation first, then add those.</p>
+        <p class="mistake" data-value="0.002" data-v-value="Dg / 1000">That's the equivalent dose from just one of the radiations. Find the other one and add them together.</p>
+        <p class="mistake" data-value="0.042" data-v-value="(Dg + Da) * 20 / 1000">You've added the absorbed doses, then used the alpha weighting factor for both. Work out each radiation separately.</p>
+        <p class="mistake" data-value="0.0401" data-v-value="(Dg * 20 + Da) / 1000">You've swapped the weighting factors. Check which one belongs to alpha and which to gamma.</p>
         <details class="hint"><summary>Hint</summary><p>Each radiation has its own weighting factor, so work out two equivalent doses. Only then add.</p></details>
         <div class="q-explain">
           <ul class="working">
-            <li>gamma: H = Dw<sub>R</sub> = 2.0 × 10⁻³ × 1 = 2.0 × 10⁻³ Sv</li>
-            <li>alpha: H = Dw<sub>R</sub> = 0.10 × 10⁻³ × 20 = 2.0 × 10⁻³ Sv</li>
-            <li>total H = 2.0 × 10⁻³ + 2.0 × 10⁻³ = 4.0 × 10⁻³ Sv</li>
+            <li>gamma: H = Dw<sub>R</sub> = <span data-v="Dg">2.0</span> × 10⁻³ × 1 = <span data-v="Dg">2.0</span> × 10⁻³ Sv</li>
+            <li>alpha: H = Dw<sub>R</sub> = <span data-v="Da">0.10</span> × 10⁻³ × 20 = <span data-v="Da * 20">2.0</span> × 10⁻³ Sv</li>
+            <li>total H = <span data-v="Dg">2.0</span> × 10⁻³ + <span data-v="Da * 20">2.0</span> × 10⁻³ = <span data-v="2 * Dg">4.0</span> × 10⁻³ Sv</li>
           </ul>
           <p>The alpha dose looked tiny, but it does as much harm as the gamma dose.</p>
         </div>

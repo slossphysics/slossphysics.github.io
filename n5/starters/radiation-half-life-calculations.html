@@ -53,74 +53,80 @@
       <button type="button" class="tool" data-reset>Reset</button>
     </div>
 
-      <div class="q q-input" data-qid="5z0sx" data-answer="120">
-        <p class="q-prompt"><span class="q-num">1.</span>Fluorine-18 is used in hospital cancer scans. Its half-life is 110 minutes. A sample has an activity of 960 Bq. Calculate its activity after 330 minutes.</p>
+      <div class="q q-input" data-qid="5z0sx" data-answer="120" data-v-answer="a / 8"
+        data-vary="el, mass, use, hl, unit = Fluorine, 18, in hospital cancer scans, 110, minutes | Carbon, 11, in hospital brain scans, 20, minutes | Technetium, 99m, in hospital bone scans, 6, hours | Iodine, 123, in hospital thyroid scans, 13, hours | Iodine, 131, to treat thyroid cancer, 8, days;
+          a = 480..2400 by 160">
+        <p class="q-prompt"><span class="q-num">1.</span><span data-v="el">Fluorine</span>-<span data-v="mass">18</span> is used <span data-v="use">in hospital cancer scans</span>. Its half-life is <span data-v="hl">110</span> <span data-v="unit">minutes</span>. A sample has an activity of <span data-v="a">960</span> Bq. Calculate its activity after <span data-v="hl * 3|int">330</span> <span data-v="unit">minutes</span>.</p>
         <div class="answer-row">
           <label class="answer-label" for="hl-f18">Activity =</label>
           <input class="answer" id="hl-f18" type="text" inputmode="decimal" autocomplete="off">
           <span class="answer-unit">Bq</span>
           <button type="button" class="tool q-check">Check</button>
         </div>
-        <p class="mistake" data-value="320">You've divided by 3. The activity halves three times: halve it, halve the answer, then halve again.</p>
-        <p class="mistake" data-value="480">That's the activity after one half-life. There are three half-lives in 330 minutes.</p>
-        <p class="mistake" data-value="240">That's the activity after two half-lives. There are three half-lives in 330 minutes.</p>
-        <p class="mistake" data-value="60">That's four halvings. How many lots of 110 minutes fit into 330 minutes?</p>
-        <p class="mistake" data-value="7680">The activity of a source goes down as time passes, not up.</p>
-        <details class="hint"><summary>Hint</summary><p>Start with the number of half-lives. How many lots of 110 minutes fit into 330 minutes?</p><details class="hint"><summary>Another hint</summary><p>330 ÷ 110 = 3 half-lives. Write 960 Bq in your jotter and draw three arrows after it.</p><details class="hint"><summary>Another hint</summary><p>Halve at each arrow: 960 Bq, then 480 Bq, then keep going until you have used all three arrows.</p></details></details></details>
+        <p class="mistake" data-value="320" data-v-value="a / 3">You've divided by 3. The activity halves three times: halve it, halve the answer, then halve again.</p>
+        <p class="mistake" data-value="480" data-v-value="a / 2">That's the activity after one half-life. There are three half-lives in <span data-v="hl * 3|int">330</span> <span data-v="unit">minutes</span>.</p>
+        <p class="mistake" data-value="240" data-v-value="a / 4">That's the activity after two half-lives. There are three half-lives in <span data-v="hl * 3|int">330</span> <span data-v="unit">minutes</span>.</p>
+        <p class="mistake" data-value="60" data-v-value="a / 16">That's four halvings. How many lots of <span data-v="hl">110</span> <span data-v="unit">minutes</span> fit into <span data-v="hl * 3|int">330</span> <span data-v="unit">minutes</span>?</p>
+        <p class="mistake" data-value="7680" data-v-value="a * 8">The activity of a source goes down as time passes, not up.</p>
+        <details class="hint"><summary>Hint</summary><p>Start with the number of half-lives. How many lots of <span data-v="hl">110</span> <span data-v="unit">minutes</span> fit into <span data-v="hl * 3|int">330</span> <span data-v="unit">minutes</span>?</p><details class="hint"><summary>Another hint</summary><p><span data-v="hl * 3|int">330</span> ÷ <span data-v="hl">110</span> = 3 half-lives. Write <span data-v="a">960</span> Bq in your jotter and draw three arrows after it.</p><details class="hint"><summary>Another hint</summary><p>Halve at each arrow: <span data-v="a">960</span> Bq, then <span data-v="a / 2|int">480</span> Bq, then keep going until you have used all three arrows.</p></details></details></details>
         <div class="q-explain">
-          <p>Number of half-lives = 330 ÷ 110 = 3</p>
+          <p>Number of half-lives = <span data-v="hl * 3|int">330</span> ÷ <span data-v="hl">110</span> = 3</p>
           <ul class="working">
-            <li>960 Bq → 480 Bq → 240 Bq → 120 Bq</li>
-            <li>Activity after 330 minutes = 120 Bq</li>
+            <li><span data-v="a">960</span> Bq → <span data-v="a / 2|int">480</span> Bq → <span data-v="a / 4|int">240</span> Bq → <span data-v="a / 8|int">120</span> Bq</li>
+            <li>Activity after <span data-v="hl * 3|int">330</span> <span data-v="unit">minutes</span> = <span data-v="a / 8|int">120</span> Bq</li>
           </ul>
         </div>
         <div class="q-feedback" aria-live="polite"></div>
       </div>
 
-      <div class="q q-input" data-qid="5j37f" data-answer="100">
-        <p class="q-prompt"><span class="q-num">2.</span>Cobalt-60 is used in radiotherapy machines. Its half-life is 5 years. A source has an activity of 1600 Bq. Calculate its activity after 20 years.</p>
+      <div class="q q-input" data-qid="5j37f" data-answer="100" data-v-answer="a / 16"
+        data-vary="el, mass, use, hl, unit = Cobalt, 60, in radiotherapy machines, 5, years | Caesium, 137, to sterilise medical equipment, 30, years | Strontium, 90, to measure the thickness of paper, 29, years | Iridium, 192, to check welds for cracks, 74, days | Americium, 241, in smoke detectors, 430, years;
+          a = 800..4800 by 160">
+        <p class="q-prompt"><span class="q-num">2.</span><span data-v="el">Cobalt</span>-<span data-v="mass">60</span> is used <span data-v="use">in radiotherapy machines</span>. Its half-life is <span data-v="hl">5</span> <span data-v="unit">years</span>. A source has an activity of <span data-v="a">1600</span> Bq. Calculate its activity after <span data-v="hl * 4|int">20</span> <span data-v="unit">years</span>.</p>
         <div class="answer-row">
           <label class="answer-label" for="hl-co60">Activity =</label>
           <input class="answer" id="hl-co60" type="text" inputmode="decimal" autocomplete="off">
           <span class="answer-unit">Bq</span>
           <button type="button" class="tool q-check">Check</button>
         </div>
-        <p class="mistake" data-value="400">You've divided by 4. The activity halves four times: 1600, then 800, and keep going.</p>
-        <p class="mistake" data-value="800">That's the activity after one half-life. How many half-lives are there in 20 years?</p>
-        <p class="mistake" data-value="200">That's three halvings. How many lots of 5 years fit into 20 years?</p>
-        <p class="mistake" data-value="50">That's five halvings. How many lots of 5 years fit into 20 years?</p>
-        <p class="mistake" data-value="320">You've divided the activity by the half-life. Work out the number of half-lives first, then halve that many times.</p>
-        <p class="mistake" data-value="80">You've divided the activity by the time. Work out the number of half-lives first, then halve that many times.</p>
-        <details class="hint"><summary>Hint</summary><p>Start with the number of half-lives. How many lots of 5 years fit into 20 years?</p><details class="hint"><summary>Another hint</summary><p>20 ÷ 5 = 4 half-lives. Write 1600 Bq in your jotter and draw four arrows after it.</p><details class="hint"><summary>Another hint</summary><p>Halve at each arrow: 1600 Bq, then 800 Bq, then keep going until you have used all four arrows.</p></details></details></details>
+        <p class="mistake" data-value="400" data-v-value="a / 4">You've divided by 4. The activity halves four times: <span data-v="a">1600</span>, then <span data-v="a / 2|int">800</span>, and keep going.</p>
+        <p class="mistake" data-value="800" data-v-value="a / 2">That's the activity after one half-life. How many half-lives are there in <span data-v="hl * 4|int">20</span> <span data-v="unit">years</span>?</p>
+        <p class="mistake" data-value="200" data-v-value="a / 8">That's three halvings. How many lots of <span data-v="hl">5</span> <span data-v="unit">years</span> fit into <span data-v="hl * 4|int">20</span> <span data-v="unit">years</span>?</p>
+        <p class="mistake" data-value="50" data-v-value="a / 32">That's five halvings. How many lots of <span data-v="hl">5</span> <span data-v="unit">years</span> fit into <span data-v="hl * 4|int">20</span> <span data-v="unit">years</span>?</p>
+        <p class="mistake" data-value="320" data-v-value="a / hl">You've divided the activity by the half-life. Work out the number of half-lives first, then halve that many times.</p>
+        <p class="mistake" data-value="80" data-v-value="a / (hl * 4)">You've divided the activity by the time. Work out the number of half-lives first, then halve that many times.</p>
+        <details class="hint"><summary>Hint</summary><p>Start with the number of half-lives. How many lots of <span data-v="hl">5</span> <span data-v="unit">years</span> fit into <span data-v="hl * 4|int">20</span> <span data-v="unit">years</span>?</p><details class="hint"><summary>Another hint</summary><p><span data-v="hl * 4|int">20</span> ÷ <span data-v="hl">5</span> = 4 half-lives. Write <span data-v="a">1600</span> Bq in your jotter and draw four arrows after it.</p><details class="hint"><summary>Another hint</summary><p>Halve at each arrow: <span data-v="a">1600</span> Bq, then <span data-v="a / 2|int">800</span> Bq, then keep going until you have used all four arrows.</p></details></details></details>
         <div class="q-explain">
-          <p>Number of half-lives = 20 ÷ 5 = 4</p>
+          <p>Number of half-lives = <span data-v="hl * 4|int">20</span> ÷ <span data-v="hl">5</span> = 4</p>
           <ul class="working">
-            <li>1600 Bq → 800 Bq → 400 Bq → 200 Bq → 100 Bq</li>
-            <li>Activity after 20 years = 100 Bq</li>
+            <li><span data-v="a">1600</span> Bq → <span data-v="a / 2|int">800</span> Bq → <span data-v="a / 4|int">400</span> Bq → <span data-v="a / 8|int">200</span> Bq → <span data-v="a / 16|int">100</span> Bq</li>
+            <li>Activity after <span data-v="hl * 4|int">20</span> <span data-v="unit">years</span> = <span data-v="a / 16|int">100</span> Bq</li>
           </ul>
         </div>
         <div class="q-feedback" aria-live="polite"></div>
       </div>
 
-      <div class="q q-input" data-qid="5spjc" data-answer="15">
-        <p class="q-prompt"><span class="q-num">3.</span>Sodium-24 is used to find leaks in underground pipes. The activity of a sample falls from 480 Bq to 60 Bq in 45 hours. Calculate the half-life of sodium-24.</p>
+      <div class="q q-input" data-qid="5spjc" data-answer="15" data-v-answer="hl"
+        data-vary="el, low, mass, use, hl, unit = Sodium, sodium, 24, to find leaks in underground pipes, 15, hours | Technetium, technetium, 99m, in hospital bone scans, 6, hours | Fluorine, fluorine, 18, in hospital cancer scans, 110, minutes | Iodine, iodine, 123, in hospital thyroid scans, 13, hours | Phosphorus, phosphorus, 32, to trace how plants take in fertiliser, 14, days | Iridium, iridium, 192, to check welds for cracks, 74, days;
+          a = 320..2400 by 80">
+        <p class="q-prompt"><span class="q-num">3.</span><span data-v="el">Sodium</span>-<span data-v="mass">24</span> is used <span data-v="use">to find leaks in underground pipes</span>. The activity of a sample falls from <span data-v="a">480</span> Bq to <span data-v="a / 8|int">60</span> Bq in <span data-v="hl * 3|int">45</span> <span data-v="unit">hours</span>. Calculate the half-life of <span data-v="low">sodium</span>-<span data-v="mass">24</span>.</p>
         <div class="answer-row">
           <label class="answer-label" for="hl-na24">Half-life =</label>
           <input class="answer" id="hl-na24" type="text" inputmode="decimal" autocomplete="off">
-          <span class="answer-unit">hours</span>
+          <span class="answer-unit" data-v="unit">hours</span>
           <button type="button" class="tool q-check">Check</button>
         </div>
-        <p class="mistake" data-value="3">That's the number of half-lives. Now share the 45 hours between them.</p>
-        <p class="mistake" data-value="5.625">480 ÷ 60 = 8 is not the number of half-lives. Keep halving 480 until you reach 60, and count the arrows.</p>
-        <p class="mistake" data-value="22.5">You've counted two half-lives. Keep halving 480 until you reach 60, and count the arrows again.</p>
-        <p class="mistake" data-value="11.25">You've counted four half-lives. Keep halving 480 until you reach 60, and count the arrows again.</p>
-        <p class="mistake" data-value="135">You've multiplied. The 45 hours is shared between the half-lives.</p>
-        <details class="hint"><summary>Hint</summary><p>This one works backwards. Write 480 Bq and keep halving until you reach 60 Bq.</p><details class="hint"><summary>Another hint</summary><p>480 Bq, then 240 Bq, then 120 Bq, then 60 Bq. Count the arrows: that is the number of half-lives.</p><details class="hint"><summary>Another hint</summary><p>Those half-lives took 45 hours altogether. Share the 45 hours equally between them.</p></details></details></details>
+        <p class="mistake" data-value="3">That's the number of half-lives. Now share the <span data-v="hl * 3|int">45</span> <span data-v="unit">hours</span> between them.</p>
+        <p class="mistake" data-value="5.625" data-v-value="hl * 3 / 8"><span data-v="a">480</span> ÷ <span data-v="a / 8|int">60</span> = 8 is not the number of half-lives. Keep halving <span data-v="a">480</span> until you reach <span data-v="a / 8|int">60</span>, and count the arrows.</p>
+        <p class="mistake" data-value="22.5" data-v-value="hl * 3 / 2">You've counted two half-lives. Keep halving <span data-v="a">480</span> until you reach <span data-v="a / 8|int">60</span>, and count the arrows again.</p>
+        <p class="mistake" data-value="11.25" data-v-value="hl * 3 / 4">You've counted four half-lives. Keep halving <span data-v="a">480</span> until you reach <span data-v="a / 8|int">60</span>, and count the arrows again.</p>
+        <p class="mistake" data-value="135" data-v-value="hl * 9">You've multiplied. The <span data-v="hl * 3|int">45</span> <span data-v="unit">hours</span> is shared between the half-lives.</p>
+        <details class="hint"><summary>Hint</summary><p>This one works backwards. Write <span data-v="a">480</span> Bq and keep halving until you reach <span data-v="a / 8|int">60</span> Bq.</p><details class="hint"><summary>Another hint</summary><p><span data-v="a">480</span> Bq, then <span data-v="a / 2|int">240</span> Bq, then <span data-v="a / 4|int">120</span> Bq, then <span data-v="a / 8|int">60</span> Bq. Count the arrows: that is the number of half-lives.</p><details class="hint"><summary>Another hint</summary><p>Those half-lives took <span data-v="hl * 3|int">45</span> <span data-v="unit">hours</span> altogether. Share the <span data-v="hl * 3|int">45</span> <span data-v="unit">hours</span> equally between them.</p></details></details></details>
         <div class="q-explain">
           <ul class="working">
-            <li>480 Bq → 240 Bq → 120 Bq → 60 Bq</li>
-            <li>3 half-lives = 45 hours</li>
-            <li>Half-life = 45 ÷ 3 = 15 hours</li>
+            <li><span data-v="a">480</span> Bq → <span data-v="a / 2|int">240</span> Bq → <span data-v="a / 4|int">120</span> Bq → <span data-v="a / 8|int">60</span> Bq</li>
+            <li>3 half-lives = <span data-v="hl * 3|int">45</span> <span data-v="unit">hours</span></li>
+            <li>Half-life = <span data-v="hl * 3|int">45</span> ÷ 3 = <span data-v="hl">15</span> <span data-v="unit">hours</span></li>
           </ul>
         </div>
         <div class="q-feedback" aria-live="polite"></div>

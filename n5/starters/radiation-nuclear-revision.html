@@ -77,98 +77,104 @@
         <div class="q-feedback" aria-live="polite"></div>
       </div>
 
-      <div class="q q-input" data-qid="5u5s9" data-answer="4">
-        <p class="q-prompt"><span class="q-num">3.</span>The activity of a radioactive source falls from 200 kBq to 25 kBq in 12 days. Calculate the half-life of the source.</p>
+      <div class="q q-input" data-qid="5u5s9" data-answer="4" data-v-answer="hl"
+        data-vary="unit = days | hours; hl = 4..10; a = 160..800 by 40;
+          keep hl != 8 && abs(a / 8 - hl * 9) > a / 8 * 0.05">
+        <p class="q-prompt"><span class="q-num">3.</span>The activity of a radioactive source falls from <span data-v="a">200</span> kBq to <span data-v="a / 8|int">25</span> kBq in <span data-v="hl * 3|int">12</span> <span data-v="unit">days</span>. Calculate the half-life of the source.</p>
         <div class="answer-row">
           <label class="answer-label" for="nr-find">Half-life =</label>
           <input class="answer" id="nr-find" type="text" inputmode="decimal" autocomplete="off">
-          <span class="answer-unit">days</span>
+          <span class="answer-unit" data-v="unit">days</span>
           <button type="button" class="tool q-check">Check</button>
         </div>
-        <p class="mistake" data-value="3">That's the number of half-lives. Now share the 12 days between them.</p>
-        <p class="mistake" data-value="6">That's half of the time. Keep halving 200 kBq until you reach 25 kBq, and count the arrows.</p>
-        <p class="mistake" data-value="1.5">200 ÷ 25 = 8 is not the number of half-lives. Keep halving 200 until you reach 25, and count the arrows.</p>
-        <p class="mistake" data-value="36">You've multiplied. The 12 days are shared between the half-lives.</p>
-        <p class="mistake" data-value="25">That's the activity at the end. The question asks for a time.</p>
-        <details class="hint"><summary>Hint</summary><p>Work backwards: write 200 kBq and keep halving until you reach 25 kBq.</p><details class="hint"><summary>Another hint</summary><p>200 kBq, then 100 kBq, then 50 kBq, then 25 kBq. Count the arrows: that is the number of half-lives.</p><details class="hint"><summary>Another hint</summary><p>Those half-lives took 12 days altogether. Share the 12 days equally between them.</p></details></details></details>
+        <p class="mistake" data-value="3">That's the number of half-lives. Now share the <span data-v="hl * 3|int">12</span> <span data-v="unit">days</span> between them.</p>
+        <p class="mistake" data-value="6" data-v-value="hl * 3 / 2">That's half of the time. Keep halving <span data-v="a">200</span> kBq until you reach <span data-v="a / 8|int">25</span> kBq, and count the arrows.</p>
+        <p class="mistake" data-value="1.5" data-v-value="hl * 3 / 8"><span data-v="a">200</span> ÷ <span data-v="a / 8|int">25</span> = 8 is not the number of half-lives. Keep halving <span data-v="a">200</span> until you reach <span data-v="a / 8|int">25</span>, and count the arrows.</p>
+        <p class="mistake" data-value="36" data-v-value="hl * 9">You've multiplied. The <span data-v="hl * 3|int">12</span> <span data-v="unit">days</span> are shared between the half-lives.</p>
+        <p class="mistake" data-value="25" data-v-value="a / 8">That's the activity at the end. The question asks for a time.</p>
+        <details class="hint"><summary>Hint</summary><p>Work backwards: write <span data-v="a">200</span> kBq and keep halving until you reach <span data-v="a / 8|int">25</span> kBq.</p><details class="hint"><summary>Another hint</summary><p><span data-v="a">200</span> kBq, then <span data-v="a / 2|int">100</span> kBq, then <span data-v="a / 4|int">50</span> kBq, then <span data-v="a / 8|int">25</span> kBq. Count the arrows: that is the number of half-lives.</p><details class="hint"><summary>Another hint</summary><p>Those half-lives took <span data-v="hl * 3|int">12</span> <span data-v="unit">days</span> altogether. Share the <span data-v="hl * 3|int">12</span> <span data-v="unit">days</span> equally between them.</p></details></details></details>
         <div class="q-explain">
           <ul class="working">
-            <li>200 kBq → 100 kBq → 50 kBq → 25 kBq</li>
-            <li>3 half-lives = 12 days</li>
-            <li>Half-life = 12 ÷ 3 = 4 days</li>
+            <li><span data-v="a">200</span> kBq → <span data-v="a / 2|int">100</span> kBq → <span data-v="a / 4|int">50</span> kBq → <span data-v="a / 8|int">25</span> kBq</li>
+            <li>3 half-lives = <span data-v="hl * 3|int">12</span> <span data-v="unit">days</span></li>
+            <li>Half-life = <span data-v="hl * 3|int">12</span> ÷ 3 = <span data-v="hl">4</span> <span data-v="unit">days</span></li>
           </ul>
         </div>
         <div class="q-feedback" aria-live="polite"></div>
       </div>
 
-      <div class="q q-input" data-qid="512ro" data-answer="750">
-        <p class="q-prompt"><span class="q-num">4.</span>A beta source has an activity of 12 kBq. Its half-life is 36 hours. Calculate its activity 144 hours later. Give your answer in becquerels.</p>
+      <div class="q q-input" data-qid="512ro" data-answer="750" data-v-answer="k * 1000 / 16"
+        data-vary="k = 10..16 by 2; unit = hours | days | minutes; hl = 12..48 by 4">
+        <p class="q-prompt"><span class="q-num">4.</span>A beta source has an activity of <span data-v="k">12</span> kBq. Its half-life is <span data-v="hl">36</span> <span data-v="unit">hours</span>. Calculate its activity <span data-v="hl * 4|int">144</span> <span data-v="unit">hours</span> later. Give your answer in becquerels.</p>
         <div class="answer-row">
           <label class="answer-label" for="nr-beta">Activity =</label>
           <input class="answer" id="nr-beta" type="text" inputmode="decimal" autocomplete="off">
           <span class="answer-unit">Bq</span>
           <button type="button" class="tool q-check">Check</button>
         </div>
-        <p class="mistake" data-value="0.75">That's right in kilobecquerels. The question asks for becquerels: 1 kBq = 1 × 10<sup>3</sup> Bq.</p>
-        <p class="mistake" data-value="1500">That's three halvings. How many lots of 36 hours fit into 144 hours?</p>
-        <p class="mistake" data-value="375">That's five halvings. How many lots of 36 hours fit into 144 hours?</p>
-        <p class="mistake" data-value="3000">That's two halvings, or 12 000 divided by 4. There are 4 half-lives: halve 4 times.</p>
-        <p class="mistake" data-value="83.33">You've divided the activity by the time. Work out the number of half-lives first, then halve that many times.</p>
-        <p class="mistake" data-value="192000">The activity of a source goes down as time passes, not up.</p>
-        <details class="hint"><summary>Hint</summary><p>Change 12 kBq into becquerels first: 12 × 10<sup>3</sup> Bq.</p><details class="hint"><summary>Another hint</summary><p>Number of half-lives = 144 ÷ 36. Draw that many arrows after 12 000 Bq.</p><details class="hint"><summary>Another hint</summary><p>Halve at each arrow: 12 000 Bq, then 6000 Bq, and keep going until you have used all four arrows.</p></details></details></details>
+        <p class="mistake" data-value="0.75" data-v-value="k / 16">That's right in kilobecquerels. The question asks for becquerels: 1 kBq = 1 × 10<sup>3</sup> Bq.</p>
+        <p class="mistake" data-value="1500" data-v-value="k * 1000 / 8">That's three halvings. How many lots of <span data-v="hl">36</span> <span data-v="unit">hours</span> fit into <span data-v="hl * 4|int">144</span> <span data-v="unit">hours</span>?</p>
+        <p class="mistake" data-value="375" data-v-value="k * 1000 / 32">That's five halvings. How many lots of <span data-v="hl">36</span> <span data-v="unit">hours</span> fit into <span data-v="hl * 4|int">144</span> <span data-v="unit">hours</span>?</p>
+        <p class="mistake" data-value="3000" data-v-value="k * 1000 / 4">That's two halvings, or <span data-v="k">12</span> 000 divided by 4. There are 4 half-lives: halve 4 times.</p>
+        <p class="mistake" data-value="83.33" data-v-value="k * 1000 / (hl * 4)">You've divided the activity by the time. Work out the number of half-lives first, then halve that many times.</p>
+        <p class="mistake" data-value="192000" data-v-value="k * 1000 * 16">The activity of a source goes down as time passes, not up.</p>
+        <details class="hint"><summary>Hint</summary><p>Change <span data-v="k">12</span> kBq into becquerels first: <span data-v="k">12</span> × 10<sup>3</sup> Bq.</p><details class="hint"><summary>Another hint</summary><p>Number of half-lives = <span data-v="hl * 4|int">144</span> ÷ <span data-v="hl">36</span>. Draw that many arrows after <span data-v="k">12</span> 000 Bq.</p><details class="hint"><summary>Another hint</summary><p>Halve at each arrow: <span data-v="k">12</span> 000 Bq, then <span data-v="k * 500|int">6000</span> Bq, and keep going until you have used all four arrows.</p></details></details></details>
         <div class="q-explain">
-          <p>Number of half-lives = 144 ÷ 36 = 4</p>
+          <p>Number of half-lives = <span data-v="hl * 4|int">144</span> ÷ <span data-v="hl">36</span> = 4</p>
           <ul class="working">
-            <li>12 × 10<sup>3</sup> Bq → 6000 Bq → 3000 Bq → 1500 Bq → 750 Bq</li>
-            <li>Activity after 144 hours = 750 Bq</li>
+            <li><span data-v="k">12</span> × 10<sup>3</sup> Bq → <span data-v="k * 500|int">6000</span> Bq → <span data-v="k * 250|int">3000</span> Bq → <span data-v="k * 125|g">1500</span> Bq → <span data-v="k * 62.5|g">750</span> Bq</li>
+            <li>Activity after <span data-v="hl * 4|int">144</span> <span data-v="unit">hours</span> = <span data-v="k * 62.5|g">750</span> Bq</li>
           </ul>
         </div>
         <div class="q-feedback" aria-live="polite"></div>
       </div>
 
-      <div class="q q-input" data-qid="5wiv1" data-answer="1.0e-5">
-        <p class="q-prompt"><span class="q-num">5.</span>During one shift, a worker at a nuclear power station receives an absorbed dose of 2.2 µGy from slow neutrons (w<sub>R</sub> = 3) and 3.4 µGy from gamma rays (w<sub>R</sub> = 1). Calculate the worker's total equivalent dose. Type powers of ten like this: 2.5x10-4.</p>
+      <div class="q q-input" data-qid="5wiv1" data-answer="1.0e-5" data-v-answer="t * 1e-6"
+        data-vary="dn = 1.0..3.3 by 0.1; dg = 1.0..5.0 by 0.1; t = dn * 3 + dg;
+          keep t >= 10 && nice(t, 2) && abs(dg - dn * 2) > dn * 0.1 && abs(dg * 2 - dn * 7) > dn * 0.2">
+        <p class="q-prompt"><span class="q-num">5.</span>During one shift, a worker at a nuclear power station receives an absorbed dose of <span data-v="dn">2.2</span> µGy from slow neutrons (w<sub>R</sub> = 3) and <span data-v="dg">3.4</span> µGy from gamma rays (w<sub>R</sub> = 1). Calculate the worker's total equivalent dose. Type powers of ten like this: 2.5x10-4.</p>
         <div class="answer-row">
           <label class="answer-label" for="nr-dose">Total H =</label>
           <input class="answer" id="nr-dose" type="text" inputmode="decimal" autocomplete="off">
           <span class="answer-unit">Sv</span>
           <button type="button" class="tool q-check">Check</button>
         </div>
-        <p class="mistake" data-value="10">That's right in microsieverts. The answer box is in sieverts: 1 µSv = 1 × 10<sup>−6</sup> Sv.</p>
-        <p class="mistake" data-value="5.6e-6">You've added the absorbed doses. Each one needs multiplying by its own weighting factor first.</p>
-        <p class="mistake" data-value="1.68e-5">You've multiplied both doses by 3. Gamma rays have a weighting factor of 1.</p>
-        <p class="mistake" data-value="6.6e-6">That's the equivalent dose from the neutrons only. Add on the gamma rays' equivalent dose.</p>
-        <p class="mistake" data-value="2.54e-5">That's the weighting factor for fast neutrons (10). These are slow neutrons: w<sub>R</sub> = 3.</p>
-        <p class="mistake" data-value="1.0e-2">Check the prefix: µ (micro) is × 10<sup>−6</sup>, not × 10<sup>−3</sup>.</p>
-        <details class="hint"><summary>Hint</summary><p>Work out an equivalent dose for each type of radiation with H = Dw<sub>R</sub>, then add them.</p><details class="hint"><summary>Another hint</summary><p>Neutrons: H = 2.2 × 10<sup>−6</sup> × 3. Gamma: H = 3.4 × 10<sup>−6</sup> × 1.</p><details class="hint"><summary>Another hint</summary><p>Add the two equivalent doses. Your answer should be in sieverts, so keep the × 10<sup>−6</sup>.</p></details></details></details>
+        <p class="mistake" data-value="10" data-v-value="t">That's right in microsieverts. The answer box is in sieverts: 1 µSv = 1 × 10<sup>−6</sup> Sv.</p>
+        <p class="mistake" data-value="5.6e-6" data-v-value="(dn + dg) * 1e-6">You've added the absorbed doses. Each one needs multiplying by its own weighting factor first.</p>
+        <p class="mistake" data-value="1.68e-5" data-v-value="(dn + dg) * 3e-6">You've multiplied both doses by 3. Gamma rays have a weighting factor of 1.</p>
+        <p class="mistake" data-value="6.6e-6" data-v-value="dn * 3e-6">That's the equivalent dose from the neutrons only. Add on the gamma rays' equivalent dose.</p>
+        <p class="mistake" data-value="2.54e-5" data-v-value="(dn * 10 + dg) * 1e-6">That's the weighting factor for fast neutrons (10). These are slow neutrons: w<sub>R</sub> = 3.</p>
+        <p class="mistake" data-value="1.0e-2" data-v-value="t * 1e-3">Check the prefix: µ (micro) is × 10<sup>−6</sup>, not × 10<sup>−3</sup>.</p>
+        <details class="hint"><summary>Hint</summary><p>Work out an equivalent dose for each type of radiation with H = Dw<sub>R</sub>, then add them.</p><details class="hint"><summary>Another hint</summary><p>Neutrons: H = <span data-v="dn">2.2</span> × 10<sup>−6</sup> × 3. Gamma: H = <span data-v="dg">3.4</span> × 10<sup>−6</sup> × 1.</p><details class="hint"><summary>Another hint</summary><p>Add the two equivalent doses. Your answer should be in sieverts, so keep the × 10<sup>−6</sup>.</p></details></details></details>
         <div class="q-explain">
           <ul class="working">
             <li>H = Dw<sub>R</sub></li>
-            <li>Neutrons: H = 2.2 × 10<sup>−6</sup> × 3 = 6.6 × 10<sup>−6</sup> Sv</li>
-            <li>Gamma: H = 3.4 × 10<sup>−6</sup> × 1 = 3.4 × 10<sup>−6</sup> Sv</li>
-            <li>Total H = 6.6 × 10<sup>−6</sup> + 3.4 × 10<sup>−6</sup> = 1.0 × 10<sup>−5</sup> Sv</li>
+            <li>Neutrons: H = <span data-v="dn">2.2</span> × 10<sup>−6</sup> × 3 = <span data-v="dn * 3|2sf">6.6</span> × 10<sup>−6</sup> Sv</li>
+            <li>Gamma: H = <span data-v="dg">3.4</span> × 10<sup>−6</sup> × 1 = <span data-v="dg">3.4</span> × 10<sup>−6</sup> Sv</li>
+            <li>Total H = <span data-v="dn * 3|2sf">6.6</span> × 10<sup>−6</sup> + <span data-v="dg">3.4</span> × 10<sup>−6</sup> = <span data-v="t / 10|2sf">1.0</span> × 10<sup>−5</sup> Sv</li>
           </ul>
         </div>
         <div class="q-feedback" aria-live="polite"></div>
       </div>
 
-      <div class="q q-input q-challenge" data-qid="5pnlh" data-answer="2000">
-        <p class="q-prompt"><span class="q-tag">Challenge</span><span class="q-num">6.</span>A worker at a nuclear power station receives an equivalent dose of 1.0 × 10<sup>−5</sup> Sv in each shift. The annual limit for this worker is 20 mSv. Calculate how many shifts it would take to reach the annual limit.</p>
+      <div class="q q-input q-challenge" data-qid="5pnlh" data-answer="2000" data-v-answer="2000 / m"
+        data-vary="m = 1.0 | 2.0 | 2.5 | 4.0 | 5.0">
+        <p class="q-prompt"><span class="q-tag">Challenge</span><span class="q-num">6.</span>A worker at a nuclear power station receives an equivalent dose of <span data-v="m">1.0</span> × 10<sup>−5</sup> Sv in each shift. The annual limit for this worker is 20 mSv. Calculate how many shifts it would take to reach the annual limit.</p>
         <div class="answer-row">
           <label class="answer-label" for="nr-shifts">Shifts =</label>
           <input class="answer" id="nr-shifts" type="text" inputmode="decimal" autocomplete="off">
           <button type="button" class="tool q-check">Check</button>
         </div>
-        <p class="mistake" data-value="2000000">Check the prefix on the limit: 20 mSv is 20 × 10<sup>−3</sup> Sv, not 20 Sv.</p>
-        <p class="mistake" data-value="2">Check the powers of ten. 20 mSv = 20 × 10<sup>−3</sup> Sv, and each shift is 1.0 × 10<sup>−5</sup> Sv.</p>
-        <p class="mistake" data-value="0.0005">You've divided the wrong way up. Divide the annual limit by the dose in one shift.</p>
-        <p class="mistake" data-value="200">Check the powers of ten: 10<sup>−3</sup> ÷ 10<sup>−5</sup> = 10<sup>2</sup>, so 20 × 10<sup>2</sup>.</p>
+        <p class="mistake" data-value="2000000" data-v-value="2000000 / m">Check the prefix on the limit: 20 mSv is 20 × 10<sup>−3</sup> Sv, not 20 Sv.</p>
+        <p class="mistake" data-value="2" data-v-value="2 / m">Check the powers of ten. 20 mSv = 20 × 10<sup>−3</sup> Sv, and each shift is <span data-v="m">1.0</span> × 10<sup>−5</sup> Sv.</p>
+        <p class="mistake" data-value="0.0005" data-v-value="m / 2000">You've divided the wrong way up. Divide the annual limit by the dose in one shift.</p>
+        <p class="mistake" data-value="200" data-v-value="200 / m">Check the powers of ten: 10<sup>−3</sup> ÷ 10<sup>−5</sup> = 10<sup>2</sup>, so <span data-v="20 / m|g">20</span> × 10<sup>2</sup>.</p>
         <details class="hint"><summary>Hint</summary><p>Change 20 mSv into sieverts: 20 × 10<sup>−3</sup> Sv.</p><details class="hint"><summary>Another hint</summary><p>Number of shifts = annual limit ÷ dose in one shift.</p></details></details>
         <div class="q-explain">
           <ul class="working">
             <li>Number of shifts = annual limit ÷ dose per shift</li>
-            <li>= 20 × 10<sup>−3</sup> ÷ 1.0 × 10<sup>−5</sup></li>
-            <li>= 2000 shifts</li>
+            <li>= 20 × 10<sup>−3</sup> ÷ <span data-v="m">1.0</span> × 10<sup>−5</sup></li>
+            <li>= <span data-v="2000 / m|int">2000</span> shifts</li>
           </ul>
         </div>
         <div class="q-feedback" aria-live="polite"></div>

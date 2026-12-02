@@ -65,8 +65,9 @@
         <div class="q-feedback" aria-live="polite"></div>
       </div>
 
-      <div class="q q-input" data-qid="5wwx8" data-answer="1.5e-5">
-        <p class="q-prompt"><span class="q-num">2.</span>A hospital radiographer receives an equivalent dose of 0.60 mSv during 40 hours of work. Calculate the equivalent dose rate. Type powers of ten like this: 2.5x10-4.</p>
+      <div class="q q-input" data-qid="5wwx8" data-answer="1.5e-5" data-v-answer="H / 1000 / t"
+        data-vary="H = 0.20..0.90 by 0.05; t = 10..60 by 5; keep H / t >= 0.01 && H / t < 0.1 && nice(H / t * 100, 2)">
+        <p class="q-prompt"><span class="q-num">2.</span>A hospital radiographer receives an equivalent dose of <span data-v="H">0.60</span> mSv during <span data-v="t">40</span> hours of work. Calculate the equivalent dose rate. Type powers of ten like this: 2.5x10-4.</p>
         <ol class="steps">
           <li class="step" data-then="Write it in your jotter, then put the numbers in.">
             <span class="step-name">Formula</span>
@@ -79,9 +80,9 @@
           <li class="step" data-then="Write that line underneath, then solve it. Don't forget the unit.">
             <span class="step-name">Substitute</span>
             <div class="options">
-              <button type="button" class="option" data-feedback="H is the equivalent dose and t is the time. Check which number is which."><span class="eq">Ḣ = <span class="frac"><span>40</span><span>0.60 × 10⁻³</span></span></span></button>
-              <button type="button" class="option" data-feedback="The dose is 0.60 <strong>milli</strong>sieverts. Change it into sieverts before you substitute."><span class="eq">Ḣ = <span class="frac"><span>0.60</span><span>40</span></span></span></button>
-              <button type="button" class="option" data-correct><span class="eq">Ḣ = <span class="frac"><span>0.60 × 10⁻³</span><span>40</span></span></span></button>
+              <button type="button" class="option" data-feedback="H is the equivalent dose and t is the time. Check which number is which."><span class="eq">Ḣ = <span class="frac"><span data-v="t">40</span><span><span data-v="H">0.60</span> × 10⁻³</span></span></span></button>
+              <button type="button" class="option" data-feedback="The dose is 0.60 <strong>milli</strong>sieverts. Change it into sieverts before you substitute." data-vt-data-feedback="The dose is {H} <strong>milli</strong>sieverts. Change it into sieverts before you substitute."><span class="eq">Ḣ = <span class="frac"><span data-v="H">0.60</span><span data-v="t">40</span></span></span></button>
+              <button type="button" class="option" data-correct><span class="eq">Ḣ = <span class="frac"><span><span data-v="H">0.60</span> × 10⁻³</span><span data-v="t">40</span></span></span></button>
             </div>
           </li>
           <li class="step">
@@ -94,23 +95,24 @@
             </div>
           </li>
         </ol>
-        <p class="mistake" data-value="0.015">Have you changed mSv into Sv? Milli means × 10⁻³.</p>
-        <p class="mistake" data-value="0.024">You've multiplied. The dose is divided by the time.</p>
-        <p class="mistake" data-value="24">You've multiplied. The dose is divided by the time, and mSv needs changing into Sv.</p>
-        <p class="mistake" data-value="66667">You've divided the time by the dose. It's the other way round.</p>
-        <p class="mistake" data-value="66.7">You've divided the time by the dose. It's the other way round, and mSv needs changing into Sv.</p>
+        <p class="mistake" data-value="0.015" data-v-value="H / t">Have you changed mSv into Sv? Milli means × 10⁻³.</p>
+        <p class="mistake" data-value="0.024" data-v-value="H / 1000 * t">You've multiplied. The dose is divided by the time.</p>
+        <p class="mistake" data-value="24" data-v-value="H * t">You've multiplied. The dose is divided by the time, and mSv needs changing into Sv.</p>
+        <p class="mistake" data-value="66667" data-v-value="t / (H / 1000)">You've divided the time by the dose. It's the other way round.</p>
+        <p class="mistake" data-value="66.7" data-v-value="t / H">You've divided the time by the dose. It's the other way round, and mSv needs changing into Sv.</p>
         <div class="q-explain">
           <ul class="working">
             <li>Ḣ = <span class="frac"><span>H</span><span>t</span></span></li>
-            <li>Ḣ = <span class="frac"><span>0.60 × 10⁻³</span><span>40</span></span></li>
-            <li>Ḣ = 1.5 × 10⁻⁵ Sv h⁻¹</li>
+            <li>Ḣ = <span class="frac"><span><span data-v="H">0.60</span> × 10⁻³</span><span data-v="t">40</span></span></li>
+            <li>Ḣ = <span data-v="H / t * 100">1.5</span> × 10⁻⁵ Sv h⁻¹</li>
           </ul>
         </div>
         <div class="q-feedback" aria-live="polite"></div>
       </div>
 
-      <div class="q q-input" data-qid="5tx1r" data-answer="4e-5">
-        <p class="q-prompt"><span class="q-num">3.</span>On a long flight, cosmic rays give the passengers an equivalent dose rate of 5.0 µSv h⁻¹. The flight lasts 8.0 hours. Calculate the equivalent dose a passenger receives. Type powers of ten like this: 2.5x10-4.</p>
+      <div class="q q-input" data-qid="5tx1r" data-answer="4e-5" data-v-answer="r * t / 1000000"
+        data-vary="r = 3.0..7.0 by 0.5; t = 5.0..14.0 by 0.5; keep r * t >= 10 && r * t < 100 && nice(r * t, 2) && t != r">
+        <p class="q-prompt"><span class="q-num">3.</span>On a long flight, cosmic rays give the passengers an equivalent dose rate of <span data-v="r">5.0</span> µSv h⁻¹. The flight lasts <span data-v="t">8.0</span> hours. Calculate the equivalent dose a passenger receives. Type powers of ten like this: 2.5x10-4.</p>
         <ol class="steps">
           <li class="step" data-then="Write it in your jotter, then put the numbers in.">
             <span class="step-name">Formula</span>
@@ -123,9 +125,9 @@
           <li class="step" data-then="Write that line underneath, then rearrange it to find H.">
             <span class="step-name">Substitute</span>
             <div class="options">
-              <button type="button" class="option" data-feedback="5.0 µSv h⁻¹ is the dose <strong>rate</strong>, Ḣ. H is what you are trying to find."><span class="eq">Ḣ = <span class="frac"><span>5.0 × 10⁻⁶</span><span>8.0</span></span></span></button>
-              <button type="button" class="option" data-correct><span class="eq">5.0 × 10⁻⁶ = <span class="frac"><span>H</span><span>8.0</span></span></span></button>
-              <button type="button" class="option" data-feedback="The dose rate is 5.0 <strong>micro</strong>sieverts per hour. Change it into sieverts per hour before you substitute."><span class="eq">5.0 = <span class="frac"><span>H</span><span>8.0</span></span></span></button>
+              <button type="button" class="option" data-feedback="5.0 µSv h⁻¹ is the dose <strong>rate</strong>, Ḣ. H is what you are trying to find." data-vt-data-feedback="{r} µSv h⁻¹ is the dose <strong>rate</strong>, Ḣ. H is what you are trying to find."><span class="eq">Ḣ = <span class="frac"><span><span data-v="r">5.0</span> × 10⁻⁶</span><span data-v="t">8.0</span></span></span></button>
+              <button type="button" class="option" data-correct><span class="eq"><span data-v="r">5.0</span> × 10⁻⁶ = <span class="frac"><span>H</span><span data-v="t">8.0</span></span></span></button>
+              <button type="button" class="option" data-feedback="The dose rate is 5.0 <strong>micro</strong>sieverts per hour. Change it into sieverts per hour before you substitute." data-vt-data-feedback="The dose rate is {r} <strong>micro</strong>sieverts per hour. Change it into sieverts per hour before you substitute."><span class="eq"><span data-v="r">5.0</span> = <span class="frac"><span>H</span><span data-v="t">8.0</span></span></span></button>
             </div>
           </li>
           <li class="step">
@@ -138,18 +140,18 @@
             </div>
           </li>
         </ol>
-        <p class="mistake" data-value="40">Have you changed µSv into Sv? Micro means × 10⁻⁶.</p>
-        <p class="mistake" data-value="0.04">You've used × 10⁻³, which is milli. Micro means × 10⁻⁶.</p>
-        <p class="mistake" data-value="6.25e-7">You've divided the dose rate by the time. Rearrange Ḣ = H/t to get H on its own.</p>
-        <p class="mistake" data-value="0.625">You've divided the dose rate by the time. Rearrange Ḣ = H/t to get H on its own, and change µSv into Sv.</p>
-        <p class="mistake" data-value="1600000">You've divided the time by the dose rate. Rearrange Ḣ = H/t to get H on its own.</p>
-        <p class="mistake" data-value="1.6">You've divided the time by the dose rate. Rearrange Ḣ = H/t to get H on its own, and change µSv into Sv.</p>
+        <p class="mistake" data-value="40" data-v-value="r * t">Have you changed µSv into Sv? Micro means × 10⁻⁶.</p>
+        <p class="mistake" data-value="0.04" data-v-value="r * t / 1000">You've used × 10⁻³, which is milli. Micro means × 10⁻⁶.</p>
+        <p class="mistake" data-value="6.25e-7" data-v-value="r / 1000000 / t">You've divided the dose rate by the time. Rearrange Ḣ = H/t to get H on its own.</p>
+        <p class="mistake" data-value="0.625" data-v-value="r / t">You've divided the dose rate by the time. Rearrange Ḣ = H/t to get H on its own, and change µSv into Sv.</p>
+        <p class="mistake" data-value="1600000" data-v-value="t / (r / 1000000)">You've divided the time by the dose rate. Rearrange Ḣ = H/t to get H on its own.</p>
+        <p class="mistake" data-value="1.6" data-v-value="t / r">You've divided the time by the dose rate. Rearrange Ḣ = H/t to get H on its own, and change µSv into Sv.</p>
         <div class="q-explain">
           <ul class="working">
             <li>Ḣ = <span class="frac"><span>H</span><span>t</span></span></li>
-            <li>5.0 × 10⁻⁶ = <span class="frac"><span>H</span><span>8.0</span></span></li>
-            <li>H = 5.0 × 10⁻⁶ × 8.0</li>
-            <li>H = 4.0 × 10⁻⁵ Sv</li>
+            <li><span data-v="r">5.0</span> × 10⁻⁶ = <span class="frac"><span>H</span><span data-v="t">8.0</span></span></li>
+            <li>H = <span data-v="r">5.0</span> × 10⁻⁶ × <span data-v="t">8.0</span></li>
+            <li>H = <span data-v="r * t / 10">4.0</span> × 10⁻⁵ Sv</li>
           </ul>
         </div>
         <div class="q-feedback" aria-live="polite"></div>
@@ -187,26 +189,27 @@
         <div class="q-feedback" aria-live="polite"></div>
       </div>
 
-      <div class="q q-input" data-qid="5eoh0" data-answer="80">
-        <p class="q-prompt"><span class="q-num">6.</span>A technician works in a room where the equivalent dose rate is 0.025 mSv h⁻¹. Her employer allows her to receive an equivalent dose of 2.0 mSv from this job. Calculate the longest time she can work in the room.</p>
+      <div class="q q-input" data-qid="5eoh0" data-answer="80" data-v-answer="t"
+        data-vary="R = 0.010..0.050 by 0.005; H = 1.5..5.0 by 0.5; t = H / R; keep nice(t, 2) && abs(t - round(t, 0)) < 0.000001 && t >= 20 && t <= 400">
+        <p class="q-prompt"><span class="q-num">6.</span>A technician works in a room where the equivalent dose rate is <span data-v="R">0.025</span> mSv h⁻¹. Her employer allows her to receive an equivalent dose of <span data-v="H">2.0</span> mSv from this job. Calculate the longest time she can work in the room.</p>
         <div class="answer-row">
           <label class="answer-label" for="dr-time">t =</label>
           <input class="answer" id="dr-time" type="text" inputmode="decimal" autocomplete="off">
           <span class="answer-unit">hours</span>
           <button type="button" class="tool q-check">Check</button>
         </div>
-        <p class="mistake" data-value="5e-8">You've multiplied. Rearrange Ḣ = H/t to get t on its own.</p>
-        <p class="mistake" data-value="0.05">You've multiplied. Rearrange Ḣ = H/t to get t on its own.</p>
-        <p class="mistake" data-value="0.0125">You've divided the dose rate by the dose. It's the other way round.</p>
-        <p class="mistake" data-value="80000">You've changed only one of the two values out of milli. Both the dose rate and the dose need × 10⁻³.</p>
-        <p class="mistake" data-value="0.08">You've changed only one of the two values out of milli. Both the dose rate and the dose need × 10⁻³.</p>
-        <details class="hint"><summary>Hint</summary><p>Write Ḣ = H/t and put in the two numbers you know. Every hour adds another 0.025 mSv: how many hours until that reaches 2.0 mSv?</p></details>
+        <p class="mistake" data-value="5e-8" data-v-value="R / 1000 * H / 1000">You've multiplied. Rearrange Ḣ = H/t to get t on its own.</p>
+        <p class="mistake" data-value="0.05" data-v-value="R * H">You've multiplied. Rearrange Ḣ = H/t to get t on its own.</p>
+        <p class="mistake" data-value="0.0125" data-v-value="R / H">You've divided the dose rate by the dose. It's the other way round.</p>
+        <p class="mistake" data-value="80000" data-v-value="H / (R / 1000)">You've changed only one of the two values out of milli. Both the dose rate and the dose need × 10⁻³.</p>
+        <p class="mistake" data-value="0.08" data-v-value="H / 1000 / R">You've changed only one of the two values out of milli. Both the dose rate and the dose need × 10⁻³.</p>
+        <details class="hint"><summary>Hint</summary><p>Write Ḣ = H/t and put in the two numbers you know. Every hour adds another <span data-v="R">0.025</span> mSv: how many hours until that reaches <span data-v="H">2.0</span> mSv?</p></details>
         <div class="q-explain">
           <ul class="working">
             <li>Ḣ = <span class="frac"><span>H</span><span>t</span></span></li>
-            <li>0.025 × 10⁻³ = <span class="frac"><span>2.0 × 10⁻³</span><span>t</span></span></li>
-            <li>t = <span class="frac"><span>2.0 × 10⁻³</span><span>0.025 × 10⁻³</span></span></li>
-            <li>t = 80 hours</li>
+            <li><span data-v="R">0.025</span> × 10⁻³ = <span class="frac"><span><span data-v="H">2.0</span> × 10⁻³</span><span>t</span></span></li>
+            <li>t = <span class="frac"><span><span data-v="H">2.0</span> × 10⁻³</span><span><span data-v="R">0.025</span> × 10⁻³</span></span></li>
+            <li>t = <span data-v="t">80</span> hours</li>
           </ul>
         </div>
         <div class="q-feedback" aria-live="polite"></div>

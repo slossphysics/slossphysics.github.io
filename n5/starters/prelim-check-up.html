@@ -77,21 +77,23 @@
         <div class="q-feedback" aria-live="polite"></div>
       </div>
 
-      <div class="q q-input" data-qid="5vdkj" data-answer="0.68">
-        <p class="q-prompt"><span class="q-num">2.</span>A loudspeaker makes a sound of frequency 500 Hz in air. The speed of sound in air is 340 m s⁻¹. Calculate the wavelength of the sound.</p>
+      <div class="q q-input" data-qid="5vdkj" data-answer="0.68" data-v-answer="340 / f"
+        data-vary="who, lo, hi = loudspeaker, 100, 2000 | tuning fork, 250, 1000; f = lo..hi by 10;
+          keep nice(340 / f, 2) && f != 340">
+        <p class="q-prompt"><span class="q-num">2.</span><span data-v="who|A">A loudspeaker</span> makes a sound of frequency <span data-v="f">500</span> Hz in air. The speed of sound in air is 340 m s⁻¹. Calculate the wavelength of the sound.</p>
         <div class="answer-row">
           <label class="answer-label" for="pc-wavelength">λ =</label>
           <input class="answer" id="pc-wavelength" type="text" inputmode="decimal" autocomplete="off">
           <span class="answer-unit">m</span>
           <button type="button" class="tool q-check">Check</button>
         </div>
-        <p class="mistake" data-value="170000">You've multiplied. Rearrange v = fλ to get λ on its own.</p>
-        <p class="mistake" data-value="1.47">You've divided the frequency by the speed. Rearrange v = fλ to get λ on its own.</p>
+        <p class="mistake" data-value="170000" data-v-value="340 * f">You've multiplied. Rearrange v = fλ to get λ on its own.</p>
+        <p class="mistake" data-value="1.47" data-v-value="f / 340">You've divided the frequency by the speed. Rearrange v = fλ to get λ on its own.</p>
         <div class="q-explain">
           <ul class="working">
             <li>v = fλ</li>
-            <li>340 = 500 × λ</li>
-            <li>λ = 0.68 m</li>
+            <li>340 = <span data-v="f">500</span> × λ</li>
+            <li>λ = <span data-v="340 / f|2sf">0.68</span> m</li>
           </ul>
         </div>
         <div class="q-feedback" aria-live="polite"></div>
@@ -159,43 +161,46 @@
         <div class="q-feedback" aria-live="polite"></div>
       </div>
 
-      <div class="q q-input" data-qid="5fsxx" data-answer="4">
-        <p class="q-prompt"><span class="q-num">7.</span>A worker's hand absorbs a dose of 0.40 mGy from fast neutrons. The radiation weighting factor for fast neutrons is 10. Calculate the equivalent dose.</p>
+      <div class="q q-input" data-qid="5fsxx" data-answer="4" data-v-answer="d * w"
+        data-vary="rad, w = fast neutrons, 10 | slow neutrons, 3 | alpha particles, 20; d = 0.10..0.90 by 0.05;
+          keep nice(d * w, 2)">
+        <p class="q-prompt"><span class="q-num">7.</span>A worker's hand absorbs a dose of <span data-v="d">0.40</span> mGy from <span data-v="rad">fast neutrons</span>. The radiation weighting factor for <span data-v="rad">fast neutrons</span> is <span data-v="w">10</span>. Calculate the equivalent dose.</p>
         <div class="answer-row">
           <label class="answer-label" for="pc-dose">H =</label>
           <input class="answer" id="pc-dose" type="text" inputmode="decimal" autocomplete="off">
           <span class="answer-unit">mSv</span>
           <button type="button" class="tool q-check">Check</button>
         </div>
-        <p class="mistake" data-value="0.04">You've divided. Equivalent dose is absorbed dose <strong>multiplied</strong> by the weighting factor.</p>
-        <p class="mistake" data-value="0.004">That's the answer in Sv. The unit box says mSv.</p>
+        <p class="mistake" data-value="0.04" data-v-value="d / w">You've divided. Equivalent dose is absorbed dose <strong>multiplied</strong> by the weighting factor.</p>
+        <p class="mistake" data-value="0.004" data-v-value="d * w / 1000">That's the answer in Sv. The unit box says mSv.</p>
         <div class="q-explain">
           <ul class="working">
             <li>H = Dw<sub>R</sub></li>
-            <li>H = 0.40 × 10</li>
-            <li>H = 4.0 mSv</li>
+            <li>H = <span data-v="d">0.40</span> × <span data-v="w">10</span></li>
+            <li>H = <span data-v="d * w|2sf">4.0</span> mSv</li>
           </ul>
         </div>
         <div class="q-feedback" aria-live="polite"></div>
       </div>
 
-      <div class="q q-input" data-qid="50syl" data-answer="12">
-        <p class="q-prompt"><span class="q-num">8.</span>The activity of a radioactive source falls from 800 kBq to 100 kBq in 36 hours. What is its half-life?</p>
+      <div class="q q-input" data-qid="50syl" data-answer="12" data-v-answer="hl"
+        data-vary="unit = hours | days | minutes; hl = 4..20; a = 160..1600 by 80">
+        <p class="q-prompt"><span class="q-num">8.</span>The activity of a radioactive source falls from <span data-v="a">800</span> kBq to <span data-v="a / 8|int">100</span> kBq in <span data-v="hl * 3|int">36</span> <span data-v="unit">hours</span>. What is its half-life?</p>
         <div class="answer-row">
           <label class="answer-label" for="pc-half-life">half-life =</label>
           <input class="answer" id="pc-half-life" type="text" inputmode="decimal" autocomplete="off">
-          <span class="answer-unit">hours</span>
+          <span class="answer-unit" data-v="unit">hours</span>
           <button type="button" class="tool q-check">Check</button>
         </div>
-        <p class="mistake" data-value="4.5">You've divided 36 by 8. Count how many times the activity <strong>halves</strong> to get from 800 down to 100.</p>
-        <p class="mistake" data-value="18">That's just half of 36 hours. Count how many times the activity <strong>halves</strong> to get from 800 down to 100.</p>
-        <p class="mistake" data-value="9">The activity doesn't halve four times. Write it out: 800, then half of that, and so on, until you reach 100.</p>
-        <details class="hint"><summary>Hint</summary><p>Half-life is the time for the activity to halve. Start at 800 and keep halving. How many halvings to reach 100?</p></details>
+        <p class="mistake" data-value="4.5" data-v-value="hl * 3 / 8">You've divided <span data-v="hl * 3|int">36</span> by 8. Count how many times the activity <strong>halves</strong> to get from <span data-v="a">800</span> down to <span data-v="a / 8|int">100</span>.</p>
+        <p class="mistake" data-value="18" data-v-value="hl * 3 / 2">That's just half of <span data-v="hl * 3|int">36</span> <span data-v="unit">hours</span>. Count how many times the activity <strong>halves</strong> to get from <span data-v="a">800</span> down to <span data-v="a / 8|int">100</span>.</p>
+        <p class="mistake" data-value="9" data-v-value="hl * 3 / 4">The activity doesn't halve four times. Write it out: <span data-v="a">800</span>, then half of that, and so on, until you reach <span data-v="a / 8|int">100</span>.</p>
+        <details class="hint"><summary>Hint</summary><p>Half-life is the time for the activity to halve. Start at <span data-v="a">800</span> and keep halving. How many halvings to reach <span data-v="a / 8|int">100</span>?</p></details>
         <div class="q-explain">
           <ul class="working">
-            <li>800 → 400 → 200 → 100 kBq is 3 half-lives</li>
-            <li>half-life = 36 ÷ 3</li>
-            <li>half-life = 12 hours</li>
+            <li><span data-v="a">800</span> → <span data-v="a / 2|int">400</span> → <span data-v="a / 4|int">200</span> → <span data-v="a / 8|int">100</span> kBq is 3 half-lives</li>
+            <li>half-life = <span data-v="hl * 3|int">36</span> ÷ 3</li>
+            <li>half-life = <span data-v="hl">12</span> <span data-v="unit">hours</span></li>
           </ul>
         </div>
         <div class="q-feedback" aria-live="polite"></div>
@@ -228,25 +233,26 @@
         <div class="q-feedback" aria-live="polite"></div>
       </div>
 
-      <div class="q q-input" data-qid="5wrhy" data-answer="3600">
-        <p class="q-prompt"><span class="q-num">10.</span>A 60 W lamp transfers 216 kJ of energy. Calculate how long it was switched on for.</p>
+      <div class="q q-input" data-qid="5wrhy" data-answer="3600" data-v-answer="h * 3600"
+        data-vary="h, hw = 0.5, 30 minutes | 1, 1 hour | 1.5, 1.5 hours | 2, 2 hours; p = 20..100 by 10; e = p * h * 3.6">
+        <p class="q-prompt"><span class="q-num">10.</span>A <span data-v="p">60</span> W lamp transfers <span data-v="e|int">216</span> kJ of energy. Calculate how long it was switched on for.</p>
         <div class="answer-row">
           <label class="answer-label" for="pc-time">t =</label>
           <input class="answer" id="pc-time" type="text" inputmode="decimal" autocomplete="off">
           <span class="answer-unit">s</span>
           <button type="button" class="tool q-check">Check</button>
         </div>
-        <p class="mistake" data-value="3.6">Change kJ to J first: 216 kJ = 216 000 J.</p>
-        <p class="mistake" data-value="12960">You've multiplied. Rearrange P = E / t to get t on its own.</p>
-        <p class="mistake" data-value="12960000">You've multiplied. Rearrange P = E / t to get t on its own.</p>
-        <p class="mistake" data-value="0.000278">You've divided the power by the energy. Rearrange P = E / t to get t on its own.</p>
+        <p class="mistake" data-value="3.6" data-v-value="e / p">Change kJ to J first: <span data-v="e|int">216</span> kJ = <span data-v="e|int">216</span> 000 J.</p>
+        <p class="mistake" data-value="12960" data-v-value="p * e">You've multiplied. Rearrange P = E / t to get t on its own.</p>
+        <p class="mistake" data-value="12960000" data-v-value="p * e * 1000">You've multiplied. Rearrange P = E / t to get t on its own.</p>
+        <p class="mistake" data-value="0.000278" data-v-value="p / (e * 1000)">You've divided the power by the energy. Rearrange P = E / t to get t on its own.</p>
         <div class="q-explain">
           <ul class="working">
             <li>P = E / t</li>
-            <li>60 = 216 000 / t</li>
-            <li>t = 3600 s</li>
+            <li><span data-v="p">60</span> = <span data-v="e|int">216</span> 000 / t</li>
+            <li>t = <span data-v="h * 3600|int">3600</span> s</li>
           </ul>
-          That's exactly 1 hour.
+          That's exactly <span data-v="hw">1 hour</span>.
         </div>
         <div class="q-feedback" aria-live="polite"></div>
       </div>
@@ -343,24 +349,26 @@
         <div class="q-feedback" aria-live="polite"></div>
       </div>
 
-      <div class="q q-input" data-qid="528g3" data-answer="-1.5">
-        <p class="q-prompt"><span class="q-num">14.</span>A cyclist slows down from 9.0 m s⁻¹ to 3.0 m s⁻¹ in 4.0 s. Calculate the cyclist's acceleration.</p>
+      <div class="q q-input" data-qid="528g3" data-answer="-1.5" data-v-answer="(v - u) / t"
+        data-vary="who, hi = cyclist, 10.0 | runner, 8.0; u = 4.0..hi by 0.5; v = 1.0..u - 1.0 by 0.5; t = 2.0..8.0 by 0.5;
+          d = (u - v) / t; keep nice(d, 2) && d >= 0.5 && d <= 3 && abs(u - v * 2) > 0.5">
+        <p class="q-prompt"><span class="q-num">14.</span><span data-v="who|A">A cyclist</span> slows down from <span data-v="u">9.0</span> m s⁻¹ to <span data-v="v">3.0</span> m s⁻¹ in <span data-v="t">4.0</span> s. Calculate the <span data-v="who">cyclist</span>'s acceleration.</p>
         <div class="answer-row">
           <label class="answer-label" for="pc-accel">a =</label>
           <input class="answer" id="pc-accel" type="text" inputmode="decimal" autocomplete="off">
           <span class="answer-unit">m s⁻²</span>
           <button type="button" class="tool q-check">Check</button>
         </div>
-        <p class="mistake" data-value="1.5">Nearly. v is the <strong>final</strong> velocity, so v − u = 3.0 − 9.0. The cyclist is slowing down, so the answer is negative: type a minus sign.</p>
-        <p class="mistake" data-value="3">You've added the velocities. Acceleration is the <strong>change</strong> in velocity, v − u, divided by time.</p>
-        <p class="mistake" data-value="0.75">That's just the final velocity divided by the time. Use the <strong>change</strong> in velocity, v − u.</p>
+        <p class="mistake" data-value="1.5" data-v-value="(u - v) / t">Nearly. v is the <strong>final</strong> velocity, so v − u = <span data-v="v">3.0</span> − <span data-v="u">9.0</span>. The <span data-v="who">cyclist</span> is slowing down, so the answer is negative: type a minus sign.</p>
+        <p class="mistake" data-value="3" data-v-value="(u + v) / t">You've added the velocities. Acceleration is the <strong>change</strong> in velocity, v − u, divided by time.</p>
+        <p class="mistake" data-value="0.75" data-v-value="v / t">That's just the final velocity divided by the time. Use the <strong>change</strong> in velocity, v − u.</p>
         <div class="q-explain">
           <ul class="working">
             <li>a = (v − u) / t</li>
-            <li>a = (3.0 − 9.0) / 4.0</li>
-            <li>a = −1.5 m s⁻²</li>
+            <li>a = (<span data-v="v">3.0</span> − <span data-v="u">9.0</span>) / <span data-v="t">4.0</span></li>
+            <li>a = −<span data-v="d|2sf">1.5</span> m s⁻²</li>
           </ul>
-          The minus sign shows the cyclist is slowing down (decelerating).
+          The minus sign shows the <span data-v="who">cyclist</span> is slowing down (decelerating).
         </div>
         <div class="q-feedback" aria-live="polite"></div>
       </div>
@@ -400,25 +408,27 @@
         <div class="q-feedback" aria-live="polite"></div>
       </div>
 
-      <div class="q q-input" data-qid="5xvoe" data-answer="9.9">
-        <p class="q-prompt"><span class="q-num">16.</span>A ball of mass 0.50 kg is dropped from a height of 5.0 m. Assuming no energy is lost, calculate its speed just before it hits the ground.</p>
+      <div class="q q-input" data-qid="5xvoe" data-answer="9.9" data-v-answer="sqrt(19.6 * h)"
+        data-vary="m = 0.20..0.90 by 0.10; h = 1.0..5.0 by 0.5; ep = m * 9.8 * h; v = sqrt(19.6 * h);
+          keep nice(ep, 3) && abs(ep - v) > v * 0.05 && abs(ep - sqrt(9.8 * h)) > ep * 0.05 && abs(ep - 9.8 * h) > ep * 0.05">
+        <p class="q-prompt"><span class="q-num">16.</span>A ball of mass <span data-v="m">0.50</span> kg is dropped from a height of <span data-v="h">5.0</span> m. Assuming no energy is lost, calculate its speed just before it hits the ground.</p>
         <div class="answer-row">
           <label class="answer-label" for="pc-energy">v =</label>
           <input class="answer" id="pc-energy" type="text" inputmode="decimal" autocomplete="off">
           <span class="answer-unit">m s⁻¹</span>
           <button type="button" class="tool q-check">Check</button>
         </div>
-        <p class="mistake" data-value="24.5">That's the potential energy it loses, in J. Now use E<sub>k</sub> = ½mv² to find its speed.</p>
-        <p class="mistake" data-value="98">That's v². Take the square root.</p>
-        <p class="mistake" data-value="7">Don't forget the ½ in E<sub>k</sub> = ½mv².</p>
-        <p class="mistake" data-value="49">Don't forget the ½ in E<sub>k</sub> = ½mv², and take the square root at the end.</p>
+        <p class="mistake" data-value="24.5" data-v-value="ep">That's the potential energy it loses, in J. Now use E<sub>k</sub> = ½mv² to find its speed.</p>
+        <p class="mistake" data-value="98" data-v-value="19.6 * h">That's v². Take the square root.</p>
+        <p class="mistake" data-value="7" data-v-value="sqrt(9.8 * h)">Don't forget the ½ in E<sub>k</sub> = ½mv².</p>
+        <p class="mistake" data-value="49" data-v-value="9.8 * h">Don't forget the ½ in E<sub>k</sub> = ½mv², and take the square root at the end.</p>
         <details class="hint"><summary>Hint</summary><p>The E<sub>p</sub> it loses on the way down all becomes E<sub>k</sub>. Find E<sub>p</sub> first.</p></details>
         <div class="q-explain">
           <ul class="working">
-            <li>E<sub>p</sub> = mgh = 0.50 × 9.8 × 5.0 = 24.5 J</li>
+            <li>E<sub>p</sub> = mgh = <span data-v="m">0.50</span> × 9.8 × <span data-v="h">5.0</span> = <span data-v="ep|g">24.5</span> J</li>
             <li>E<sub>k</sub> = ½mv²</li>
-            <li>24.5 = ½ × 0.50 × v²</li>
-            <li>v = 9.9 m s⁻¹</li>
+            <li><span data-v="ep|g">24.5</span> = ½ × <span data-v="m">0.50</span> × v²</li>
+            <li>v = <span data-v="v|2sf">9.9</span> m s⁻¹</li>
           </ul>
         </div>
         <div class="q-feedback" aria-live="polite"></div>
@@ -504,26 +514,29 @@
         <div class="q-feedback" aria-live="polite"></div>
       </div>
 
-      <div class="q q-input q-challenge" data-qid="5qgph" data-answer="1.3">
-        <p class="q-prompt"><span class="q-tag">Challenge</span><span class="q-num">21.</span>A space probe of mass 800 kg is landing on Mars, where g = 3.7 N kg⁻¹. Its engine pushes upwards with a force of 4000 N. Calculate the size of the probe's acceleration.</p>
+      <div class="q q-input q-challenge" data-qid="5qgph" data-answer="1.3" data-v-answer="a"
+        data-vary="place, g = Mars, 3.7 | the Moon, 1.6; m = 400..1200 by 100; f = 1000..8000 by 500;
+          a = (f - m * g) / m; e = f / m - 9.8;
+          keep nice(a, 2) && a >= 0.5 && a <= 3 && abs(abs(e) - a) > a * 0.03 && abs(abs(e) - f / m) > f / m * 0.03">
+        <p class="q-prompt"><span class="q-tag">Challenge</span><span class="q-num">21.</span>A space probe of mass <span data-v="m">800</span> kg is landing on <span data-v="place">Mars</span>, where g = <span data-v="g">3.7</span> N kg⁻¹. Its engine pushes upwards with a force of <span data-v="f">4000</span> N. Calculate the size of the probe's acceleration.</p>
         <div class="answer-row">
           <label class="answer-label" for="pc-mars">a =</label>
           <input class="answer" id="pc-mars" type="text" inputmode="decimal" autocomplete="off">
           <span class="answer-unit">m s⁻²</span>
           <button type="button" class="tool q-check">Check</button>
         </div>
-        <p class="mistake" data-value="5">That's the engine force divided by the mass. The probe's weight acts downwards too.</p>
-        <p class="mistake" data-value="8.7">You've added the weight to the engine force. They act in opposite directions.</p>
-        <p class="mistake" data-value="-4.8">You've used g on Earth (9.8 N kg⁻¹). The probe is on Mars.</p>
-        <p class="mistake" data-value="4.8">You've used g on Earth (9.8 N kg⁻¹). The probe is on Mars.</p>
+        <p class="mistake" data-value="5" data-v-value="f / m">That's the engine force divided by the mass. The probe's weight acts downwards too.</p>
+        <p class="mistake" data-value="8.7" data-v-value="(f + m * g) / m">You've added the weight to the engine force. They act in opposite directions.</p>
+        <p class="mistake" data-value="-4.8" data-v-value="e">You've used g on Earth (9.8 N kg⁻¹). The probe is on <span data-v="place">Mars</span>.</p>
+        <p class="mistake" data-value="4.8" data-v-value="-e">You've used g on Earth (9.8 N kg⁻¹). The probe is on <span data-v="place">Mars</span>.</p>
         <details class="hint"><summary>Hint</summary><p>Two forces act on the probe: the engine force up and its weight down. Find its weight first.</p></details>
         <div class="q-explain">
           <ul class="working">
-            <li>W = mg = 800 × 3.7 = 2960 N</li>
-            <li>F = 4000 − 2960 = 1040 N (upwards)</li>
+            <li>W = mg = <span data-v="m">800</span> × <span data-v="g">3.7</span> = <span data-v="m * g|int">2960</span> N</li>
+            <li>F = <span data-v="f">4000</span> − <span data-v="m * g|int">2960</span> = <span data-v="f - m * g|int">1040</span> N (upwards)</li>
             <li>F = ma</li>
-            <li>1040 = 800 × a</li>
-            <li>a = 1.3 m s⁻²</li>
+            <li><span data-v="f - m * g|int">1040</span> = <span data-v="m">800</span> × a</li>
+            <li>a = <span data-v="a|2sf">1.3</span> m s⁻²</li>
           </ul>
           The unbalanced force is upwards, so if the probe is falling it slows down for a gentle landing.
         </div>

@@ -84,8 +84,9 @@
         <div class="q-feedback" aria-live="polite"></div>
       </div>
 
-      <div class="q q-input" data-qid="52byt" data-answer="0.4">
-        <p class="q-prompt"><span class="q-num">3.</span>A sample of tissue has a mass of 0.50 kg. It absorbs 0.20 J of energy from a radioactive source. Calculate the absorbed dose.</p>
+      <div class="q q-input" data-qid="52byt" data-answer="0.4" data-v-answer="D"
+        data-vary="m = 0.20..0.80 by 0.10; E = 0.10..0.60 by 0.05; D = E / m; keep nice(D, 2) && E != m && D >= 0.1 && D <= 2">
+        <p class="q-prompt"><span class="q-num">3.</span>A sample of tissue has a mass of <span data-v="m">0.50</span> kg. It absorbs <span data-v="E">0.20</span> J of energy from a radioactive source. Calculate the absorbed dose.</p>
         <ol class="steps">
           <li class="step" data-then="Write it in your jotter, then put the numbers in.">
             <span class="step-name">Formula</span>
@@ -98,9 +99,9 @@
           <li class="step" data-then="Write that line underneath, then solve it. Don't forget the unit.">
             <span class="step-name">Substitute</span>
             <div class="options">
-              <button type="button" class="option" data-feedback="E is the energy and m is the mass. Check which number is which."><span class="eq">D = <span class="frac"><span>0.50</span><span>0.20</span></span></span></button>
-              <button type="button" class="option" data-feedback="In D = E/m the energy is <strong>divided</strong> by the mass."><span class="eq">D = 0.20 × 0.50</span></button>
-              <button type="button" class="option" data-correct><span class="eq">D = <span class="frac"><span>0.20</span><span>0.50</span></span></span></button>
+              <button type="button" class="option" data-feedback="E is the energy and m is the mass. Check which number is which."><span class="eq">D = <span class="frac"><span data-v="m">0.50</span><span data-v="E">0.20</span></span></span></button>
+              <button type="button" class="option" data-feedback="In D = E/m the energy is <strong>divided</strong> by the mass."><span class="eq">D = <span data-v="E">0.20</span> × <span data-v="m">0.50</span></span></button>
+              <button type="button" class="option" data-correct><span class="eq">D = <span class="frac"><span data-v="E">0.20</span><span data-v="m">0.50</span></span></span></button>
             </div>
           </li>
           <li class="step">
@@ -113,20 +114,21 @@
             </div>
           </li>
         </ol>
-        <p class="mistake" data-value="0.1">You've multiplied. The energy is divided by the mass.</p>
-        <p class="mistake" data-value="2.5">You've divided the mass by the energy. It's the other way round.</p>
+        <p class="mistake" data-value="0.1" data-v-value="E * m">You've multiplied. The energy is divided by the mass.</p>
+        <p class="mistake" data-value="2.5" data-v-value="m / E">You've divided the mass by the energy. It's the other way round.</p>
         <div class="q-explain">
           <ul class="working">
             <li>D = <span class="frac"><span>E</span><span>m</span></span></li>
-            <li>D = <span class="frac"><span>0.20</span><span>0.50</span></span></li>
-            <li>D = 0.40 Gy</li>
+            <li>D = <span class="frac"><span data-v="E">0.20</span><span data-v="m">0.50</span></span></li>
+            <li>D = <span data-v="D">0.40</span> Gy</li>
           </ul>
         </div>
         <div class="q-feedback" aria-live="polite"></div>
       </div>
 
-      <div class="q q-input" data-qid="5u0my" data-answer="0.5">
-        <p class="q-prompt"><span class="q-num">4.</span>A tumour has a mass of 0.25 kg. During one treatment it receives an absorbed dose of 2.0 Gy. Calculate the energy the tumour absorbs.</p>
+      <div class="q q-input" data-qid="5u0my" data-answer="0.5" data-v-answer="E"
+        data-vary="m = 0.10 | 0.15 | 0.20 | 0.25 | 0.30 | 0.40 | 0.50; D = 1.5..3.0 by 0.5; E = D * m; keep nice(E, 2)">
+        <p class="q-prompt"><span class="q-num">4.</span>A tumour has a mass of <span data-v="m">0.25</span> kg. During one treatment it receives an absorbed dose of <span data-v="D">2.0</span> Gy. Calculate the energy the tumour absorbs.</p>
         <ol class="steps">
           <li class="step" data-then="Write it in your jotter, then put the numbers in.">
             <span class="step-name">Formula</span>
@@ -139,9 +141,9 @@
           <li class="step" data-then="Write that line underneath, then rearrange it to find E.">
             <span class="step-name">Substitute</span>
             <div class="options">
-              <button type="button" class="option" data-feedback="D is the absorbed dose and m is the mass. Check which number is which."><span class="eq">0.25 = <span class="frac"><span>E</span><span>2.0</span></span></span></button>
-              <button type="button" class="option" data-correct><span class="eq">2.0 = <span class="frac"><span>E</span><span>0.25</span></span></span></button>
-              <button type="button" class="option" data-feedback="2.0 Gy is the dose, D, not the energy. Put each number where its letter is in D = E/m."><span class="eq">D = <span class="frac"><span>2.0</span><span>0.25</span></span></span></button>
+              <button type="button" class="option" data-feedback="D is the absorbed dose and m is the mass. Check which number is which."><span class="eq"><span data-v="m">0.25</span> = <span class="frac"><span>E</span><span data-v="D">2.0</span></span></span></button>
+              <button type="button" class="option" data-correct><span class="eq"><span data-v="D">2.0</span> = <span class="frac"><span>E</span><span data-v="m">0.25</span></span></span></button>
+              <button type="button" class="option" data-feedback="2.0 Gy is the dose, D, not the energy. Put each number where its letter is in D = E/m." data-vt-data-feedback="{D} Gy is the dose, D, not the energy. Put each number where its letter is in D = E/m."><span class="eq">D = <span class="frac"><span data-v="D">2.0</span><span data-v="m">0.25</span></span></span></button>
             </div>
           </li>
           <li class="step">
@@ -154,14 +156,14 @@
             </div>
           </li>
         </ol>
-        <p class="mistake" data-value="8">You've divided the dose by the mass. Rearrange 2.0 = E / 0.25 to get E on its own.</p>
-        <p class="mistake" data-value="0.125">You've divided the mass by the dose. Rearrange 2.0 = E / 0.25 to get E on its own.</p>
+        <p class="mistake" data-value="8" data-v-value="D / m">You've divided the dose by the mass. Rearrange <span data-v="D">2.0</span> = E / <span data-v="m">0.25</span> to get E on its own.</p>
+        <p class="mistake" data-value="0.125" data-v-value="m / D">You've divided the mass by the dose. Rearrange <span data-v="D">2.0</span> = E / <span data-v="m">0.25</span> to get E on its own.</p>
         <div class="q-explain">
           <ul class="working">
             <li>D = <span class="frac"><span>E</span><span>m</span></span></li>
-            <li>2.0 = <span class="frac"><span>E</span><span>0.25</span></span></li>
-            <li>E = 2.0 × 0.25</li>
-            <li>E = 0.50 J</li>
+            <li><span data-v="D">2.0</span> = <span class="frac"><span>E</span><span data-v="m">0.25</span></span></li>
+            <li>E = <span data-v="D">2.0</span> × <span data-v="m">0.25</span></li>
+            <li>E = <span data-v="E">0.50</span> J</li>
           </ul>
         </div>
         <div class="q-feedback" aria-live="polite"></div>
@@ -178,45 +180,48 @@
         <div class="q-feedback" aria-live="polite"></div>
       </div>
 
-      <div class="q q-input" data-qid="5qgvy" data-answer="0.015">
-        <p class="q-prompt"><span class="q-num">6.</span>During an X-ray, a hand of mass 0.40 kg absorbs 6.0 mJ of energy. Calculate the absorbed dose. Type powers of ten like this: 2.5x10-4.</p>
+      <div class="q q-input" data-qid="5qgvy" data-answer="0.015" data-v-answer="D"
+        data-vary="m = 0.30 | 0.40 | 0.50; E = 2.0..9.0 by 0.5; D = E / 1000 / m; keep D >= 0.01 && D < 0.1 && nice(D, 2)">
+        <p class="q-prompt"><span class="q-num">6.</span>During an X-ray, a hand of mass <span data-v="m">0.40</span> kg absorbs <span data-v="E">6.0</span> mJ of energy. Calculate the absorbed dose. Type powers of ten like this: 2.5x10-4.</p>
         <div class="answer-row">
           <label class="answer-label" for="ad-milli">D =</label>
           <input class="answer" id="ad-milli" type="text" inputmode="decimal" autocomplete="off">
           <span class="answer-unit">Gy</span>
           <button type="button" class="tool q-check">Check</button>
         </div>
-        <p class="mistake" data-value="15">Have you changed mJ into J? Milli means × 10⁻³.</p>
-        <p class="mistake" data-value="0.0024">You've multiplied. The energy is divided by the mass.</p>
-        <p class="mistake" data-value="2.4">You've multiplied. The energy is divided by the mass, and mJ needs changing into J.</p>
-        <p class="mistake" data-value="66.7">You've divided the mass by the energy. It's the other way round.</p>
-        <p class="mistake" data-value="0.0667">You've divided the mass by the energy. It's the other way round, and mJ needs changing into J.</p>
-        <details class="hint"><summary>Hint</summary><p>Milli means × 10⁻³. Write 6.0 mJ as 6.0 × 10⁻³ J before you substitute.</p></details>
+        <p class="mistake" data-value="15" data-v-value="E / m">Have you changed mJ into J? Milli means × 10⁻³.</p>
+        <p class="mistake" data-value="0.0024" data-v-value="E / 1000 * m">You've multiplied. The energy is divided by the mass.</p>
+        <p class="mistake" data-value="2.4" data-v-value="E * m">You've multiplied. The energy is divided by the mass, and mJ needs changing into J.</p>
+        <p class="mistake" data-value="66.7" data-v-value="m / (E / 1000)">You've divided the mass by the energy. It's the other way round.</p>
+        <p class="mistake" data-value="0.0667" data-v-value="m / E">You've divided the mass by the energy. It's the other way round, and mJ needs changing into J.</p>
+        <details class="hint"><summary>Hint</summary><p>Milli means × 10⁻³. Write <span data-v="E">6.0</span> mJ as <span data-v="E">6.0</span> × 10⁻³ J before you substitute.</p></details>
         <div class="q-explain">
           <ul class="working">
             <li>D = <span class="frac"><span>E</span><span>m</span></span></li>
-            <li>D = <span class="frac"><span>6.0 × 10⁻³</span><span>0.40</span></span></li>
-            <li>D = 1.5 × 10⁻² Gy</li>
+            <li>D = <span class="frac"><span><span data-v="E">6.0</span> × 10⁻³</span><span data-v="m">0.40</span></span></li>
+            <li>D = <span data-v="D * 100">1.5</span> × 10⁻² Gy</li>
           </ul>
         </div>
         <div class="q-feedback" aria-live="polite"></div>
       </div>
 
-      <div class="q q-input q-challenge" data-qid="51a8l" data-answer="8">
-        <p class="q-prompt"><span class="q-tag">Challenge</span><span class="q-num">7.</span>A tumour of mass 0.20 kg absorbs 0.050 J of energy in each radiotherapy session. The doctors want the tumour to receive a total absorbed dose of 2.0 Gy. How many sessions are needed?</p>
+      <div class="q q-input q-challenge" data-qid="51a8l" data-answer="8" data-v-answer="n"
+        data-vary="m = 0.10 | 0.20 | 0.25 | 0.40 | 0.50; d1 = 0.10 | 0.20 | 0.25 | 0.40 | 0.50; n = 4..12; E = d1 * m; Dt = n * d1;
+          keep nice(E, 2) && nice(Dt, 2) && Dt <= 6 && abs(n * m - 1) > 0.01">
+        <p class="q-prompt"><span class="q-tag">Challenge</span><span class="q-num">7.</span>A tumour of mass <span data-v="m">0.20</span> kg absorbs <span data-v="E">0.050</span> J of energy in each radiotherapy session. The doctors want the tumour to receive a total absorbed dose of <span data-v="Dt">2.0</span> Gy. How many sessions are needed?</p>
         <div class="answer-row">
           <label class="answer-label" for="ad-sessions">number of sessions =</label>
           <input class="answer" id="ad-sessions" type="text" inputmode="decimal" autocomplete="off">
           <button type="button" class="tool q-check">Check</button>
         </div>
-        <p class="mistake" data-value="0.25">That's the absorbed dose from one session, in Gy. How many of those add up to 2.0 Gy?</p>
-        <p class="mistake" data-value="40">You've divided the total dose by the energy. Find the absorbed dose from one session first.</p>
-        <p class="mistake" data-value="0.4">That's the total energy needed, in J. How many sessions of 0.050 J is that?</p>
-        <details class="hint"><summary>Hint</summary><p>Start with one session: what absorbed dose does 0.050 J give to 0.20 kg?</p></details>
+        <p class="mistake" data-value="0.25" data-v-value="d1">That's the absorbed dose from one session, in Gy. How many of those add up to <span data-v="Dt">2.0</span> Gy?</p>
+        <p class="mistake" data-value="40" data-v-value="Dt / E">You've divided the total dose by the energy. Find the absorbed dose from one session first.</p>
+        <p class="mistake" data-value="0.4" data-v-value="Dt * m">That's the total energy needed, in J. How many sessions of <span data-v="E">0.050</span> J is that?</p>
+        <details class="hint"><summary>Hint</summary><p>Start with one session: what absorbed dose does <span data-v="E">0.050</span> J give to <span data-v="m">0.20</span> kg?</p></details>
         <div class="q-explain">
           <ul class="working">
-            <li>D = <span class="frac"><span>E</span><span>m</span></span> = <span class="frac"><span>0.050</span><span>0.20</span></span> = 0.25 Gy in each session</li>
-            <li>number of sessions = <span class="frac"><span>2.0</span><span>0.25</span></span> = 8</li>
+            <li>D = <span class="frac"><span>E</span><span>m</span></span> = <span class="frac"><span data-v="E">0.050</span><span data-v="m">0.20</span></span> = <span data-v="d1">0.25</span> Gy in each session</li>
+            <li>number of sessions = <span class="frac"><span data-v="Dt">2.0</span><span data-v="d1">0.25</span></span> = <span data-v="n">8</span></li>
           </ul>
         </div>
         <div class="q-feedback" aria-live="polite"></div>

@@ -53,26 +53,31 @@
       <button type="button" class="tool" data-reset>Reset</button>
     </div>
 
-      <div class="q q-input" data-qid="5l3np" data-answer="1.333" data-tol="0.03">
-        <p class="q-prompt"><span class="q-num">1.</span>Light gates are 0.80 m apart. The times are 0.62 s, 0.58 s and 0.60 s. What is the average speed?</p>
+      <div class="q q-input" data-qid="5l3np" data-answer="1.333" data-tol="0.03" data-v-answer="v"
+        data-vary="d = 0.40..1.20 by 0.05; t1 = 0.25..0.80 by 0.01; t2 = t1 - 0.05..t1 + 0.05 by 0.01; t3 = t1 - 0.05..t1 + 0.05 by 0.01;
+          tm = (t1 + t2 + t3) / 3; v = d / tm;
+          keep nice(tm, 2) && t1 != t2 && t1 != t3 && t2 != t3 && v >= 0.5 && v <= 3 && abs(sf(v, 2) - v) <= v * 0.03;
+          keep abs(d / t1 - v) > v * 0.031 && abs(d / t2 - v) > v * 0.031 && abs(v - 1) > 0.1 && abs(d - 1) > 0.02;
+          keep abs(3 * tm * tm - 1) > 0.04 && abs(3 * tm * tm / (d * d) - 1) > 0.04">
+        <p class="q-prompt"><span class="q-num">1.</span>Light gates are <span data-v="d">0.80</span> m apart. The times are <span data-v="t1">0.62</span> s, <span data-v="t2">0.58</span> s and <span data-v="t3">0.60</span> s. What is the average speed?</p>
         <div class="answer-row">
           <label class="answer-label" for="asr-gates">v̄ =</label>
           <input class="answer" id="asr-gates" type="text" inputmode="decimal" autocomplete="off">
           <span class="answer-unit">m/s</span>
           <button type="button" class="tool q-check">Check</button>
         </div>
-        <p class="mistake" data-value="0.48">You've multiplied. Rearrange d = v̄t to get v̄ on its own.</p>
-        <p class="mistake" data-value="0.75">You've divided the wrong way up: time ÷ distance. Average speed is distance ÷ time.</p>
-        <p class="mistake" data-value="0.444">You've used all three times added together. Divide that total by 3 to get the average time first.</p>
-        <p class="mistake" data-value="1.29">That uses only the first time. Find the average of all three times first.</p>
-        <p class="mistake" data-value="1.38">That uses only the second time. Find the average of all three times first.</p>
-        <details class="hint"><summary>Hint</summary><p>Find the average time first: add the three times, then divide by 3.</p><details class="hint"><summary>Another hint</summary><p>The average time is 0.60 s. Now use d = v̄t: 0.80 = v̄ × 0.60.</p></details></details>
+        <p class="mistake" data-value="0.48" data-v-value="d * tm">You've multiplied. Rearrange d = v̄t to get v̄ on its own.</p>
+        <p class="mistake" data-value="0.75" data-v-value="tm / d">You've divided the wrong way up: time ÷ distance. Average speed is distance ÷ time.</p>
+        <p class="mistake" data-value="0.444" data-v-value="d / (t1 + t2 + t3)">You've used all three times added together. Divide that total by 3 to get the average time first.</p>
+        <p class="mistake" data-value="1.29" data-v-value="d / t1">That uses only the first time. Find the average of all three times first.</p>
+        <p class="mistake" data-value="1.38" data-v-value="d / t2">That uses only the second time. Find the average of all three times first.</p>
+        <details class="hint"><summary>Hint</summary><p>Find the average time first: add the three times, then divide by 3.</p><details class="hint"><summary>Another hint</summary><p>The average time is <span data-v="tm|2dp">0.60</span> s. Now use d = v̄t: <span data-v="d">0.80</span> = v̄ × <span data-v="tm|2dp">0.60</span>.</p></details></details>
         <div class="q-explain">
-          <p>Average time = (0.62 + 0.58 + 0.60) ÷ 3 = 0.60 s</p>
+          <p>Average time = (<span data-v="t1">0.62</span> + <span data-v="t2">0.58</span> + <span data-v="t3">0.60</span>) ÷ 3 = <span data-v="tm|2dp">0.60</span> s</p>
           <ul class="working">
             <li>d = v̄t</li>
-            <li>0.80 = v̄ × 0.60</li>
-            <li>v̄ = 1.3 m/s</li>
+            <li><span data-v="d">0.80</span> = v̄ × <span data-v="tm|2dp">0.60</span></li>
+            <li>v̄ = <span data-v="v|2sf">1.3</span> m/s</li>
           </ul>
         </div>
         <div class="q-feedback" aria-live="polite"></div>
@@ -117,23 +122,24 @@
         <div class="q-feedback" aria-live="polite"></div>
       </div>
 
-      <div class="q q-input" data-qid="5go9v" data-answer="0.05">
-        <p class="q-prompt"><span class="q-num">4.</span>Change 5.0 cm into metres.</p>
+      <div class="q q-input" data-qid="5go9v" data-answer="0.05" data-v-answer="cm / 100"
+        data-vary="cm = 1.5..9.5 by 0.5">
+        <p class="q-prompt"><span class="q-num">4.</span>Change <span data-v="cm">5.0</span> cm into metres.</p>
         <div class="answer-row">
-          <label class="answer-label" for="asr-cm">5.0 cm =</label>
+          <label class="answer-label" for="asr-cm"><span data-v="cm">5.0</span> cm =</label>
           <input class="answer" id="asr-cm" type="text" inputmode="decimal" autocomplete="off">
           <span class="answer-unit">m</span>
           <button type="button" class="tool q-check">Check</button>
         </div>
-        <p class="mistake" data-value="500">You've multiplied by 100. A metre is bigger than a centimetre, so the number should get smaller.</p>
-        <p class="mistake" data-value="0.5">You've divided by 10. There are 100 cm in 1 m.</p>
-        <p class="mistake" data-value="0.005">You've divided by 1000: that changes mm into m. There are 100 cm in 1 m.</p>
-        <details class="hint"><summary>Hint</summary><p>There are 100 cm in 1 m. Do you multiply or divide by 100?</p><details class="hint"><summary>Another hint</summary><p>Centi means × 10⁻². Write 5.0 × 10⁻² m and work it out on your calculator.</p></details></details>
+        <p class="mistake" data-value="500" data-v-value="cm * 100">You've multiplied by 100. A metre is bigger than a centimetre, so the number should get smaller.</p>
+        <p class="mistake" data-value="0.5" data-v-value="cm / 10">You've divided by 10. There are 100 cm in 1 m.</p>
+        <p class="mistake" data-value="0.005" data-v-value="cm / 1000">You've divided by 1000: that changes mm into m. There are 100 cm in 1 m.</p>
+        <details class="hint"><summary>Hint</summary><p>There are 100 cm in 1 m. Do you multiply or divide by 100?</p><details class="hint"><summary>Another hint</summary><p>Centi means × 10⁻². Write <span data-v="cm">5.0</span> × 10⁻² m and work it out on your calculator.</p></details></details>
         <div class="q-explain">
           <p>Centi means × 10⁻².</p>
           <ul class="working">
-            <li>5.0 cm = 5.0 × 10⁻² m</li>
-            <li>5.0 cm = 0.050 m</li>
+            <li><span data-v="cm">5.0</span> cm = <span data-v="cm">5.0</span> × 10⁻² m</li>
+            <li><span data-v="cm">5.0</span> cm = <span data-v="cm / 100|3dp">0.050</span> m</li>
           </ul>
         </div>
         <div class="q-feedback" aria-live="polite"></div>
@@ -141,89 +147,96 @@
 
       <h2 class="q-section">Finished? Keep going</h2>
 
-      <div class="q q-input" data-qid="5vxit" data-answer="0.045">
-        <p class="q-prompt"><span class="q-num">5.</span>A piece of card is 4.5 cm long. What is its length in metres?</p>
+      <div class="q q-input" data-qid="5vxit" data-answer="0.045" data-v-answer="cm / 100"
+        data-vary="cm = 1.5..9.5 by 0.5">
+        <p class="q-prompt"><span class="q-num">5.</span>A piece of card is <span data-v="cm">4.5</span> cm long. What is its length in metres?</p>
         <div class="answer-row">
           <label class="answer-label" for="asr-card">length =</label>
           <input class="answer" id="asr-card" type="text" inputmode="decimal" autocomplete="off">
           <span class="answer-unit">m</span>
           <button type="button" class="tool q-check">Check</button>
         </div>
-        <p class="mistake" data-value="0.45">You've divided by 10. There are 100 cm in 1 m.</p>
-        <p class="mistake" data-value="450">You've multiplied by 100. A metre is bigger than a centimetre, so the number should get smaller.</p>
-        <p class="mistake" data-value="0.0045">You've divided by 1000: that changes mm into m. There are 100 cm in 1 m.</p>
-        <details class="hint"><summary>Hint</summary><p>Centi means × 10⁻². Write 4.5 × 10⁻² m and work it out on your calculator.</p></details>
+        <p class="mistake" data-value="0.45" data-v-value="cm / 10">You've divided by 10. There are 100 cm in 1 m.</p>
+        <p class="mistake" data-value="450" data-v-value="cm * 100">You've multiplied by 100. A metre is bigger than a centimetre, so the number should get smaller.</p>
+        <p class="mistake" data-value="0.0045" data-v-value="cm / 1000">You've divided by 1000: that changes mm into m. There are 100 cm in 1 m.</p>
+        <details class="hint"><summary>Hint</summary><p>Centi means × 10⁻². Write <span data-v="cm">4.5</span> × 10⁻² m and work it out on your calculator.</p></details>
         <div class="q-explain">
           <ul class="working">
-            <li>4.5 cm = 4.5 × 10⁻² m</li>
-            <li>4.5 cm = 0.045 m</li>
+            <li><span data-v="cm">4.5</span> cm = <span data-v="cm">4.5</span> × 10⁻² m</li>
+            <li><span data-v="cm">4.5</span> cm = <span data-v="cm / 100|3dp">0.045</span> m</li>
           </ul>
         </div>
         <div class="q-feedback" aria-live="polite"></div>
       </div>
 
-      <div class="q q-input" data-qid="5hml0" data-answer="5">
-        <p class="q-prompt"><span class="q-num">6.</span>A cyclist travels 2.4 km in 8 minutes. What is the average speed?</p>
+      <div class="q q-input" data-qid="5hml0" data-answer="5" data-v-answer="v"
+        data-vary="who, lo, hi = cyclist, 4, 9 | runner, 2.5, 4.5 | horse, 4, 10;
+          km = 1.2..6.0 by 0.1; min = 4..20; v = km * 1000 / (min * 60); keep v >= lo && v <= hi && nice(v, 2)">
+        <p class="q-prompt"><span class="q-num">6.</span>A <span data-v="who">cyclist</span> travels <span data-v="km">2.4</span> km in <span data-v="min">8</span> minutes. What is the average speed?</p>
         <div class="answer-row">
           <label class="answer-label" for="asr-cyclist">v̄ =</label>
           <input class="answer" id="asr-cyclist" type="text" inputmode="decimal" autocomplete="off">
           <span class="answer-unit">m/s</span>
           <button type="button" class="tool q-check">Check</button>
         </div>
-        <p class="mistake" data-value="0.3">That's 2.4 ÷ 8: the units haven't been changed. Change km into m and minutes into s first.</p>
-        <p class="mistake" data-value="300">You've changed the km into m, but not the minutes into seconds.</p>
-        <p class="mistake" data-value="0.005">You've changed the minutes into seconds, but not the km into m.</p>
-        <p class="mistake" data-value="0.2">You've divided the wrong way up: time ÷ distance. Average speed is distance ÷ time.</p>
-        <p class="mistake" data-value="1152000">You've multiplied. Rearrange d = v̄t to get v̄ on its own.</p>
-        <details class="hint"><summary>Hint</summary><p>Change the units before you use d = v̄t.</p><details class="hint"><summary>Another hint</summary><p>d = 2.4 × 10³ m and t = 8 × 60 = 480 s.</p></details></details>
+        <p class="mistake" data-value="0.3" data-v-value="km / min">That's <span data-v="km">2.4</span> ÷ <span data-v="min">8</span>: the units haven't been changed. Change km into m and minutes into s first.</p>
+        <p class="mistake" data-value="300" data-v-value="km * 1000 / min">You've changed the km into m, but not the minutes into seconds.</p>
+        <p class="mistake" data-value="0.005" data-v-value="km / (min * 60)">You've changed the minutes into seconds, but not the km into m.</p>
+        <p class="mistake" data-value="0.2" data-v-value="min * 60 / (km * 1000)">You've divided the wrong way up: time ÷ distance. Average speed is distance ÷ time.</p>
+        <p class="mistake" data-value="1152000" data-v-value="km * 1000 * min * 60">You've multiplied. Rearrange d = v̄t to get v̄ on its own.</p>
+        <details class="hint"><summary>Hint</summary><p>Change the units before you use d = v̄t.</p><details class="hint"><summary>Another hint</summary><p>d = <span data-v="km">2.4</span> × 10³ m and t = <span data-v="min">8</span> × 60 = <span data-v="min * 60|int">480</span> s.</p></details></details>
         <div class="q-explain">
-          <p>d = 2.4 × 10³ m &nbsp;&nbsp; t = 8 × 60 = 480 s</p>
+          <p>d = <span data-v="km">2.4</span> × 10³ m &nbsp;&nbsp; t = <span data-v="min">8</span> × 60 = <span data-v="min * 60|int">480</span> s</p>
           <ul class="working">
             <li>d = v̄t</li>
-            <li>2.4 × 10³ = v̄ × 480</li>
-            <li>v̄ = 5.0 m/s</li>
+            <li><span data-v="km">2.4</span> × 10³ = v̄ × <span data-v="min * 60|int">480</span></li>
+            <li>v̄ = <span data-v="v|2sf">5.0</span> m/s</li>
           </ul>
         </div>
         <div class="q-feedback" aria-live="polite"></div>
       </div>
 
-      <div class="q q-input" data-qid="5aaos" data-answer="0.8">
-        <p class="q-prompt"><span class="q-num">7.</span>A trolley rolls at an average speed of 0.50 m/s between two light gates 0.40 m apart. How long does it take?</p>
+      <div class="q q-input" data-qid="5aaos" data-answer="0.8" data-v-answer="t"
+        data-vary="who = trolley | toy car; v = 0.20..1.50 by 0.05; d = 0.20..0.95 by 0.05; t = d / v;
+          keep nice(t, 2) && t >= 0.2 && t <= 3 && d != v && abs(v - 1) > 0.1">
+        <p class="q-prompt"><span class="q-num">7.</span>A <span data-v="who">trolley</span> rolls at an average speed of <span data-v="v">0.50</span> m/s between two light gates <span data-v="d">0.40</span> m apart. How long does it take?</p>
         <div class="answer-row">
           <label class="answer-label" for="asr-time">t =</label>
           <input class="answer" id="asr-time" type="text" inputmode="decimal" autocomplete="off">
           <span class="answer-unit">s</span>
           <button type="button" class="tool q-check">Check</button>
         </div>
-        <p class="mistake" data-value="0.2">You've multiplied. Rearrange d = v̄t to get t on its own.</p>
-        <p class="mistake" data-value="1.25">You've divided the speed by the distance. Put the numbers into d = v̄t first: 0.40 = 0.50 × t.</p>
-        <details class="hint"><summary>Hint</summary><p>Write d = v̄t and put in the numbers you know: 0.40 = 0.50 × t.</p></details>
+        <p class="mistake" data-value="0.2" data-v-value="d * v">You've multiplied. Rearrange d = v̄t to get t on its own.</p>
+        <p class="mistake" data-value="1.25" data-v-value="v / d">You've divided the speed by the distance. Put the numbers into d = v̄t first: <span data-v="d">0.40</span> = <span data-v="v">0.50</span> × t.</p>
+        <details class="hint"><summary>Hint</summary><p>Write d = v̄t and put in the numbers you know: <span data-v="d">0.40</span> = <span data-v="v">0.50</span> × t.</p></details>
         <div class="q-explain">
           <ul class="working">
             <li>d = v̄t</li>
-            <li>0.40 = 0.50 × t</li>
-            <li>t = 0.80 s</li>
+            <li><span data-v="d">0.40</span> = <span data-v="v">0.50</span> × t</li>
+            <li>t = <span data-v="t|2sf">0.80</span> s</li>
           </ul>
         </div>
         <div class="q-feedback" aria-live="polite"></div>
       </div>
 
-      <div class="q q-input" data-qid="56ftj" data-answer="0.6">
-        <p class="q-prompt"><span class="q-num">8.</span>A trolley has an average speed of 1.5 m/s between two light gates. It takes 0.40 s. How far apart are the gates?</p>
+      <div class="q q-input" data-qid="56ftj" data-answer="0.6" data-v-answer="d"
+        data-vary="who = trolley | toy car; v = 1.0..2.5 by 0.1; t = 0.20..1.20 by 0.05; d = v * t;
+          keep nice(d, 2) && d >= 0.2 && d <= 1.5 && abs(v - 1) > 0.05 && abs(t - 1) > 0.05 && abs(t - v) > 0.05">
+        <p class="q-prompt"><span class="q-num">8.</span>A <span data-v="who">trolley</span> has an average speed of <span data-v="v">1.5</span> m/s between two light gates. It takes <span data-v="t">0.40</span> s. How far apart are the gates?</p>
         <div class="answer-row">
           <label class="answer-label" for="asr-distance">d =</label>
           <input class="answer" id="asr-distance" type="text" inputmode="decimal" autocomplete="off">
           <span class="answer-unit">m</span>
           <button type="button" class="tool q-check">Check</button>
         </div>
-        <p class="mistake" data-value="3.75">You've divided. d = v̄t means multiply the speed by the time.</p>
-        <p class="mistake" data-value="0.267">You've divided the time by the speed. d = v̄t means multiply the speed by the time.</p>
+        <p class="mistake" data-value="3.75" data-v-value="v / t">You've divided. d = v̄t means multiply the speed by the time.</p>
+        <p class="mistake" data-value="0.267" data-v-value="t / v">You've divided the time by the speed. d = v̄t means multiply the speed by the time.</p>
         <details class="hint"><summary>Hint</summary><p>This time you are finding d. Write d = v̄t and put in v̄ and t.</p></details>
         <div class="q-explain">
           <ul class="working">
             <li>d = v̄t</li>
-            <li>d = 1.5 × 0.40</li>
-            <li>d = 0.60 m</li>
+            <li>d = <span data-v="v">1.5</span> × <span data-v="t">0.40</span></li>
+            <li>d = <span data-v="d|2sf">0.60</span> m</li>
           </ul>
         </div>
         <div class="q-feedback" aria-live="polite"></div>
@@ -241,48 +254,54 @@
         <div class="q-feedback" aria-live="polite"></div>
       </div>
 
-      <div class="q q-input" data-qid="5iux0" data-answer="80">
-        <p class="q-prompt"><span class="q-num">10.</span>A source has an activity of 640 Bq. Its half-life is 3 hours. What is its activity after 9 hours?</p>
+      <div class="q q-input" data-qid="5iux0" data-answer="80" data-v-answer="a / 8"
+        data-vary="a = 240..2000 by 40; hl = 2..8; unit = hours | days | minutes; tt = 3 * hl">
+        <p class="q-prompt"><span class="q-num">10.</span>A source has an activity of <span data-v="a">640</span> Bq. Its half-life is <span data-v="hl">3</span> <span data-v="unit">hours</span>. What is its activity after <span data-v="tt|int">9</span> <span data-v="unit">hours</span>?</p>
         <div class="answer-row">
           <label class="answer-label" for="asr-halflife">Activity =</label>
           <input class="answer" id="asr-halflife" type="text" inputmode="decimal" autocomplete="off">
           <span class="answer-unit">Bq</span>
           <button type="button" class="tool q-check">Check</button>
         </div>
-        <p class="mistake" data-value="213.3">You've divided by 3. The activity halves three times: halve it, halve the answer, then halve again.</p>
-        <p class="mistake" data-value="320">That's the activity after one half-life. How many half-lives are there in 9 hours?</p>
-        <p class="mistake" data-value="160">That's the activity after two half-lives. How many lots of 3 hours fit into 9 hours?</p>
-        <p class="mistake" data-value="71.1">You've divided the activity by the time. Work out the number of half-lives first, then halve that many times.</p>
-        <details class="hint"><summary>Hint</summary><p>Start with the number of half-lives. How many lots of 3 hours fit into 9 hours?</p><details class="hint"><summary>Another hint</summary><p>9 ÷ 3 = 3 half-lives. Write 640 Bq and draw three arrows after it, halving at each one.</p></details></details>
+        <p class="mistake" data-value="213.3" data-v-value="a / 3">You've divided by 3. The activity halves three times: halve it, halve the answer, then halve again.</p>
+        <p class="mistake" data-value="320" data-v-value="a / 2">That's the activity after one half-life. How many half-lives are there in <span data-v="tt|int">9</span> <span data-v="unit">hours</span>?</p>
+        <p class="mistake" data-value="160" data-v-value="a / 4">That's the activity after two half-lives. How many lots of <span data-v="hl">3</span> <span data-v="unit">hours</span> fit into <span data-v="tt|int">9</span> <span data-v="unit">hours</span>?</p>
+        <p class="mistake" data-value="71.1" data-v-value="a / tt">You've divided the activity by the time. Work out the number of half-lives first, then halve that many times.</p>
+        <details class="hint"><summary>Hint</summary><p>Start with the number of half-lives. How many lots of <span data-v="hl">3</span> <span data-v="unit">hours</span> fit into <span data-v="tt|int">9</span> <span data-v="unit">hours</span>?</p><details class="hint"><summary>Another hint</summary><p><span data-v="tt|int">9</span> ÷ <span data-v="hl">3</span> = 3 half-lives. Write <span data-v="a">640</span> Bq and draw three arrows after it, halving at each one.</p></details></details>
         <div class="q-explain">
-          <p>Number of half-lives = 9 ÷ 3 = 3</p>
+          <p>Number of half-lives = <span data-v="tt|int">9</span> ÷ <span data-v="hl">3</span> = 3</p>
           <ul class="working">
-            <li>640 Bq → 320 Bq → 160 Bq → 80 Bq</li>
-            <li>Activity after 9 hours = 80 Bq</li>
+            <li><span data-v="a">640</span> Bq → <span data-v="a / 2|int">320</span> Bq → <span data-v="a / 4|int">160</span> Bq → <span data-v="a / 8|int">80</span> Bq</li>
+            <li>Activity after <span data-v="tt|int">9</span> <span data-v="unit">hours</span> = <span data-v="a / 8|int">80</span> Bq</li>
           </ul>
         </div>
         <div class="q-feedback" aria-live="polite"></div>
       </div>
 
-      <div class="q q-input q-challenge" data-qid="5q0mw" data-answer="4">
-        <p class="q-prompt"><span class="q-tag">Challenge</span><span class="q-num">11.</span>A runner runs 400 m in 80 s, rests for 20 s, then runs 200 m in 50 s. What is the average speed for the whole time?</p>
+      <div class="q q-input q-challenge" data-qid="5q0mw" data-answer="4" data-v-answer="v"
+        data-vary="who, verb, lo, hi, by, m = runner, runs, 3.0, 6.0, 0.5, 50 | cyclist, rides, 5, 12, 1, 100;
+          s1 = lo..hi by by; t1 = 40..120 by 10; rest = 10..40 by 5; s2 = lo..hi by by; t2 = 30..100 by 10;
+          d1 = s1 * t1; d2 = s2 * t2; v = (d1 + d2) / (t1 + rest + t2);
+          keep round(d1, 6) % m == 0 && round(d2, 6) % m == 0 && s1 != s2 && abs(sf(v, 2) - v) <= 0.012 * v;
+          keep abs((d1 + d2) / (t1 + t2) - (s1 + s2) / 2) > 0.022 * (d1 + d2) / (t1 + t2) && abs((s1 + s2) / 2 - v) > 0.03 * v">
+        <p class="q-prompt"><span class="q-tag">Challenge</span><span class="q-num">11.</span>A <span data-v="who">runner</span> <span data-v="verb">runs</span> <span data-v="d1|int">400</span> m in <span data-v="t1">80</span> s, rests for <span data-v="rest">20</span> s, then <span data-v="verb">runs</span> <span data-v="d2|int">200</span> m in <span data-v="t2">50</span> s. What is the average speed for the whole time?</p>
         <div class="answer-row">
           <label class="answer-label" for="asr-challenge">v̄ =</label>
           <input class="answer" id="asr-challenge" type="text" inputmode="decimal" autocomplete="off">
           <span class="answer-unit">m/s</span>
           <button type="button" class="tool q-check">Check</button>
         </div>
-        <p class="mistake" data-value="4.62">You've left out the rest. The clock keeps going while the runner rests, so add the 20 s too.</p>
-        <p class="mistake" data-value="4.5">That's the average of the two speeds, 5.0 and 4.0 m/s. Find the total distance and the total time instead.</p>
-        <details class="hint"><summary>Hint</summary><p>Average speed is total distance ÷ total time. Find both totals.</p><details class="hint"><summary>Another hint</summary><p>Total distance = 400 + 200 = 600 m. For the total time, count every second on the clock.</p><details class="hint"><summary>Another hint</summary><p>Total time = 80 + 20 + 50 = 150 s.</p></details></details></details>
+        <p class="mistake" data-value="4.62" data-v-value="(d1 + d2) / (t1 + t2)">You've left out the rest. The clock keeps going while the <span data-v="who">runner</span> rests, so add the <span data-v="rest">20</span> s too.</p>
+        <p class="mistake" data-value="4.5" data-v-value="(s1 + s2) / 2">That's the average of the two speeds, <span data-v="s1|2sf">5.0</span> and <span data-v="s2|2sf">4.0</span> m/s. Find the total distance and the total time instead.</p>
+        <details class="hint"><summary>Hint</summary><p>Average speed is total distance ÷ total time. Find both totals.</p><details class="hint"><summary>Another hint</summary><p>Total distance = <span data-v="d1|int">400</span> + <span data-v="d2|int">200</span> = <span data-v="d1 + d2|int">600</span> m. For the total time, count every second on the clock.</p><details class="hint"><summary>Another hint</summary><p>Total time = <span data-v="t1">80</span> + <span data-v="rest">20</span> + <span data-v="t2">50</span> = <span data-v="t1 + rest + t2|int">150</span> s.</p></details></details></details>
         <div class="q-explain">
-          <p>Total distance = 400 + 200 = 600 m. Total time = 80 + 20 + 50 = 150 s.</p>
+          <p>Total distance = <span data-v="d1|int">400</span> + <span data-v="d2|int">200</span> = <span data-v="d1 + d2|int">600</span> m. Total time = <span data-v="t1">80</span> + <span data-v="rest">20</span> + <span data-v="t2">50</span> = <span data-v="t1 + rest + t2|int">150</span> s.</p>
           <ul class="working">
             <li>d = v̄t</li>
-            <li>600 = v̄ × 150</li>
-            <li>v̄ = 4.0 m/s</li>
+            <li><span data-v="d1 + d2|int">600</span> = v̄ × <span data-v="t1 + rest + t2|int">150</span></li>
+            <li>v̄ = <span data-v="v|2sf">4.0</span> m/s</li>
           </ul>
-          <p>The rest counts, because the clock keeps going while the runner stands still.</p>
+          <p>The rest counts, because the clock keeps going while the <span data-v="who">runner</span> stands still.</p>
         </div>
         <div class="q-feedback" aria-live="polite"></div>
       </div>

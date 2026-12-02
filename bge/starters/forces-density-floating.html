@@ -103,38 +103,43 @@
         <div class="q-feedback" aria-live="polite"></div>
       </div>
 
-      <div class="q q-input" data-qid="bdgfw" data-answer="3">
-        <p class="q-prompt"><span class="q-num">4.</span>A small block of stone has a mass of 60 g and a volume of 20 cm³. Calculate its density.</p>
+      <div class="q q-input" data-qid="bdgfw" data-answer="3" data-v-answer="rho"
+        data-vary="who, rho = stone, 3 | stone, 2.5 | glass, 2.5 | aluminium, 2.7 | iron, 7.9; V = 10..40 by 5; m = rho * V;
+          keep abs(m - round(m, 0)) < 0.001">
+        <p class="q-prompt"><span class="q-num">4.</span>A small block of <span data-v="who">stone</span> has a mass of <span data-v="m|int">60</span> g and a volume of <span data-v="V">20</span> cm³. Calculate its density.</p>
         <div class="answer-row">
           <label class="answer-label" for="df-stone">ρ =</label>
           <input class="answer" id="df-stone" type="text" inputmode="decimal" autocomplete="off">
           <span class="answer-unit">g/cm³</span>
           <button type="button" class="tool q-check">Check</button>
         </div>
-        <p class="mistake" data-value="0.333">You've divided the volume by the mass. Density is mass divided by volume.</p>
-        <p class="mistake" data-value="1200">You've multiplied. Density is mass <strong>divided by</strong> volume.</p>
-        <p class="mistake" data-value="80">You've added. Density is mass <strong>divided by</strong> volume.</p>
+        <p class="mistake" data-value="0.333" data-v-value="V / m">You've divided the volume by the mass. Density is mass divided by volume.</p>
+        <p class="mistake" data-value="1200" data-v-value="m * V">You've multiplied. Density is mass <strong>divided by</strong> volume.</p>
+        <p class="mistake" data-value="80" data-v-value="m + V">You've added. Density is mass <strong>divided by</strong> volume.</p>
         <div class="q-explain">
           <ul class="working">
             <li>ρ = m / V</li>
-            <li>ρ = 60 / 20</li>
-            <li>ρ = 3 g/cm³</li>
+            <li>ρ = <span data-v="m|int">60</span> / <span data-v="V">20</span></li>
+            <li>ρ = <span data-v="rho">3</span> g/cm³</li>
           </ul>
-          <p>This is more than 1 g/cm³, so the stone sinks in water.</p>
+          <p>This is more than 1 g/cm³, so the <span data-v="who">stone</span> sinks in water.</p>
         </div>
         <div class="q-feedback" aria-live="polite"></div>
       </div>
 
-      <div class="q q-input" data-qid="b1bco" data-answer="2.4">
-        <p class="q-prompt"><span class="q-num">5.</span>A metal block has the measurements shown. Its mass is 96 g. Calculate its density.</p>
+      <div class="q q-input" data-qid="b1bco" data-answer="2.4" data-v-answer="rho"
+        data-vary="rho = 2.4 | 2.7 | 3 | 7.9 | 8; l = 4..8; w = 3..7; h = 2..4; V = l * w * h; m = rho * V;
+          keep l > w && w > h && abs(m - round(m, 0)) < 0.001 && m <= 999
+          && l + w + h != l * w && l + w + h != l * h && l + w + h != w * h">
+        <p class="q-prompt"><span class="q-num">5.</span>A metal block has the measurements shown. Its mass is <span data-v="m|int">96</span> g. Calculate its density.</p>
         <figure class="figure">
-          <svg class="circuit" viewBox="0 0 320 170" role="img" aria-label="A cuboid block. It is 5 centimetres long, 4 centimetres deep and 2 centimetres high.">
+          <svg class="circuit" viewBox="0 0 320 170" role="img" aria-label="A cuboid block. It is 5 centimetres long, 4 centimetres deep and 2 centimetres high." data-vt-aria-label="A cuboid block. It is {l} centimetres long, {w} centimetres deep and {h} centimetres high.">
             <path d="M80 70L120 40H270L230 70Z" fill="currentColor" fill-opacity="0.06" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
             <path d="M230 70L270 40V100L230 130Z" fill="currentColor" fill-opacity="0.22" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
             <rect x="80" y="70" width="150" height="60" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="2.5"/>
-            <text class="label" x="155" y="155" text-anchor="middle">5 cm</text>
-            <text class="label" x="70" y="106" text-anchor="end">2 cm</text>
-            <text class="label" x="262" y="132">4 cm</text>
+            <text class="label" x="155" y="155" text-anchor="middle"><tspan data-v="l">5</tspan> cm</text>
+            <text class="label" x="70" y="106" text-anchor="end"><tspan data-v="h">2</tspan> cm</text>
+            <text class="label" x="262" y="132"><tspan data-v="w">4</tspan> cm</text>
           </svg>
         </figure>
         <div class="answer-row">
@@ -143,18 +148,18 @@
           <span class="answer-unit">g/cm³</span>
           <button type="button" class="tool q-check">Check</button>
         </div>
-        <p class="mistake" data-value="0.417">You've divided the volume by the mass. Density is mass divided by volume.</p>
-        <p class="mistake" data-value="8.73">You've added the three sides to get 11. Volume of a block = length × width × height.</p>
-        <p class="mistake" data-value="9.6">You've only multiplied two of the sides. Volume of a block = length × width × height.</p>
-        <p class="mistake" data-value="12">You've only multiplied two of the sides. Volume of a block = length × width × height.</p>
-        <p class="mistake" data-value="4.8">You've only multiplied two of the sides. Volume of a block = length × width × height.</p>
+        <p class="mistake" data-value="0.417" data-v-value="V / m">You've divided the volume by the mass. Density is mass divided by volume.</p>
+        <p class="mistake" data-value="8.73" data-v-value="m / (l + w + h)">You've added the three sides to get <span data-v="l + w + h|int">11</span>. Volume of a block = length × width × height.</p>
+        <p class="mistake" data-value="9.6" data-v-value="m / (l * h)">You've only multiplied two of the sides. Volume of a block = length × width × height.</p>
+        <p class="mistake" data-value="12" data-v-value="m / (w * h)">You've only multiplied two of the sides. Volume of a block = length × width × height.</p>
+        <p class="mistake" data-value="4.8" data-v-value="m / (l * w)">You've only multiplied two of the sides. Volume of a block = length × width × height.</p>
         <details class="hint"><summary>Hint</summary><p>First find the volume: length × width × height. Then use ρ = m / V.</p></details>
         <div class="q-explain">
-          <p>Volume = 5 × 4 × 2 = 40 cm³.</p>
+          <p>Volume = <span data-v="l">5</span> × <span data-v="w">4</span> × <span data-v="h">2</span> = <span data-v="V">40</span> cm³.</p>
           <ul class="working">
             <li>ρ = m / V</li>
-            <li>ρ = 96 / 40</li>
-            <li>ρ = 2.4 g/cm³</li>
+            <li>ρ = <span data-v="m|int">96</span> / <span data-v="V">40</span></li>
+            <li>ρ = <span data-v="rho">2.4</span> g/cm³</li>
           </ul>
         </div>
         <div class="q-feedback" aria-live="polite"></div>
@@ -197,47 +202,50 @@
         <div class="q-feedback" aria-live="polite"></div>
       </div>
 
-      <div class="q q-input" data-qid="bf3lx" data-answer="2400">
-        <p class="q-prompt"><span class="q-num">8.</span>A concrete block has a volume of 2 m³ and a mass of 4800 kg. Calculate the density of concrete.</p>
+      <div class="q q-input" data-qid="bf3lx" data-answer="2400" data-v-answer="rho"
+        data-vary="who, rho = concrete, 2400 | granite, 2700 | marble, 2600 | glass, 2500; V = 0.5 | 1.5 | 2 | 3 | 4; m = rho * V">
+        <p class="q-prompt"><span class="q-num">8.</span>A <span data-v="who">concrete</span> block has a volume of <span data-v="V">2</span> m³ and a mass of <span data-v="m|g">4800</span> kg. Calculate the density of <span data-v="who">concrete</span>.</p>
         <div class="answer-row">
           <label class="answer-label" for="df-concrete">ρ =</label>
           <input class="answer" id="df-concrete" type="text" inputmode="decimal" autocomplete="off">
           <span class="answer-unit">kg/m³</span>
           <button type="button" class="tool q-check">Check</button>
         </div>
-        <p class="mistake" data-value="0.000417">You've divided the volume by the mass. Density is mass divided by volume.</p>
-        <p class="mistake" data-value="9600">You've multiplied. Density is mass <strong>divided by</strong> volume.</p>
+        <p class="mistake" data-value="0.000417" data-v-value="V / m">You've divided the volume by the mass. Density is mass divided by volume.</p>
+        <p class="mistake" data-value="9600" data-v-value="m * V">You've multiplied. Density is mass <strong>divided by</strong> volume.</p>
         <div class="q-explain">
           <ul class="working">
             <li>ρ = m / V</li>
-            <li>ρ = 4800 / 2</li>
-            <li>ρ = 2400 kg/m³</li>
+            <li>ρ = <span data-v="m|g">4800</span> / <span data-v="V">2</span></li>
+            <li>ρ = <span data-v="rho">2400</span> kg/m³</li>
           </ul>
-          <p>Water is 1000 kg/m³, so concrete sinks.</p>
+          <p>Water is 1000 kg/m³, so <span data-v="who">concrete</span> sinks.</p>
         </div>
         <div class="q-feedback" aria-live="polite"></div>
       </div>
 
-      <div class="q q-input q-challenge" data-qid="bper5" data-answer="0.8">
-        <p class="q-prompt"><span class="q-tag">Challenge</span><span class="q-num">9.</span>A solid plastic toy has a mass of 0.12 kg and a volume of 150 cm³. Calculate its density in g/cm³. Will it float or sink in water?</p>
+      <div class="q q-input q-challenge" data-qid="bper5" data-answer="0.8" data-v-answer="rho"
+        data-vary="rho = 0.8 | 0.9 | 1.2 | 1.4; V = 50..250 by 10; grams = rho * V; kg = grams / 1000;
+          keep abs(grams - round(grams, 0)) < 0.001">
+        <p class="q-prompt"><span class="q-tag">Challenge</span><span class="q-num">9.</span>A solid plastic toy has a mass of <span data-v="kg|g">0.12</span> kg and a volume of <span data-v="V">150</span> cm³. Calculate its density in g/cm³. Will it float or sink in water?</p>
         <div class="answer-row">
           <label class="answer-label" for="df-toy">ρ =</label>
           <input class="answer" id="df-toy" type="text" inputmode="decimal" autocomplete="off">
           <span class="answer-unit">g/cm³</span>
           <button type="button" class="tool q-check">Check</button>
         </div>
-        <p class="mistake" data-value="0.0008">You've used the mass in kilograms. The answer is wanted in g/cm³, so change the mass into grams first.</p>
-        <p class="mistake" data-value="1.25">You've divided the volume by the mass. Density is mass divided by volume.</p>
-        <p class="mistake" data-value="1250">You've divided the volume by the mass, and the mass is still in kilograms. Change kg to g, then do mass ÷ volume.</p>
+        <p class="mistake" data-value="0.0008" data-v-value="kg / V">You've used the mass in kilograms. The answer is wanted in g/cm³, so change the mass into grams first.</p>
+        <p class="mistake" data-value="1.25" data-v-value="V / grams">You've divided the volume by the mass. Density is mass divided by volume.</p>
+        <p class="mistake" data-value="1250" data-v-value="V / kg">You've divided the volume by the mass, and the mass is still in kilograms. Change kg to g, then do mass ÷ volume.</p>
         <details class="hint"><summary>Hint</summary><p>The volume is in cm³, so the mass needs to be in grams. There are 1000 g in 1 kg.</p></details>
         <div class="q-explain">
-          <p>Mass = 0.12 kg = 120 g.</p>
+          <p>Mass = <span data-v="kg|g">0.12</span> kg = <span data-v="grams|g">120</span> g.</p>
           <ul class="working">
             <li>ρ = m / V</li>
-            <li>ρ = 120 / 150</li>
-            <li>ρ = 0.8 g/cm³</li>
+            <li>ρ = <span data-v="grams|g">120</span> / <span data-v="V">150</span></li>
+            <li>ρ = <span data-v="rho">0.8</span> g/cm³</li>
           </ul>
-          <p>This is less than water's 1 g/cm³, so the toy <strong>floats</strong>.</p>
+          <p>This is <span data-v="rho < 1 ? 'less' : 'more'">less</span> than water's 1 g/cm³, so the toy <strong><span data-v="rho < 1 ? 'floats' : 'sinks'">floats</span></strong>.</p>
         </div>
         <div class="q-feedback" aria-live="polite"></div>
       </div>

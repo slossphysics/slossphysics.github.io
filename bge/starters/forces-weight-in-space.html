@@ -113,22 +113,23 @@
         <div class="q-feedback" aria-live="polite"></div>
       </div>
 
-      <div class="q q-input" data-qid="b77bg" data-answer="222">
-        <p class="q-prompt"><span class="q-num">4.</span>An astronaut with a mass of 60 kg lands on Mars, where g = 3.7 N/kg. Calculate her weight on Mars.</p>
+      <div class="q q-input" data-qid="b77bg" data-answer="222" data-v-answer="W"
+        data-vary="place, g = Mars, 3.7 | the Moon, 1.6; m = 50..90 by 10; W = m * g; keep nice(W, 3)">
+        <p class="q-prompt"><span class="q-num">4.</span>An astronaut with a mass of <span data-v="m">60</span> kg lands on <span data-v="place">Mars</span>, where g = <span data-v="g">3.7</span> N/kg. Calculate her weight on <span data-v="place">Mars</span>.</p>
         <div class="answer-row">
           <label class="answer-label" for="ws-mars">W =</label>
           <input class="answer" id="ws-mars" type="text" inputmode="decimal" autocomplete="off">
           <span class="answer-unit">N</span>
           <button type="button" class="tool q-check">Check</button>
         </div>
-        <p class="mistake" data-value="588">That's her weight on Earth. Use the value of g for Mars.</p>
-        <p class="mistake" data-value="16.2">You've divided the mass by g. Weight is mass <strong>multiplied</strong> by g.</p>
-        <p class="mistake" data-value="63.7">You've added. Weight is mass <strong>multiplied</strong> by g.</p>
+        <p class="mistake" data-value="588" data-v-value="m * 9.8">That's her weight on Earth. Use the value of g for <span data-v="place">Mars</span>.</p>
+        <p class="mistake" data-value="16.2" data-v-value="m / g">You've divided the mass by g. Weight is mass <strong>multiplied</strong> by g.</p>
+        <p class="mistake" data-value="63.7" data-v-value="m + g">You've added. Weight is mass <strong>multiplied</strong> by g.</p>
         <div class="q-explain">
           <ul class="working">
             <li>W = mg</li>
-            <li>W = 60 × 3.7</li>
-            <li>W = 222 N</li>
+            <li>W = <span data-v="m">60</span> × <span data-v="g">3.7</span></li>
+            <li>W = <span data-v="W|g">222</span> N</li>
           </ul>
         </div>
         <div class="q-feedback" aria-live="polite"></div>
@@ -185,13 +186,14 @@
         <div class="q-feedback" aria-live="polite"></div>
       </div>
 
-      <div class="q q-mcq" data-qid="bmwqg">
-        <p class="q-prompt"><span class="q-num">8.</span>Spot the mistake. A pupil works out the weight of a 20 kg robot dog on the Moon, where g = 1.6 N/kg:</p>
+      <div class="q q-mcq" data-qid="bmwqg"
+        data-vary="m = 10..40 by 5; keep nice(m * 9.8, 3)">
+        <p class="q-prompt"><span class="q-num">8.</span>Spot the mistake. A pupil works out the weight of a <span data-v="m">20</span> kg robot dog on the Moon, where g = 1.6 N/kg:</p>
         <figure class="figure">
           <ul class="working">
             <li>W = mg</li>
-            <li>W = 20 × 9.8</li>
-            <li>W = 196 N</li>
+            <li>W = <span data-v="m">20</span> × 9.8</li>
+            <li>W = <span data-v="m * 9.8|g">196</span> N</li>
           </ul>
         </figure>
         <div class="options">
@@ -200,30 +202,32 @@
           <button type="button" class="option" data-feedback="Newtons is the right unit for weight. Look at the numbers on the second line.">The unit is wrong</button>
           <button type="button" class="option" data-feedback="Check the second line. Where is the robot dog?">There is no mistake</button>
         </div>
-        <div class="q-explain">On the Moon, g = 1.6 N/kg: W = 20 × 1.6 = <strong>32 N</strong>.</div>
+        <div class="q-explain">On the Moon, g = 1.6 N/kg: W = <span data-v="m">20</span> × 1.6 = <strong><span data-v="m * 1.6|g">32</span> N</strong>.</div>
         <div class="q-feedback" aria-live="polite"></div>
       </div>
 
-      <div class="q q-input q-challenge" data-qid="bkgs5" data-answer="980">
-        <p class="q-prompt"><span class="q-tag">Challenge</span><span class="q-num">9.</span>A space probe has a weight of 2480 N on Jupiter, where g = 24.8 N/kg. Calculate its weight on Earth, where g = 9.8 N/kg.</p>
+      <div class="q q-input q-challenge" data-qid="bkgs5" data-answer="980" data-v-answer="m * 9.8"
+        data-vary="place, g = Jupiter, 24.8 | Saturn, 10.4 | Neptune, 11.2 | Venus, 8.9 | Uranus, 8.7; m = 50..500 by 50; W = m * g;
+          keep nice(W, 3) && nice(m * 9.8, 3)">
+        <p class="q-prompt"><span class="q-tag">Challenge</span><span class="q-num">9.</span>A space probe has a weight of <span data-v="W|g">2480</span> N on <span data-v="place">Jupiter</span>, where g = <span data-v="g">24.8</span> N/kg. Calculate its weight on Earth, where g = 9.8 N/kg.</p>
         <div class="answer-row">
           <label class="answer-label" for="ws-probe">W =</label>
           <input class="answer" id="ws-probe" type="text" inputmode="decimal" autocomplete="off">
           <span class="answer-unit">N</span>
           <button type="button" class="tool q-check">Check</button>
         </div>
-        <p class="mistake" data-value="100">That's the probe's mass in kg. Now use W = mg with Earth's value of g.</p>
-        <p class="mistake" data-value="253">You've divided the Jupiter weight by Earth's g. First find the mass using Jupiter's g.</p>
-        <p class="mistake" data-value="24304">You've multiplied the Jupiter weight by Earth's g. First find the mass using Jupiter's g.</p>
-        <details class="hint"><summary>Hint</summary><p>The probe's mass is the same on Jupiter and on Earth. Find the mass first, using the Jupiter values.</p></details>
+        <p class="mistake" data-value="100" data-v-value="m">That's the probe's mass in kg. Now use W = mg with Earth's value of g.</p>
+        <p class="mistake" data-value="253" data-v-value="W / 9.8">You've divided the <span data-v="place">Jupiter</span> weight by Earth's g. First find the mass using <span data-v="place">Jupiter</span>'s g.</p>
+        <p class="mistake" data-value="24304" data-v-value="W * 9.8">You've multiplied the <span data-v="place">Jupiter</span> weight by Earth's g. First find the mass using <span data-v="place">Jupiter</span>'s g.</p>
+        <details class="hint"><summary>Hint</summary><p>The probe's mass is the same on <span data-v="place">Jupiter</span> and on Earth. Find the mass first, using the <span data-v="place">Jupiter</span> values.</p></details>
         <div class="q-explain">
           <ul class="working">
-            <li>On Jupiter: W = mg</li>
-            <li>2480 = m × 24.8</li>
-            <li>m = 100 kg</li>
+            <li>On <span data-v="place">Jupiter</span>: W = mg</li>
+            <li><span data-v="W|g">2480</span> = m × <span data-v="g">24.8</span></li>
+            <li>m = <span data-v="m">100</span> kg</li>
             <li>On Earth: W = mg</li>
-            <li>W = 100 × 9.8</li>
-            <li>W = 980 N</li>
+            <li>W = <span data-v="m">100</span> × 9.8</li>
+            <li>W = <span data-v="m * 9.8|g">980</span> N</li>
           </ul>
         </div>
         <div class="q-feedback" aria-live="polite"></div>

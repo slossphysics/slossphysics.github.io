@@ -87,21 +87,22 @@
         <div class="q-feedback" aria-live="polite"></div>
       </div>
 
-      <div class="q q-input" data-qid="bextj" data-answer="5">
-        <p class="q-prompt"><span class="q-num">3.</span>A pupil runs 100 m in 20 s. Calculate their average speed.</p>
+      <div class="q q-input" data-qid="bextj" data-answer="5" data-v-answer="v"
+        data-vary="d = 50 | 60 | 80 | 100 | 200 | 400; v = 3..8 by 0.5; t = d / v; keep t == round(t, 1) && (d <= 100 || v <= 6)">
+        <p class="q-prompt"><span class="q-num">3.</span>A pupil runs <span data-v="d">100</span> m in <span data-v="t|g">20</span> s. Calculate their average speed.</p>
         <div class="answer-row">
           <label class="answer-label" for="ms-runner">v =</label>
           <input class="answer" id="ms-runner" type="text" inputmode="decimal" autocomplete="off">
           <span class="answer-unit">m/s</span>
           <button type="button" class="tool q-check">Check</button>
         </div>
-        <p class="mistake" data-value="0.2">You've divided the time by the distance. It's distance divided by time.</p>
-        <p class="mistake" data-value="2000">You've multiplied. Speed is distance <strong>divided by</strong> time.</p>
+        <p class="mistake" data-value="0.2" data-v-value="t / d">You've divided the time by the distance. It's distance divided by time.</p>
+        <p class="mistake" data-value="2000" data-v-value="d * t">You've multiplied. Speed is distance <strong>divided by</strong> time.</p>
         <div class="q-explain">
           <ul class="working">
             <li>v = d / t</li>
-            <li>v = 100 / 20</li>
-            <li>v = 5 m/s</li>
+            <li>v = <span data-v="d">100</span> / <span data-v="t|g">20</span></li>
+            <li>v = <span data-v="v|g">5</span> m/s</li>
           </ul>
         </div>
         <div class="q-feedback" aria-live="polite"></div>
@@ -172,8 +173,9 @@
         <div class="q-feedback" aria-live="polite"></div>
       </div>
 
-      <div class="q q-mcq" data-qid="bfh4v">
-        <p class="q-prompt"><span class="q-num">7.</span>A car travels 90 km in 2 hours. Using v = d / t, a pupil gets the answer 45. What is the unit?</p>
+      <div class="q q-mcq" data-qid="bfh4v"
+        data-vary="v = 30..90 by 5; t = 2..4; d = v * t; keep d <= 300">
+        <p class="q-prompt"><span class="q-num">7.</span>A car travels <span data-v="d|g">90</span> km in <span data-v="t">2</span> hours. Using v = d / t, a pupil gets the answer <span data-v="v">45</span>. What is the unit?</p>
         <div class="options">
           <button type="button" class="option" data-feedback="The distance was in kilometres and the time in hours, not metres and seconds.">m/s</button>
           <button type="button" class="option" data-feedback="The distance was in kilometres, but the time was in hours, not seconds.">km/s</button>
@@ -205,24 +207,26 @@
         <div class="q-feedback" aria-live="polite"></div>
       </div>
 
-      <div class="q q-input q-challenge" data-qid="bzyq6" data-answer="0.2">
-        <p class="q-prompt"><span class="q-tag">Challenge</span><span class="q-num">9.</span>A card 5 cm long on a trolley blocks a light gate's beam for 0.25 s. Calculate the speed of the trolley in m/s.</p>
+      <div class="q q-input q-challenge" data-qid="bzyq6" data-answer="0.2" data-v-answer="v"
+        data-vary="cm = 4 | 5 | 8 | 10; t = 0.1 | 0.2 | 0.25 | 0.4 | 0.5; v = cm / 100 / t;
+          keep nice(v, 2) && v >= 0.1 && abs(cm * t - v) > 0.001 && abs(cm * t / 100 - v) > 0.001">
+        <p class="q-prompt"><span class="q-tag">Challenge</span><span class="q-num">9.</span>A card <span data-v="cm">5</span> cm long on a trolley blocks a light gate's beam for <span data-v="t">0.25</span> s. Calculate the speed of the trolley in m/s.</p>
         <div class="answer-row">
           <label class="answer-label" for="ms-card">v =</label>
           <input class="answer" id="ms-card" type="text" inputmode="decimal" autocomplete="off">
           <span class="answer-unit">m/s</span>
           <button type="button" class="tool q-check">Check</button>
         </div>
-        <p class="mistake" data-value="20">That's the speed in cm/s. Change 5 cm into metres first.</p>
-        <p class="mistake" data-value="1.25">You've multiplied, and the length is still in cm. Change 5 cm into metres, then divide by the time.</p>
-        <p class="mistake" data-value="0.0125">You've multiplied. Speed is distance <strong>divided by</strong> time.</p>
+        <p class="mistake" data-value="20" data-v-value="cm / t">That's the speed in cm/s. Change <span data-v="cm">5</span> cm into metres first.</p>
+        <p class="mistake" data-value="1.25" data-v-value="cm * t">You've multiplied, and the length is still in cm. Change <span data-v="cm">5</span> cm into metres, then divide by the time.</p>
+        <p class="mistake" data-value="0.0125" data-v-value="cm / 100 * t">You've multiplied. Speed is distance <strong>divided by</strong> time.</p>
         <details class="hint"><summary>Hint</summary><p>There are 100 cm in 1 m. Change the card length into metres before you substitute.</p></details>
         <div class="q-explain">
           <ul class="working">
-            <li>d = 5 cm = 0.05 m</li>
+            <li>d = <span data-v="cm">5</span> cm = <span data-v="cm / 100|g">0.05</span> m</li>
             <li>v = d / t</li>
-            <li>v = 0.05 / 0.25</li>
-            <li>v = 0.2 m/s</li>
+            <li>v = <span data-v="cm / 100|g">0.05</span> / <span data-v="t">0.25</span></li>
+            <li>v = <span data-v="v|g">0.2</span> m/s</li>
           </ul>
         </div>
         <div class="q-feedback" aria-live="polite"></div>

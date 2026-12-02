@@ -119,22 +119,23 @@
         <div class="q-feedback" aria-live="polite"></div>
       </div>
 
-      <div class="q q-input" data-qid="bmbhz" data-answer="49">
-        <p class="q-prompt"><span class="q-num">4.</span>A bag of potatoes has a mass of 5 kg. Calculate its weight on Earth, where g = 9.8 N/kg.</p>
+      <div class="q q-input" data-qid="bmbhz" data-answer="49" data-v-answer="m * 9.8"
+        data-vary="who, m = bag of potatoes, 5 | bag of potatoes, 2.5 | bag of sugar, 2 | bag of flour, 1.5 | bucket of water, 10 | dog, 15 | dog, 20">
+        <p class="q-prompt"><span class="q-num">4.</span>A <span data-v="who">bag of potatoes</span> has a mass of <span data-v="m">5</span> kg. Calculate its weight on Earth, where g = 9.8 N/kg.</p>
         <div class="answer-row">
           <label class="answer-label" for="mw-potatoes">W =</label>
           <input class="answer" id="mw-potatoes" type="text" inputmode="decimal" autocomplete="off">
           <span class="answer-unit">N</span>
           <button type="button" class="tool q-check">Check</button>
         </div>
-        <p class="mistake" data-value="0.510">You've divided the mass by g. Weight is mass <strong>multiplied</strong> by g.</p>
-        <p class="mistake" data-value="1.96">You've divided g by the mass. Weight is mass <strong>multiplied</strong> by g.</p>
-        <p class="mistake" data-value="14.8">You've added. Weight is mass <strong>multiplied</strong> by g.</p>
+        <p class="mistake" data-value="0.510" data-v-value="m / 9.8">You've divided the mass by g. Weight is mass <strong>multiplied</strong> by g.</p>
+        <p class="mistake" data-value="1.96" data-v-value="9.8 / m">You've divided g by the mass. Weight is mass <strong>multiplied</strong> by g.</p>
+        <p class="mistake" data-value="14.8" data-v-value="m + 9.8">You've added. Weight is mass <strong>multiplied</strong> by g.</p>
         <div class="q-explain">
           <ul class="working">
             <li>W = mg</li>
-            <li>W = 5 × 9.8</li>
-            <li>W = 49 N</li>
+            <li>W = <span data-v="m">5</span> × 9.8</li>
+            <li>W = <span data-v="m * 9.8|g">49</span> N</li>
           </ul>
         </div>
         <div class="q-feedback" aria-live="polite"></div>
@@ -171,22 +172,23 @@
         <div class="q-feedback" aria-live="polite"></div>
       </div>
 
-      <div class="q q-input" data-qid="btqvi" data-answer="0.98">
-        <p class="q-prompt"><span class="q-num">7.</span>An apple has a mass of 0.1 kg. Calculate its weight on Earth, where g = 9.8 N/kg.</p>
+      <div class="q q-input" data-qid="btqvi" data-answer="0.98" data-v-answer="m * 9.8"
+        data-vary="who, m = apple, 0.1 | banana, 0.1 | orange, 0.2 | pear, 0.2 | mobile phone, 0.2 | bottle of water, 0.5">
+        <p class="q-prompt"><span class="q-num">7.</span><span data-v="who|A">An apple</span> has a mass of <span data-v="m">0.1</span> kg. Calculate its weight on Earth, where g = 9.8 N/kg.</p>
         <div class="answer-row">
           <label class="answer-label" for="mw-apple">W =</label>
           <input class="answer" id="mw-apple" type="text" inputmode="decimal" autocomplete="off">
           <span class="answer-unit">N</span>
           <button type="button" class="tool q-check">Check</button>
         </div>
-        <p class="mistake" data-value="0.0102">You've divided the mass by g. Weight is mass <strong>multiplied</strong> by g.</p>
-        <p class="mistake" data-value="98">You've multiplied 9.8 by 10 instead of by 0.1. Multiplying by 0.1 makes a number smaller.</p>
-        <p class="mistake" data-value="9.9">You've added. Weight is mass <strong>multiplied</strong> by g.</p>
+        <p class="mistake" data-value="0.0102" data-v-value="m / 9.8">You've divided the mass by g. Weight is mass <strong>multiplied</strong> by g.</p>
+        <p class="mistake" data-value="98" data-v-value="9.8 / m">You've multiplied 9.8 by <span data-v="1 / m|g">10</span> instead of by <span data-v="m">0.1</span>. Multiplying by <span data-v="m">0.1</span> makes a number smaller.</p>
+        <p class="mistake" data-value="9.9" data-v-value="m + 9.8">You've added. Weight is mass <strong>multiplied</strong> by g.</p>
         <div class="q-explain">
           <ul class="working">
             <li>W = mg</li>
-            <li>W = 0.1 × 9.8</li>
-            <li>W = 0.98 N</li>
+            <li>W = <span data-v="m">0.1</span> × 9.8</li>
+            <li>W = <span data-v="m * 9.8|g">0.98</span> N</li>
           </ul>
         </div>
         <div class="q-feedback" aria-live="polite"></div>
@@ -204,22 +206,23 @@
         <div class="q-feedback" aria-live="polite"></div>
       </div>
 
-      <div class="q q-input q-challenge" data-qid="bpb0h" data-answer="20">
-        <p class="q-prompt"><span class="q-tag">Challenge</span><span class="q-num">9.</span>A suitcase hangs from a newton meter on Earth. The reading is 196 N. Calculate the mass of the suitcase. (g = 9.8 N/kg)</p>
+      <div class="q q-input q-challenge" data-qid="bpb0h" data-answer="20" data-v-answer="m"
+        data-vary="m = 5..25; W = m * 9.8; keep nice(W, 3)">
+        <p class="q-prompt"><span class="q-tag">Challenge</span><span class="q-num">9.</span>A suitcase hangs from a newton meter on Earth. The reading is <span data-v="W|g">196</span> N. Calculate the mass of the suitcase. (g = 9.8 N/kg)</p>
         <div class="answer-row">
           <label class="answer-label" for="mw-suitcase">m =</label>
           <input class="answer" id="mw-suitcase" type="text" inputmode="decimal" autocomplete="off">
           <span class="answer-unit">kg</span>
           <button type="button" class="tool q-check">Check</button>
         </div>
-        <p class="mistake" data-value="1921">You've multiplied. The reading is the weight: rearrange W = mg to get m on its own.</p>
-        <p class="mistake" data-value="0.05">You've divided g by the weight. Rearrange W = mg to get m on its own.</p>
+        <p class="mistake" data-value="1921" data-v-value="W * 9.8">You've multiplied. The reading is the weight: rearrange W = mg to get m on its own.</p>
+        <p class="mistake" data-value="0.05" data-v-value="9.8 / W">You've divided g by the weight. Rearrange W = mg to get m on its own.</p>
         <details class="hint"><summary>Hint</summary><p>A newton meter measures weight. In <code>W = mg</code>, m is being multiplied by g. What do you do to both sides to get m on its own?</p></details>
         <div class="q-explain">
           <ul class="working">
             <li>m = W / g</li>
-            <li>m = 196 / 9.8</li>
-            <li>m = 20 kg</li>
+            <li>m = <span data-v="W|g">196</span> / 9.8</li>
+            <li>m = <span data-v="m">20</span> kg</li>
           </ul>
         </div>
         <div class="q-feedback" aria-live="polite"></div>

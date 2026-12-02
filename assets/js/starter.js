@@ -475,6 +475,31 @@
     });
   }
 
+  // Puts back how far a pupil got with a question before the page reloaded (a live room keeps it:
+  // room-starter.js calls SlossStarter.restore). Wrong tries still count against "right first
+  // time"; a solved question shows as done, with its right answer filled in where that is simple
+  // (a match question just says it was done). Nothing is announced, so it isn't sent again.
+  function restore(q, state) {
+    if (state.wrongs) q.dataset.slipped = '';
+    if (state.right && !q.classList.contains('is-solved')) {
+      q.querySelectorAll('.option[data-correct]').forEach((b) => b.classList.add('is-correct'));
+      q.querySelectorAll('.step').forEach((s) => { s.hidden = false; s.classList.add('is-done'); });
+      const input = q.querySelector('input.answer');
+      if (input) {
+        input.value = state.answer || q.dataset.answer || '';
+        input.classList.add('is-correct');
+      }
+      q.querySelectorAll('.truth-cell').forEach((c) => { c.textContent = c.dataset.answer; c.classList.add('is-correct'); });
+      q.classList.add('is-solved');
+      q.querySelectorAll('button, input').forEach((b) => { b.disabled = true; });
+      const explain = q.querySelector('.q-explain');
+      say(q, 'good', 'Done already.', 'You got this right before the page reloaded.' +
+        (explain && !q.classList.contains('q-match') ? ' ' + explain.innerHTML : ''));
+    }
+    updateTopicCheck();
+  }
+  window.SlossStarter = { restore };
+
   function init(q) {
     if (q.classList.contains('q-mcq')) initMcq(q);
     if (q.classList.contains('q-match')) initMatch(q);

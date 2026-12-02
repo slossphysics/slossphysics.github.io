@@ -112,14 +112,39 @@
     pump();
   });
 
+  // Rejoining (the page reloaded): the room still has this pupil's progress, so put it back on the
+  // page and carry on counting from it. Anything answered since the reload, before joining
+  // finished, is added on top and sent.
+  function restore(saved) {
+    Object.keys(saved).forEach((key) => {
+      const slot = Number(key);
+      const s = saved[key];
+      const q = main.querySelector('.q[data-qid="' + ids[slot] + '"]');
+      if (!q || !s) return;
+      const now = progress.get(slot);
+      const p = { right: !!s.ok, wrongs: s.w || 0, answer: s.a || '' };
+      if (now) {
+        p.wrongs += now.wrongs;
+        p.right = p.right || now.right;
+        if (now.answer) p.answer = now.answer;
+        p.at = now.at;
+        waiting.set(slot, Object.assign({}, p));
+      }
+      progress.set(slot, p);
+      sentSlots.add(slot);
+      if (window.SlossStarter) SlossStarter.restore(q, p);
+    });
+  }
+
   let named = '';
   status('Joining room ' + esc(code) + '…');
   (async function join(tries) {
     try {
       const r = await call('roomJoin', code, pupilId, false);
       named = 'You are <strong>' + esc(r.name) + '</strong>: your answers go to your teacher.';
+      restore(r.answers || {});
       joined = true;
-      status(named);
+      status(named + (sentCount() ? ' Answers sent: ' + sentCount() + '.' : ''));
       pump();
     } catch (e) {
       if (/no room|4 letters/i.test(e.message)) {

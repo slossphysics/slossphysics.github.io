@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Displacement from a velocity–time graph · N5 · Sloss Physics</title>
+  <meta name="description" content="National 5 Physics starter (Dynamics · Velocity–time graphs): displacement as the area under a velocity–time graph, using rectangles and triangles, and distance compared with displacement when part of the graph is below the time axis.">
+  <link rel="stylesheet" href="../../assets/css/main.css">
+  <link rel="stylesheet" href="../../assets/css/starter.css">
+  <script src="../../assets/js/starter.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../../index.html"><svg viewBox="0 0 34 22" aria-hidden="true"><path d="M2 11Q9.5-3 17 11T32 11" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Sloss<span>Physics</span></a>
+      <nav class="level-nav" aria-label="Levels">
+        <ul>
+          <li><a data-level="bge" href="../../bge/index.html">BGE</a></li>
+          <li><a data-level="n4" href="../../n4/index.html">N4</a></li>
+          <li><a data-level="n5" href="../index.html" aria-current="true">N5</a></li>
+          <li><a data-level="higher" href="../../higher/index.html">Higher</a></li>
+          <li><a data-level="ah" href="../../ah/index.html">AH</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap starter" data-level="n5">
+    <ol class="crumbs">
+      <li><a href="../../index.html">All levels</a></li>
+      <li><a href="../index.html">National 5 Physics</a></li>
+      <li><a href="index.html">Starters</a></li>
+      <li>Dynamics</li>
+    </ol>
+
+    <p class="spec-ref">N5 · Dynamics · Velocity–time graphs</p>
+    <h1>Displacement from a velocity–time graph</h1>
+    <div class="lisc">
+      <p><strong>LI:</strong> I am learning to find the displacement of an object from the area under its velocity–time graph.</p>
+      <p><strong>SC:</strong> I can find the area under a velocity–time graph using rectangles and triangles · I can split the area into shapes when the velocity changes · I can tell displacement from distance when part of the graph is below the time axis.</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="timer" data-timer>
+        <select aria-label="Timer length">
+          <option value="5">5 min</option>
+          <option value="8" selected>8 min</option>
+          <option value="10">10 min</option>
+        </select>
+        <output class="timer-display">8:00</output>
+        <button type="button" class="tool" data-timer-toggle>Start</button>
+      </div>
+      <button type="button" class="tool" data-reset>Reset</button>
+    </div>
+
+      <div class="q q-match" data-qid="5zh1q">
+        <p class="q-prompt"><span class="q-num">1.</span>Match each feature of a velocity–time graph to what it tells you.</p>
+        <div class="match">
+          <p class="match-hint">Drag each feature onto what it tells you, or tap a feature and then what it tells you.</p>
+          <div class="match-items">
+            <button type="button" class="match-item is-text" data-key="disp" data-label="The displacement" data-feedback="The area under the line is velocity × time, which tells you how far the object has moved in a direction.">The area under the line</button>
+            <button type="button" class="match-item is-text" data-key="back" data-label="Moving in the opposite direction" data-feedback="Below the time axis the velocity is negative.">The line is below the time axis</button>
+            <button type="button" class="match-item is-text" data-key="acc" data-label="The acceleration" data-feedback="The gradient is the change in velocity divided by the time taken: how quickly the velocity changes.">The gradient of the line</button>
+            <button type="button" class="match-item is-text" data-key="rest" data-label="At rest" data-feedback="Along the time axis the velocity is zero.">The line lies along the time axis</button>
+            <button type="button" class="match-item is-text" data-key="vel" data-label="The velocity at that time" data-feedback="Reading the velocity axis gives the velocity at that moment, nothing more.">A value read off the velocity axis</button>
+          </div>
+          <div class="match-targets">
+            <button type="button" class="match-target" data-key="vel">The velocity at that time</button>
+            <button type="button" class="match-target" data-key="acc">The acceleration</button>
+            <button type="button" class="match-target" data-key="disp">The displacement</button>
+            <button type="button" class="match-target" data-key="rest">At rest</button>
+            <button type="button" class="match-target" data-key="back">Moving in the opposite direction</button>
+          </div>
+        </div>
+        <div class="q-explain">The <strong>area</strong> under a velocity–time graph is the <strong>displacement</strong>, and the gradient is the acceleration. Below the time axis the velocity is negative: the object moves the opposite way.</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-input" data-qid="5lx5x" data-answer="120" data-v-answer="15 * a * b"
+        data-vary="who, hi = cyclist, 3 | rowing boat, 2 | jogger, 1; a = 1..hi; b = 2 | 4 | 6 | 8 | 10">
+        <p class="q-prompt"><span class="q-num">2.</span>This velocity–time graph is for <span data-v="who|a">a cyclist</span> moving in a straight line. Calculate the displacement of the <span data-v="who">cyclist</span> during the <span data-v="5 * b|g">20</span> s shown.</p>
+        <figure class="figure">
+          <svg class="circuit" viewBox="0 0 345 285" role="img" aria-label="Velocity–time graph. Velocity from 0 to 10 m s⁻¹, time from 0 to 20 s. A flat line at 6 m s⁻¹ runs from 0 to 20 s." data-vt-aria-label="Velocity–time graph. Velocity from 0 to {5 * a|g} m s⁻¹, time from 0 to {5 * b|g} s. A flat line at {3 * a|g} m s⁻¹ runs from 0 to {5 * b|g} s.">
+            <path d="M87 30V230M141 30V230M195 30V230M249 30V230M303 30V230M60 210H330M60 170H330M60 130H330M60 90H330M60 50H330" fill="none" stroke="currentColor" stroke-opacity="0.1" stroke-width="1"/>
+            <path d="M114 30V230M168 30V230M222 30V230M276 30V230M330 30V230M60 190H330M60 150H330M60 110H330M60 70H330M60 30H330" fill="none" stroke="currentColor" stroke-opacity="0.25" stroke-width="1"/>
+            <path class="wire" d="M60 22V230M60 230H338"/>
+            <g fill="currentColor" font-size="13" text-anchor="middle"><text x="60" y="250">0</text><text x="114" y="250" data-v="b">4</text><text x="168" y="250" data-v="2 * b|g">8</text><text x="222" y="250" data-v="3 * b|g">12</text><text x="276" y="250" data-v="4 * b|g">16</text><text x="330" y="250" data-v="5 * b|g">20</text></g>
+            <g fill="currentColor" font-size="13" text-anchor="end"><text x="52" y="234.9">0</text><text x="52" y="194.9" data-v="a">2</text><text x="52" y="154.9" data-v="2 * a|g">4</text><text x="52" y="114.9" data-v="3 * a|g">6</text><text x="52" y="74.9" data-v="4 * a|g">8</text><text x="52" y="34.9" data-v="5 * a|g">10</text></g>
+            <text class="label" x="195" y="276" text-anchor="middle" style="font-size:15px">time (s)</text>
+            <text class="label" transform="rotate(-90)" x="-130" y="16" text-anchor="middle" style="font-size:15px">velocity (m s⁻¹)</text>
+            <path class="wire" d="M60 110L330 110" style="stroke-width:3"/>
+          </svg>
+        </figure>
+        <div class="answer-row">
+          <label class="answer-label" for="vd-rect">s =</label>
+          <input class="answer" id="vd-rect" type="text" inputmode="decimal" autocomplete="off">
+          <span class="answer-unit">m</span>
+          <button type="button" class="tool q-check">Check</button>
+        </div>
+        <p class="mistake" data-value="26" data-v-value="3 * a + 5 * b">You've added the velocity and the time. The displacement is the area under the line, and the area of a rectangle is base × height.</p>
+        <p class="mistake" data-value="0.3" data-v-value="3 * a / (5 * b)">You've divided the velocity by the time. The displacement is the area under the line, not its gradient.</p>
+        <details class="hint"><summary>Hint</summary><p>The displacement is the area under a velocity–time graph.</p><details class="hint"><summary>Another hint</summary><p>The area under the line is a rectangle, <span data-v="5 * b|g">20</span> s wide and <span data-v="3 * a|g">6</span> m s⁻¹ high.</p><details class="hint"><summary>Another hint</summary><p>The area of a rectangle is base × height.</p></details></details></details>
+        <div class="q-explain">
+          <ul class="working">
+            <li>s = area under v–t graph</li>
+            <li>s = <span data-v="5 * b|g">20</span> × <span data-v="3 * a|g">6</span></li>
+            <li>s = <span data-v="15 * a * b|g">120</span> m</li>
+          </ul>
+        </div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-input" data-qid="5jkrk" data-answer="60" data-v-answer="10 * a * b"
+        data-vary="a = 2..5; b = 1 | 2">
+        <p class="q-prompt"><span class="q-num">3.</span>A car pulls away from traffic lights. This is its velocity–time graph. Calculate the displacement of the car in the first <span data-v="5 * b|g">10</span> s.</p>
+        <figure class="figure">
+          <svg class="circuit" viewBox="0 0 345 285" role="img" aria-label="Velocity–time graph for a car. Velocity from 0 to 15 m s⁻¹, time from 0 to 10 s. A straight line rises from the origin to 12 m s⁻¹ at 10 s." data-vt-aria-label="Velocity–time graph for a car. Velocity from 0 to {5 * a|g} m s⁻¹, time from 0 to {5 * b|g} s. A straight line rises from the origin to {4 * a|g} m s⁻¹ at {5 * b|g} s.">
+            <path d="M87 30V230M141 30V230M195 30V230M249 30V230M303 30V230M60 210H330M60 170H330M60 130H330M60 90H330M60 50H330" fill="none" stroke="currentColor" stroke-opacity="0.1" stroke-width="1"/>
+            <path d="M114 30V230M168 30V230M222 30V230M276 30V230M330 30V230M60 190H330M60 150H330M60 110H330M60 70H330M60 30H330" fill="none" stroke="currentColor" stroke-opacity="0.25" stroke-width="1"/>
+            <path class="wire" d="M60 22V230M60 230H338"/>
+            <g fill="currentColor" font-size="13" text-anchor="middle"><text x="60" y="250">0</text><text x="114" y="250" data-v="b">2</text><text x="168" y="250" data-v="2 * b|g">4</text><text x="222" y="250" data-v="3 * b|g">6</text><text x="276" y="250" data-v="4 * b|g">8</text><text x="330" y="250" data-v="5 * b|g">10</text></g>
+            <g fill="currentColor" font-size="13" text-anchor="end"><text x="52" y="234.9">0</text><text x="52" y="194.9" data-v="a">3</text><text x="52" y="154.9" data-v="2 * a|g">6</text><text x="52" y="114.9" data-v="3 * a|g">9</text><text x="52" y="74.9" data-v="4 * a|g">12</text><text x="52" y="34.9" data-v="5 * a|g">15</text></g>
+            <text class="label" x="195" y="276" text-anchor="middle" style="font-size:15px">time (s)</text>
+            <text class="label" transform="rotate(-90)" x="-130" y="16" text-anchor="middle" style="font-size:15px">velocity (m s⁻¹)</text>
+            <path class="wire" d="M60 230L330 70" style="stroke-width:3"/>
+          </svg>
+        </figure>
+        <div class="answer-row">
+          <label class="answer-label" for="vd-tri">s =</label>
+          <input class="answer" id="vd-tri" type="text" inputmode="decimal" autocomplete="off">
+          <span class="answer-unit">m</span>
+          <button type="button" class="tool q-check">Check</button>
+        </div>
+        <p class="mistake" data-value="120" data-v-value="20 * a * b">You've multiplied the final velocity by the time, as if the area were a rectangle. The area under this line is a triangle, so use ½ × base × height.</p>
+        <p class="mistake" data-value="1.2" data-v-value="4 * a / (5 * b)">You've divided the velocity by the time. That's the gradient, which gives the acceleration. The displacement is the area under the line.</p>
+        <details class="hint"><summary>Hint</summary><p>The displacement is the area under a velocity–time graph.</p><details class="hint"><summary>Another hint</summary><p>The area under the line is a triangle, <span data-v="5 * b|g">10</span> s wide and <span data-v="4 * a|g">12</span> m s⁻¹ high.</p><details class="hint"><summary>Another hint</summary><p>The area of a triangle is ½ × base × height.</p></details></details></details>
+        <div class="q-explain">
+          <ul class="working">
+            <li>s = area under v–t graph</li>
+            <li>s = ½ × <span data-v="5 * b|g">10</span> × <span data-v="4 * a|g">12</span></li>
+            <li>s = <span data-v="10 * a * b|g">60</span> m</li>
+          </ul>
+        </div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-mcq" data-qid="5601i">
+        <p class="q-prompt"><span class="q-num">4.</span>A cyclist speeds up from rest. Amir uses this graph to find the cyclist's displacement in 10 s. His working is s = 8 × 10 = 80 m. What has he done wrong?</p>
+        <figure class="figure">
+          <svg class="circuit" viewBox="0 0 345 285" role="img" aria-label="Velocity–time graph for a cyclist. Velocity from 0 to 10 m s⁻¹, time from 0 to 10 s. A straight line rises from the origin to 8 m s⁻¹ at 10 s.">
+            <path d="M87 30V230M141 30V230M195 30V230M249 30V230M303 30V230M60 210H330M60 170H330M60 130H330M60 90H330M60 50H330" fill="none" stroke="currentColor" stroke-opacity="0.1" stroke-width="1"/>
+            <path d="M114 30V230M168 30V230M222 30V230M276 30V230M330 30V230M60 190H330M60 150H330M60 110H330M60 70H330M60 30H330" fill="none" stroke="currentColor" stroke-opacity="0.25" stroke-width="1"/>
+            <path class="wire" d="M60 22V230M60 230H338"/>
+            <g fill="currentColor" font-size="13" text-anchor="middle"><text x="60" y="250">0</text><text x="114" y="250">2</text><text x="168" y="250">4</text><text x="222" y="250">6</text><text x="276" y="250">8</text><text x="330" y="250">10</text></g>
+            <g fill="currentColor" font-size="13" text-anchor="end"><text x="52" y="234.9">0</text><text x="52" y="194.9">2</text><text x="52" y="154.9">4</text><text x="52" y="114.9">6</text><text x="52" y="74.9">8</text><text x="52" y="34.9">10</text></g>
+            <text class="label" x="195" y="276" text-anchor="middle" style="font-size:15px">time (s)</text>
+            <text class="label" transform="rotate(-90)" x="-130" y="16" text-anchor="middle" style="font-size:15px">velocity (m s⁻¹)</text>
+            <path class="wire" d="M60 230L330 70" style="stroke-width:3"/>
+          </svg>
+        </figure>
+        <div class="options">
+          <button type="button" class="option" data-feedback="Velocity ÷ time is the gradient, which gives the acceleration. The displacement is the area under the line.">He should have divided: s = 8 ÷ 10</button>
+          <button type="button" class="option" data-correct>The area under the line is a triangle, so s = ½ × 10 × 8</button>
+          <button type="button" class="option" data-feedback="You can't add a velocity to a time. The displacement is the area under the line.">He should have added: s = 8 + 10</button>
+          <button type="button" class="option" data-feedback="Velocity × time only works when the velocity stays the same, so the area is a rectangle. What shape is the area under this line?">Nothing: velocity × time always gives the displacement</button>
+        </div>
+        <div class="q-explain">The cyclist starts from rest, so the area under the line is a <strong>triangle</strong>: s = ½ × 10 × 8 = 40 m. Multiplying the final velocity by the time works out the area of the whole rectangle, which is twice as big.</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-input" data-qid="5mxgd" data-answer="140" data-v-answer="17.5 * a * b"
+        data-vary="a = 2..4; b = 2 | 4 | 6">
+        <p class="q-prompt"><span class="q-num">5.</span>A train speeds up steadily on a straight track. This is its velocity–time graph. Calculate the displacement of the train in the <span data-v="5 * b|g">20</span> s shown.</p>
+        <figure class="figure">
+          <svg class="circuit" viewBox="0 0 345 285" role="img" aria-label="Velocity–time graph for a train. Velocity from 0 to 12 m s⁻¹, time from 0 to 20 s. A straight line rises from 4 m s⁻¹ at 0 s to 10 m s⁻¹ at 20 s." data-vt-aria-label="Velocity–time graph for a train. Velocity from 0 to {6 * a|g} m s⁻¹, time from 0 to {5 * b|g} s. A straight line rises from {2 * a|g} m s⁻¹ at 0 s to {5 * a|g} m s⁻¹ at {5 * b|g} s.">
+            <path d="M87 30V230M141 30V230M195 30V230M249 30V230M303 30V230M60 213.3H330M60 180H330M60 146.7H330M60 113.3H330M60 80H330M60 46.7H330" fill="none" stroke="currentColor" stroke-opacity="0.1" stroke-width="1"/>
+            <path d="M114 30V230M168 30V230M222 30V230M276 30V230M330 30V230M60 196.7H330M60 163.3H330M60 130H330M60 96.7H330M60 63.3H330M60 30H330" fill="none" stroke="currentColor" stroke-opacity="0.25" stroke-width="1"/>
+            <path class="wire" d="M60 22V230M60 230H338"/>
+            <g fill="currentColor" font-size="13" text-anchor="middle"><text x="60" y="250">0</text><text x="114" y="250" data-v="b">4</text><text x="168" y="250" data-v="2 * b|g">8</text><text x="222" y="250" data-v="3 * b|g">12</text><text x="276" y="250" data-v="4 * b|g">16</text><text x="330" y="250" data-v="5 * b|g">20</text></g>
+            <g fill="currentColor" font-size="13" text-anchor="end"><text x="52" y="234.9">0</text><text x="52" y="201.6" data-v="a">2</text><text x="52" y="168.2" data-v="2 * a|g">4</text><text x="52" y="134.9" data-v="3 * a|g">6</text><text x="52" y="101.6" data-v="4 * a|g">8</text><text x="52" y="68.2" data-v="5 * a|g">10</text><text x="52" y="34.9" data-v="6 * a|g">12</text></g>
+            <text class="label" x="195" y="276" text-anchor="middle" style="font-size:15px">time (s)</text>
+            <text class="label" transform="rotate(-90)" x="-130" y="16" text-anchor="middle" style="font-size:15px">velocity (m s⁻¹)</text>
+            <path class="wire" d="M60 163.3L330 63.3" style="stroke-width:3"/>
+          </svg>
+        </figure>
+        <div class="answer-row">
+          <label class="answer-label" for="vd-trap">s =</label>
+          <input class="answer" id="vd-trap" type="text" inputmode="decimal" autocomplete="off">
+          <span class="answer-unit">m</span>
+          <button type="button" class="tool q-check">Check</button>
+        </div>
+        <p class="mistake" data-value="200" data-v-value="25 * a * b">You've multiplied the final velocity by the time (or left the ½ out of the triangle). The train was slower at the start: split the area into a rectangle and a triangle.</p>
+        <p class="mistake" data-value="80" data-v-value="10 * a * b">That's only the rectangle under the starting velocity. Add the triangle on top of it.</p>
+        <p class="mistake" data-value="100" data-v-value="12.5 * a * b">You've used ½ × final velocity × time, as if the train started from rest. Read the velocity at 0 s.</p>
+        <p class="mistake" data-value="0.3" data-v-value="3 * a / (5 * b)">That's the gradient, which gives the acceleration. The displacement is the area under the line.</p>
+        <details class="hint"><summary>Hint</summary><p>The displacement is the area under the line. Split it into a rectangle and a triangle.</p><details class="hint"><summary>Another hint</summary><p>The rectangle is <span data-v="5 * b|g">20</span> s wide and <span data-v="2 * a|g">4</span> m s⁻¹ high. The triangle on top is <span data-v="5 * b|g">20</span> s wide and <span data-v="5 * a|g">10</span> − <span data-v="2 * a|g">4</span> = <span data-v="3 * a|g">6</span> m s⁻¹ high.</p><details class="hint"><summary>Another hint</summary><p>Work out base × height for the rectangle and ½ × base × height for the triangle, then add them.</p></details></details></details>
+        <div class="q-explain">
+          <ul class="working">
+            <li>s = area under v–t graph</li>
+            <li>s = (<span data-v="5 * b|g">20</span> × <span data-v="2 * a|g">4</span>) + (½ × <span data-v="5 * b|g">20</span> × <span data-v="3 * a|g">6</span>)</li>
+            <li>s = <span data-v="10 * a * b|g">80</span> + <span data-v="7.5 * a * b|g">60</span></li>
+            <li>s = <span data-v="17.5 * a * b|g">140</span> m</li>
+          </ul>
+        </div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-input" data-qid="55nwh" data-answer="270" data-v-answer="18 * a * b"
+        data-vary="a = 2..4; b = 5 | 10">
+        <p class="q-prompt"><span class="q-num">6.</span>A bus travels between two stops on a straight road. This is its velocity–time graph. Calculate the displacement of the bus between the two stops.</p>
+        <figure class="figure">
+          <svg class="circuit" viewBox="0 0 345 285" role="img" aria-label="Velocity–time graph for a bus. Velocity from 0 to 15 m s⁻¹, time from 0 to 30 s. The velocity rises steadily from 0 to 12 m s⁻¹ in the first 10 s, stays at 12 m s⁻¹ until 25 s, then falls steadily to 0 at 30 s." data-vt-aria-label="Velocity–time graph for a bus. Velocity from 0 to {5 * a|g} m s⁻¹, time from 0 to {6 * b|g} s. The velocity rises steadily from 0 to {4 * a|g} m s⁻¹ in the first {2 * b|g} s, stays at {4 * a|g} m s⁻¹ until {5 * b|g} s, then falls steadily to 0 at {6 * b|g} s.">
+            <path d="M82.5 30V230M127.5 30V230M172.5 30V230M217.5 30V230M262.5 30V230M307.5 30V230M60 210H330M60 170H330M60 130H330M60 90H330M60 50H330" fill="none" stroke="currentColor" stroke-opacity="0.1" stroke-width="1"/>
+            <path d="M105 30V230M150 30V230M195 30V230M240 30V230M285 30V230M330 30V230M60 190H330M60 150H330M60 110H330M60 70H330M60 30H330" fill="none" stroke="currentColor" stroke-opacity="0.25" stroke-width="1"/>
+            <path class="wire" d="M60 22V230M60 230H338"/>
+            <g fill="currentColor" font-size="13" text-anchor="middle"><text x="60" y="250">0</text><text x="105" y="250" data-v="b">5</text><text x="150" y="250" data-v="2 * b|g">10</text><text x="195" y="250" data-v="3 * b|g">15</text><text x="240" y="250" data-v="4 * b|g">20</text><text x="285" y="250" data-v="5 * b|g">25</text><text x="330" y="250" data-v="6 * b|g">30</text></g>
+            <g fill="currentColor" font-size="13" text-anchor="end"><text x="52" y="234.9">0</text><text x="52" y="194.9" data-v="a">3</text><text x="52" y="154.9" data-v="2 * a|g">6</text><text x="52" y="114.9" data-v="3 * a|g">9</text><text x="52" y="74.9" data-v="4 * a|g">12</text><text x="52" y="34.9" data-v="5 * a|g">15</text></g>
+            <text class="label" x="195" y="276" text-anchor="middle" style="font-size:15px">time (s)</text>
+            <text class="label" transform="rotate(-90)" x="-130" y="16" text-anchor="middle" style="font-size:15px">velocity (m s⁻¹)</text>
+            <path class="wire" d="M60 230L150 70L285 70L330 230" style="stroke-width:3"/>
+          </svg>
+        </figure>
+        <div class="answer-row">
+          <label class="answer-label" for="vd-bus">s =</label>
+          <input class="answer" id="vd-bus" type="text" inputmode="decimal" autocomplete="off">
+          <span class="answer-unit">m</span>
+          <button type="button" class="tool q-check">Check</button>
+        </div>
+        <p class="mistake" data-value="360" data-v-value="24 * a * b">You've multiplied the top velocity by the total time (or left out both ½s). The bus speeds up at the start and slows down at the end: those parts are triangles.</p>
+        <p class="mistake" data-value="180" data-v-value="12 * a * b">That's only the rectangle in the middle. Add the triangles at the start and the end.</p>
+        <p class="mistake" data-value="330" data-v-value="22 * a * b">Check the ½ in each triangle's area.</p>
+        <p class="mistake" data-value="300" data-v-value="20 * a * b">Check the ½ in each triangle's area.</p>
+        <details class="hint"><summary>Hint</summary><p>The displacement is the area under the line. Split it into a triangle, a rectangle and another triangle.</p><details class="hint"><summary>Another hint</summary><p>The first triangle is <span data-v="2 * b|g">10</span> s wide, the rectangle is <span data-v="3 * b|g">15</span> s wide and the last triangle is <span data-v="b">5</span> s wide. All three are <span data-v="4 * a|g">12</span> m s⁻¹ high.</p><details class="hint"><summary>Another hint</summary><p>Use ½ × base × height for each triangle and base × height for the rectangle, then add the three areas.</p></details></details></details>
+        <div class="q-explain">
+          <ul class="working">
+            <li>s = area under v–t graph</li>
+            <li>s = (½ × <span data-v="2 * b|g">10</span> × <span data-v="4 * a|g">12</span>) + (<span data-v="3 * b|g">15</span> × <span data-v="4 * a|g">12</span>) + (½ × <span data-v="b">5</span> × <span data-v="4 * a|g">12</span>)</li>
+            <li>s = <span data-v="4 * a * b|g">60</span> + <span data-v="12 * a * b|g">180</span> + <span data-v="2 * a * b|g">30</span></li>
+            <li>s = <span data-v="18 * a * b|g">270</span> m</li>
+          </ul>
+        </div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-mcq" data-qid="51m0u">
+        <p class="q-prompt"><span class="q-num">7.</span>This velocity–time graph is for a remote-control car on a straight track. Forwards is positive. After 8 s the car is back where it started. How does the graph show this?</p>
+        <figure class="figure">
+          <svg class="circuit" viewBox="0 0 345 285" role="img" aria-label="Velocity–time graph for a remote-control car. Velocity from −3 to 3 m s⁻¹, time from 0 to 8 s. The velocity rises to 2 m s⁻¹ at 1 s, stays at 2 m s⁻¹ until 3 s, and falls to 0 at 4 s. It then falls to −2 m s⁻¹ at 5 s, stays at −2 m s⁻¹ until 7 s, and rises back to 0 at 8 s.">
+            <path d="M76.9 30V230M110.6 30V230M144.4 30V230M178.1 30V230M211.9 30V230M245.6 30V230M279.4 30V230M313.1 30V230M60 213.3H330M60 180H330M60 146.7H330M60 113.3H330M60 80H330M60 46.7H330" fill="none" stroke="currentColor" stroke-opacity="0.1" stroke-width="1"/>
+            <path d="M93.8 30V230M127.5 30V230M161.3 30V230M195 30V230M228.8 30V230M262.5 30V230M296.3 30V230M330 30V230M60 230H330M60 196.7H330M60 163.3H330M60 96.7H330M60 63.3H330M60 30H330" fill="none" stroke="currentColor" stroke-opacity="0.25" stroke-width="1"/>
+            <path class="wire" d="M60 22V230M60 130H338"/>
+            <g fill="currentColor" font-size="13" text-anchor="middle"><text x="60" y="250">0</text><text x="93.8" y="250">1</text><text x="127.5" y="250">2</text><text x="161.3" y="250">3</text><text x="195" y="250">4</text><text x="228.8" y="250">5</text><text x="262.5" y="250">6</text><text x="296.3" y="250">7</text><text x="330" y="250">8</text></g>
+            <g fill="currentColor" font-size="13" text-anchor="end"><text x="52" y="234.9">−3</text><text x="52" y="201.6">−2</text><text x="52" y="168.2">−1</text><text x="52" y="134.9">0</text><text x="52" y="101.6">1</text><text x="52" y="68.2">2</text><text x="52" y="34.9">3</text></g>
+            <text class="label" x="195" y="276" text-anchor="middle" style="font-size:15px">time (s)</text>
+            <text class="label" transform="rotate(-90)" x="-130" y="16" text-anchor="middle" style="font-size:15px">velocity (m s⁻¹)</text>
+            <path class="wire" d="M60 130L93.8 63.3L161.3 63.3L195 130L228.8 196.7L296.3 196.7L330 130" style="stroke-width:3"/>
+          </svg>
+        </figure>
+        <div class="options">
+          <button type="button" class="option" data-feedback="The graph is not a picture of the car's path. It shows how the car's velocity changes with time.">The line goes up and then comes back down</button>
+          <button type="button" class="option" data-feedback="Crossing the time axis shows the car changed direction. It could turn round without getting back to the start.">The line crosses the time axis</button>
+          <button type="button" class="option" data-feedback="Ending on the time axis shows the car has stopped at 8 s. It could stop anywhere.">The line ends on the time axis</button>
+          <button type="button" class="option" data-correct>The area above the time axis equals the area below it</button>
+        </div>
+        <div class="q-explain">The area above the time axis is the displacement forwards (6 m) and the area below is the displacement backwards (6 m). They cancel, so the <strong>displacement is zero</strong>: the car is back at the start. It still travelled a total distance of 12 m.</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-input q-challenge" data-qid="5y34p" data-answer="9" data-v-answer="3 * b * c"
+        data-vary="b = 1 | 2; c = 1 | 2 | 3">
+        <p class="q-prompt"><span class="q-tag">Challenge</span><span class="q-num">8.</span>A trolley is pushed up a slope and let go. It slows down, stops, then rolls back down. Up the slope is positive. This is its velocity–time graph from when it is let go. Calculate the displacement of the trolley after <span data-v="6 * b|g">6</span> s.</p>
+        <figure class="figure">
+          <svg class="circuit" viewBox="0 0 345 285" role="img" aria-label="Velocity–time graph for a trolley. Velocity from −6 to 9 m s⁻¹, time from 0 to 6 s. A straight line falls from 6 m s⁻¹ at 0 s, crosses the time axis at 4 s, and reaches −3 m s⁻¹ at 6 s." data-vt-aria-label="Velocity–time graph for a trolley. Velocity from −{2 * c|g} to {3 * c|g} m s⁻¹, time from 0 to {6 * b|g} s. A straight line falls from {2 * c|g} m s⁻¹ at 0 s, crosses the time axis at {4 * b|g} s, and reaches −{c|g} m s⁻¹ at {6 * b|g} s.">
+            <path d="M82.5 30V230M127.5 30V230M172.5 30V230M217.5 30V230M262.5 30V230M307.5 30V230M60 210H330M60 170H330M60 130H330M60 90H330M60 50H330" fill="none" stroke="currentColor" stroke-opacity="0.1" stroke-width="1"/>
+            <path d="M105 30V230M150 30V230M195 30V230M240 30V230M285 30V230M330 30V230M60 230H330M60 190H330M60 110H330M60 70H330M60 30H330" fill="none" stroke="currentColor" stroke-opacity="0.25" stroke-width="1"/>
+            <path class="wire" d="M60 22V230M60 150H338"/>
+            <g fill="currentColor" font-size="13" text-anchor="middle"><text x="60" y="250">0</text><text x="105" y="250" data-v="b">1</text><text x="150" y="250" data-v="2 * b|g">2</text><text x="195" y="250" data-v="3 * b|g">3</text><text x="240" y="250" data-v="4 * b|g">4</text><text x="285" y="250" data-v="5 * b|g">5</text><text x="330" y="250" data-v="6 * b|g">6</text></g>
+            <g fill="currentColor" font-size="13" text-anchor="end"><text x="52" y="234.9">−<tspan data-v="2 * c|g">6</tspan></text><text x="52" y="194.9">−<tspan data-v="c">3</tspan></text><text x="52" y="154.9">0</text><text x="52" y="114.9" data-v="c">3</text><text x="52" y="74.9" data-v="2 * c|g">6</text><text x="52" y="34.9" data-v="3 * c|g">9</text></g>
+            <text class="label" x="195" y="276" text-anchor="middle" style="font-size:15px">time (s)</text>
+            <text class="label" transform="rotate(-90)" x="-130" y="16" text-anchor="middle" style="font-size:15px">velocity (m s⁻¹)</text>
+            <path class="wire" d="M60 70L240 150L330 190" style="stroke-width:3"/>
+          </svg>
+        </figure>
+        <div class="answer-row">
+          <label class="answer-label" for="vd-slope">s =</label>
+          <input class="answer" id="vd-slope" type="text" inputmode="decimal" autocomplete="off">
+          <span class="answer-unit">m</span>
+          <button type="button" class="tool q-check">Check</button>
+        </div>
+        <p class="mistake" data-value="15" data-v-value="5 * b * c">That's the total distance the trolley travels. The area below the time axis is displacement back down the slope, so take it away.</p>
+        <p class="mistake" data-value="12" data-v-value="4 * b * c">That's only the area above the time axis: how far up the slope the trolley goes. It then rolls back down.</p>
+        <p class="mistake" data-value="18" data-v-value="6 * b * c">Treat the parts above and below the time axis as two separate triangles, and use ½ × base × height for each.</p>
+        <p class="mistake" data-value="30" data-v-value="10 * b * c">Each part is a triangle, so it needs ½. And the area below the axis is displacement back down the slope.</p>
+        <p class="mistake" data-value="36" data-v-value="12 * b * c">You've multiplied the starting velocity by the total time. The velocity changes, so split the area into triangles.</p>
+        <p class="mistake" data-value="1.5" data-v-value="c / (2 * b)">That's the gradient, which gives the acceleration. The displacement is the area under the line.</p>
+        <details class="hint"><summary>Hint</summary><p>The displacement is the area under the graph. The area below the time axis is displacement in the opposite direction, back down the slope.</p><details class="hint"><summary>Another hint</summary><p>Above the axis there is a triangle <span data-v="4 * b|g">4</span> s wide and <span data-v="2 * c|g">6</span> m s⁻¹ high. Below the axis there is a triangle <span data-v="2 * b|g">2</span> s wide and <span data-v="c">3</span> m s⁻¹ high.</p><details class="hint"><summary>Another hint</summary><p>Work out both areas, then take the area below the axis away from the area above it.</p></details></details></details>
+        <div class="q-explain">
+          <ul class="working">
+            <li>s = area above axis − area below axis</li>
+            <li>s = (½ × <span data-v="4 * b|g">4</span> × <span data-v="2 * c|g">6</span>) − (½ × <span data-v="2 * b|g">2</span> × <span data-v="c">3</span>)</li>
+            <li>s = <span data-v="4 * b * c|g">12</span> − <span data-v="b * c|g">3</span></li>
+            <li>s = <span data-v="3 * b * c|g">9</span> m up the slope</li>
+          </ul>
+          <p>The trolley travels a total distance of <span data-v="5 * b * c|g">15</span> m, but <span data-v="b * c|g">3</span> m of that is back down the slope.</p>
+        </div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">Free for teachers to use. No logins, no tracking.</div>
+  </footer>
+</body>
+</html>

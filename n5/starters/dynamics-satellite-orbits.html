@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projectiles and satellite orbits · N5 · Sloss Physics</title>
+  <meta name="description" content="National 5 Physics starter (Dynamics · Projectile motion): Newton's thought experiment, a satellite in orbit as a projectile with a horizontal velocity and a weight, and what happens if it goes slower or faster or gravity is switched off.">
+  <link rel="stylesheet" href="../../assets/css/main.css">
+  <link rel="stylesheet" href="../../assets/css/starter.css">
+  <script src="../../assets/js/starter.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../../index.html"><svg viewBox="0 0 34 22" aria-hidden="true"><path d="M2 11Q9.5-3 17 11T32 11" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Sloss<span>Physics</span></a>
+      <nav class="level-nav" aria-label="Levels">
+        <ul>
+          <li><a data-level="bge" href="../../bge/index.html">BGE</a></li>
+          <li><a data-level="n4" href="../../n4/index.html">N4</a></li>
+          <li><a data-level="n5" href="../index.html" aria-current="true">N5</a></li>
+          <li><a data-level="higher" href="../../higher/index.html">Higher</a></li>
+          <li><a data-level="ah" href="../../ah/index.html">AH</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap starter" data-level="n5">
+    <ol class="crumbs">
+      <li><a href="../../index.html">All levels</a></li>
+      <li><a href="../index.html">National 5 Physics</a></li>
+      <li><a href="index.html">Starters</a></li>
+      <li>Dynamics</li>
+    </ol>
+
+    <p class="spec-ref">N5 · Dynamics · Projectile motion</p>
+    <h1>Projectiles and satellite orbits</h1>
+    <div class="lisc">
+      <p><strong>LI:</strong> I am learning to explain satellite orbits using projectile motion.</p>
+      <p><strong>SC:</strong> I can describe Newton's thought experiment · I can explain an orbit using the satellite's horizontal velocity and its weight · I can say what would happen if a satellite went slower or faster, or if gravity were switched off.</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="timer" data-timer>
+        <select aria-label="Timer length">
+          <option value="5">5 min</option>
+          <option value="8" selected>8 min</option>
+          <option value="10">10 min</option>
+        </select>
+        <output class="timer-display">8:00</output>
+        <button type="button" class="tool" data-timer-toggle>Start</button>
+      </div>
+      <button type="button" class="tool" data-reset>Reset</button>
+    </div>
+
+      <div class="q q-mcq" data-qid="53egx">
+        <p class="q-prompt"><span class="q-num">1.</span>Newton imagined firing cannonballs horizontally from the top of a very high mountain, with no air resistance. The diagram shows the paths of three cannonballs. Which one was fired fastest?</p>
+        <figure class="figure">
+          <svg class="circuit" viewBox="120 70 300 210" style="max-width:520px" role="img" aria-label="Part of the Earth with a very high mountain on top and a cannon at the peak. Three curved paths start at the cannon, moving sideways. Path A lands close to the mountain, path B lands further away, and path C lands furthest away, a long way round the Earth.">
+            <circle cx="210" cy="330" r="200" fill="currentColor" fill-opacity="0.1" stroke="currentColor" stroke-width="2.5"/>
+            <path d="M172 134L210 88L248 134Z" fill="currentColor" fill-opacity="0.35" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+            <rect x="205" y="79" width="17" height="8" rx="2" fill="currentColor"/>
+            <path d="M222 83L224.3 83.1L227.2 83.7L230 84.6L232.9 85.9L235.6 87.7L238.4 89.8L241 92.4L243.7 95.4L246.2 98.9L248.7 102.8L251.1 107.1L253.5 112L255.7 117.3L257.8 123.1L259.8 129.5L261.8 136.8M222 83L229.3 83.3L237.8 84.4L246.1 86.2L254.4 88.9L262.5 92.3L270.4 96.6L278.1 101.6L285.5 107.5L292.7 114.2L299.6 121.8L306.1 130.2L312.1 139.5L317.7 149.7L322.7 160.9L324.7 166.2M222 83L238.6 83.8L256.5 86.6L274.1 91.2L291.2 97.7L307.6 106.2L323.2 116.4L337.9 128.5L351.4 142.3L363.7 157.9L374.4 175.1L383.4 193.9L390.5 214.3L395.4 236.1L397.9 261.6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-dasharray="7 5"/>
+            <text class="label" x="268" y="128">A</text>
+            <text class="label" x="331" y="160">B</text>
+            <text class="label" x="403" y="252">C</text>
+            <text x="210" y="240" fill="currentColor" font-size="16" text-anchor="middle">Earth</text>
+          </svg>
+        </figure>
+        <div class="options">
+          <button type="button" class="option" data-feedback="A lands closest to the mountain. A faster cannonball goes further forward while it falls.">A</button>
+          <button type="button" class="option" data-feedback="B goes further than A, but one of the others goes further still.">B</button>
+          <button type="button" class="option" data-correct>C</button>
+          <button type="button" class="option" data-feedback="They land in different places. The faster a cannonball is fired, the further forward it goes while it falls.">They were all fired at the same speed</button>
+        </div>
+        <div class="q-explain">C goes furthest before it lands, so it had the <strong>biggest horizontal velocity</strong>. Fire one faster still and the Earth's surface curves away beneath it as it falls, so it never lands.</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-mcq" data-qid="5ue8s">
+        <p class="q-prompt"><span class="q-num">2.</span>A cannonball is fired horizontally from the top of a high mountain. Air resistance can be ignored. Which force or forces act on it after it leaves the cannon?</p>
+        <div class="options">
+          <button type="button" class="option" data-correct>Only its weight, pulling it towards the Earth</button>
+          <button type="button" class="option" data-feedback="The cannon only pushes while the ball is inside it. After that, the ball keeps moving forward because nothing slows it down.">Its weight, and a forward force from the cannon</button>
+          <button type="button" class="option" data-feedback="The ball's path curves downwards, so something must be pulling it towards the Earth.">Only a forward force from the cannon</button>
+          <button type="button" class="option" data-feedback="The Earth still pulls on the ball. That's why its path curves downwards.">No forces at all</button>
+        </div>
+        <div class="q-explain">Once it leaves the cannon, the only force on the ball is its <strong>weight</strong>. Nothing pushes it forward: it keeps moving forward because nothing slows it down, while its weight pulls it towards the Earth.</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-mcq" data-qid="5vdr7">
+        <p class="q-prompt"><span class="q-num">3.</span>Newton imagined firing a cannonball horizontally from the top of a very high mountain, with no air resistance. The faster it is fired, the further away it lands. What happens if it is fired fast enough?</p>
+        <div class="options">
+          <button type="button" class="option" data-feedback="Its weight still pulls it towards the Earth, so its path keeps curving.">It flies off into space in a straight line</button>
+          <button type="button" class="option" data-feedback="Gravity pulls on the cannonball however fast it moves. It keeps falling the whole time.">It stops falling, because gravity can't pull on something moving so fast</button>
+          <button type="button" class="option" data-feedback="Its weight doesn't depend on how fast it moves. A faster cannonball goes further forward while it falls, not less far.">It falls straight down, because a faster cannonball is pulled harder</button>
+          <button type="button" class="option" data-correct>It keeps falling, but the Earth's surface curves away beneath it, so it goes all the way round the Earth</button>
+        </div>
+        <div class="q-explain">The cannonball is <strong>always falling</strong> towards the Earth. Fired fast enough, it goes so far forward while it falls that the surface curves away beneath it. It never lands: it is <strong>in orbit</strong>, like a satellite.</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-mcq" data-qid="5wjb5">
+        <p class="q-prompt"><span class="q-num">4.</span>A satellite is in orbit round the Earth. Which arrow shows the direction of the satellite's weight?</p>
+        <figure class="figure">
+          <svg class="circuit" viewBox="20 0 280 200" style="max-width:420px" role="img" aria-label="The Earth with a satellite in orbit round it, at the top of its orbit. Four arrows start at the satellite: A points along the orbit to the right, B points down towards the centre of the Earth, C points to the left, and D points up, away from the Earth.">
+            <circle cx="160" cy="190" r="60" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="2.5"/>
+            <circle cx="160" cy="190" r="120" fill="none" stroke="currentColor" stroke-opacity="0.6" stroke-width="1.5" stroke-dasharray="6 5"/>
+            <path d="M-5 -4.5L5 0L-5 4.5Z" fill="currentColor" fill-opacity="0.6" transform="translate(75.1 105.1) rotate(-45)"/>
+            <rect x="153" y="63" width="14" height="14" fill="currentColor"/>
+            <path d="M136 67H151V73H136ZM169 67H184V73H169Z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M190 70H227M130 70H93M160 58V23M160 82V117" fill="none" stroke="currentColor" stroke-width="2.5"/>
+            <g fill="currentColor"><path d="M-5 -4.5L5 0L-5 4.5Z" transform="translate(232 70)"/><path d="M-5 -4.5L5 0L-5 4.5Z" transform="translate(160 122) rotate(90)"/><path d="M-5 -4.5L5 0L-5 4.5Z" transform="translate(88 70) rotate(180)"/><path d="M-5 -4.5L5 0L-5 4.5Z" transform="translate(160 18) rotate(-90)"/></g>
+            <text class="label" x="242" y="76">A</text>
+            <text class="label" x="170" y="112">B</text>
+            <text class="label" x="78" y="76" text-anchor="end">C</text>
+            <text class="label" x="170" y="28">D</text>
+            <text x="160" y="185" fill="currentColor" font-size="15" text-anchor="middle">Earth</text>
+          </svg>
+        </figure>
+        <div class="options">
+          <button type="button" class="option" data-feedback="A is the way the satellite is moving: its horizontal velocity. Its weight is a pull from the Earth.">A</button>
+          <button type="button" class="option" data-correct>B</button>
+          <button type="button" class="option" data-feedback="Nothing pulls the satellite backwards. Its weight is a pull from the Earth.">C</button>
+          <button type="button" class="option" data-feedback="D points away from the Earth. Weight is the Earth's pull on the satellite, so which way does it act?">D</button>
+        </div>
+        <div class="q-explain">The satellite's weight is the pull of the Earth's gravity, so it acts <strong>towards the centre of the Earth</strong> (arrow B), wherever the satellite is in its orbit.</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-mcq" data-qid="5xhhr">
+        <p class="q-prompt"><span class="q-num">5.</span>A satellite is in orbit round the Earth. Which two of these are true?</p>
+        <div class="options">
+          <button type="button" class="option" data-feedback="The Earth's gravity reaches far into space. In a low orbit, a satellite's weight is only a little less than it would be on the ground.">There is no gravity acting on it, because it is in space</button>
+          <button type="button" class="option" data-correct>Its weight pulls it towards the centre of the Earth</button>
+          <button type="button" class="option" data-feedback="A satellite in orbit doesn't need its engines. Nothing slows it down, so it keeps moving forward on its own.">Its engines must keep pushing it forward to stop it falling</button>
+          <button type="button" class="option" data-feedback="If the forces on it were balanced, the satellite would move in a straight line. Its weight is the only force, so its path keeps curving.">Its weight is balanced by an upward force, so it doesn't fall</button>
+          <button type="button" class="option" data-correct>It is falling towards the Earth all the time</button>
+        </div>
+        <div class="q-explain">The only force on the satellite is its <strong>weight</strong>, towards the centre of the Earth, so it is <strong>always falling</strong>. Its horizontal velocity carries it forward so far as it falls that it never gets any closer to the Earth.</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-mcq" data-qid="58pl6">
+        <p class="q-prompt"><span class="q-num">6.</span>A satellite is orbiting the Earth. At the point shown, it is moving to the right. Imagine the Earth's gravity suddenly switched off. Which path would the satellite follow?</p>
+        <figure class="figure">
+          <svg class="circuit" viewBox="20 0 280 200" style="max-width:420px" role="img" aria-label="The Earth with a satellite at the top of its orbit, moving to the right. Three dashed paths start at the satellite: A is a straight line to the right, along the direction it is moving. B is a straight line upwards, away from the Earth. C curves down inside the orbit towards the Earth.">
+            <circle cx="160" cy="190" r="60" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="2.5"/>
+            <circle cx="160" cy="190" r="120" fill="none" stroke="currentColor" stroke-opacity="0.6" stroke-width="1.5" stroke-dasharray="6 5"/>
+            <path d="M-5 -4.5L5 0L-5 4.5Z" fill="currentColor" fill-opacity="0.6" transform="translate(75.1 105.1) rotate(-45)"/>
+            <rect x="153" y="63" width="14" height="14" fill="currentColor"/>
+            <path d="M136 67H151V73H136ZM169 67H184V73H169Z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M190 70H285M160 58V23M188 76Q228 86 216 138" fill="none" stroke="currentColor" stroke-width="2.5" stroke-dasharray="7 5"/>
+            <g fill="currentColor"><path d="M-5 -4.5L5 0L-5 4.5Z" transform="translate(290 70)"/><path d="M-5 -4.5L5 0L-5 4.5Z" transform="translate(160 18) rotate(-90)"/><path d="M-5 -4.5L5 0L-5 4.5Z" transform="translate(215 142) rotate(105)"/></g>
+            <text class="label" x="278" y="60">A</text>
+            <text class="label" x="170" y="28">B</text>
+            <text class="label" x="226" y="140">C</text>
+            <text x="160" y="185" fill="currentColor" font-size="15" text-anchor="middle">Earth</text>
+          </svg>
+        </figure>
+        <div class="options">
+          <button type="button" class="option" data-correct>Path A</button>
+          <button type="button" class="option" data-feedback="Switching gravity off doesn't push the satellite away. Which way was it already moving?">Path B</button>
+          <button type="button" class="option" data-feedback="The Earth's gravity is what pulls the satellite towards the Earth. With gravity switched off, nothing pulls it in.">Path C</button>
+          <button type="button" class="option" data-feedback="The satellite's weight is what bends its path round the Earth. With no weight, what stops its path curving?">It keeps going round in the same orbit</button>
+        </div>
+        <div class="q-explain">With no weight, no force acts on the satellite, so it carries on at a <strong>steady speed in a straight line</strong> in the direction it was moving: path A. Its weight is what keeps bending its path round the Earth.</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-match" data-qid="5cvkz">
+        <p class="q-prompt"><span class="q-num">7.</span>A satellite is in orbit round the Earth. Match each change to what would happen to the satellite.</p>
+        <div class="match">
+          <p class="match-hint">Drag each change onto what would happen, or tap a change and then what would happen.</p>
+          <div class="match-items">
+            <button type="button" class="match-item is-text" data-key="off" data-label="It moves off in a straight line" data-feedback="With no weight, nothing pulls the satellite towards the Earth, so nothing bends its path.">The Earth's gravity is switched off</button>
+            <button type="button" class="match-item is-text" data-key="slow" data-label="It curves in closer to the Earth" data-feedback="With a smaller horizontal velocity, it doesn't get as far forward while it falls, so it ends up closer to the Earth.">The satellite moves more slowly</button>
+            <button type="button" class="match-item is-text" data-key="stop" data-label="It falls straight down to the Earth" data-feedback="With no horizontal velocity, nothing carries it forward. Its weight just pulls it towards the Earth.">The satellite stops moving forward</button>
+            <button type="button" class="match-item is-text" data-key="fast" data-label="It curves out further from the Earth" data-feedback="With a bigger horizontal velocity, it gets further forward while it falls, so the Earth curves away more than it falls.">The satellite moves faster</button>
+          </div>
+          <div class="match-targets">
+            <button type="button" class="match-target" data-key="slow">It curves in closer to the Earth</button>
+            <button type="button" class="match-target" data-key="fast">It curves out further from the Earth</button>
+            <button type="button" class="match-target" data-key="stop">It falls straight down to the Earth</button>
+            <button type="button" class="match-target" data-key="off">It moves off in a straight line</button>
+          </div>
+        </div>
+        <div class="q-explain">An orbit needs <strong>both</strong>: a horizontal velocity to carry the satellite forward, and its weight to pull it towards the Earth. At just the right speed, it falls round the Earth without getting any closer.</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-match" data-qid="5ktif">
+        <p class="q-prompt"><span class="q-num">8.</span>Put the explanation of a satellite's orbit in order. Two of the sentences are not needed.</p>
+        <div class="match is-order">
+          <p class="match-hint">Drag each sentence onto its place, or tap a sentence and then its place.</p>
+          <div class="match-items">
+            <button type="button" class="match-item is-text" data-key="3" data-label="3">While it falls, its horizontal velocity carries it a long way forward.</button>
+            <button type="button" class="match-item is-text" data-key="no" data-label="Not needed" data-feedback="The Earth's gravity reaches far into space. Without it, the satellite would go off in a straight line.">There is no gravity in space, so nothing pulls the satellite down.</button>
+            <button type="button" class="match-item is-text" data-key="1" data-label="1">The satellite is moving forward with a large horizontal velocity.</button>
+            <button type="button" class="match-item is-text" data-key="4" data-label="4">The Earth's surface curves away beneath it as fast as it falls, so it never gets any closer to the Earth.</button>
+            <button type="button" class="match-item is-text" data-key="no" data-label="Not needed" data-feedback="A satellite in orbit doesn't need a forward force. Nothing slows it down, so it keeps moving forward on its own.">A forward force from its engines keeps it moving round the Earth.</button>
+            <button type="button" class="match-item is-text" data-key="2" data-label="2">Its weight pulls it towards the centre of the Earth, so it is always falling.</button>
+          </div>
+          <div class="match-targets">
+            <button type="button" class="match-target" data-key="1">1</button>
+            <button type="button" class="match-target" data-key="2">2</button>
+            <button type="button" class="match-target" data-key="3">3</button>
+            <button type="button" class="match-target" data-key="4">4</button>
+            <button type="button" class="match-target" data-key="no">Not needed</button>
+          </div>
+        </div>
+        <details class="hint"><summary>Hint</summary><p>Start with how the satellite is moving, then the force on it, then what the two together do.</p></details>
+        <div class="q-explain">A satellite in orbit is a <strong>projectile</strong>: its horizontal velocity carries it forward while its weight makes it fall. It falls all the time, but never gets closer to the Earth.</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-mcq q-challenge" data-qid="5irtk">
+        <p class="q-prompt"><span class="q-tag">Challenge</span><span class="q-num">9.</span>An astronaut on a spacewalk outside a space station lets go of a spanner. It is not pushed or thrown. Air resistance can be ignored. What happens to the spanner?</p>
+        <div class="options">
+          <button type="button" class="option" data-feedback="The spanner was moving with the station, so it has the same large horizontal velocity. What does that velocity do while it falls?">It falls straight down to the Earth</button>
+          <button type="button" class="option" data-feedback="The Earth's gravity still pulls on the spanner, so its path keeps curving round the Earth.">It floats off into space in a straight line</button>
+          <button type="button" class="option" data-correct>It stays beside the station, orbiting the Earth with it</button>
+          <button type="button" class="option" data-feedback="Nothing pushes the station forward either. With no air resistance, nothing slows the spanner down.">It falls behind the station, because nothing pushes it forward any more</button>
+        </div>
+        <details class="hint"><summary>Hint</summary><p>Think of a ball dropped and a ball launched horizontally from the same height at the same time. Why do they land together?</p></details>
+        <div class="q-explain">The spanner has the <strong>same horizontal velocity</strong> as the station, and falls towards the Earth with the <strong>same acceleration</strong>. So it follows the same path and stays beside the station. Both are projectiles, falling round the Earth together.</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">Free for teachers to use. No logins, no tracking.</div>
+  </footer>
+</body>
+</html>

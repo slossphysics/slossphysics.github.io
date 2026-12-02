@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Conservation of energy · N5 · Sloss Physics</title>
+  <meta name="description" content="National 5 Physics starter (Dynamics · Energy): E_p lost = E_k gained for a falling apple and a ball thrown upwards, why mass cancels, real slopes where some energy becomes heat and sound, and the trolley-down-a-slope experiment.">
+  <link rel="stylesheet" href="../../assets/css/main.css">
+  <link rel="stylesheet" href="../../assets/css/starter.css">
+  <script src="../../assets/js/starter.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../../index.html"><svg viewBox="0 0 34 22" aria-hidden="true"><path d="M2 11Q9.5-3 17 11T32 11" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Sloss<span>Physics</span></a>
+      <nav class="level-nav" aria-label="Levels">
+        <ul>
+          <li><a data-level="bge" href="../../bge/index.html">BGE</a></li>
+          <li><a data-level="n4" href="../../n4/index.html">N4</a></li>
+          <li><a data-level="n5" href="../index.html" aria-current="true">N5</a></li>
+          <li><a data-level="higher" href="../../higher/index.html">Higher</a></li>
+          <li><a data-level="ah" href="../../ah/index.html">AH</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap starter" data-level="n5">
+    <ol class="crumbs">
+      <li><a href="../../index.html">All levels</a></li>
+      <li><a href="../index.html">National 5 Physics</a></li>
+      <li><a href="index.html">Starters</a></li>
+      <li>Dynamics</li>
+    </ol>
+
+    <p class="spec-ref">N5 · Dynamics · Energy</p>
+    <h1>Conservation of energy</h1>
+    <div class="lisc">
+      <p><strong>LI:</strong> I am learning to use conservation of energy to find speeds and heights.</p>
+      <p><strong>SC:</strong> I can use E<sub>p</sub> lost = E<sub>k</sub> gained · I can find the speed at the bottom of a drop and the height reached by something thrown up · I can explain why the mass doesn't change the speed · I can explain where the energy goes on a real slope.</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="timer" data-timer>
+        <select aria-label="Timer length">
+          <option value="5">5 min</option>
+          <option value="8">8 min</option>
+          <option value="10" selected>10 min</option>
+        </select>
+        <output class="timer-display">10:00</output>
+        <button type="button" class="tool" data-timer-toggle>Start</button>
+      </div>
+      <button type="button" class="tool" data-reset>Reset</button>
+    </div>
+
+      <div class="q q-mcq" data-qid="5i6vh">
+        <p class="q-prompt"><span class="q-num">1.</span>A ball is dropped. Air resistance is small enough to ignore. What happens to its energy as it falls?</p>
+        <div class="options">
+          <button type="button" class="option" data-feedback="That's what happens to a ball thrown upwards. A falling ball gets lower and faster."><span class="eq">E<sub>p</sub> increases and E<sub>k</sub> decreases</span></button>
+          <button type="button" class="option" data-correct><span class="eq">E<sub>p</sub> decreases and E<sub>k</sub> increases</span></button>
+          <button type="button" class="option" data-feedback="Energy can't disappear. The ball is speeding up, so where does the energy it loses go?"><span class="eq">E<sub>p</sub> and E<sub>k</sub> both decrease</span></button>
+          <button type="button" class="option" data-feedback="Gravitational potential energy depends on height, and the ball is getting lower."><span class="eq">E<sub>p</sub> stays the same and E<sub>k</sub> increases</span></button>
+        </div>
+        <div class="q-explain">As the ball falls it gets lower, so it loses E<sub>p</sub>, and faster, so it gains E<sub>k</sub>. With no air resistance, <strong>E<sub>p</sub> lost = E<sub>k</sub> gained</strong>.</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-input" data-qid="5b3n5" data-answer="7.92" data-v-answer="sqrt(2 * 9.8 * h)"
+        data-vary="what, lo, hi, hlo, hhi = apple, 0.10, 0.22, 2.0, 4.5 | coconut, 0.80, 1.50, 8.0, 20.0; m = lo..hi by 0.01; h = hlo..hhi by 0.1; v = sqrt(2 * 9.8 * h);
+          keep abs(sf(v, 2) - v) <= 0.005 * v && abs(m - 1) > 0.05 && abs(m * 9.8 * h - v) > 0.05 * v">
+        <p class="q-prompt"><span class="q-num">2.</span><span data-v="what|A">An apple</span> of mass <span data-v="m">0.15</span> kg falls <span data-v="h">3.2</span> m from a tree to the ground. Air resistance is small enough to ignore. Calculate its speed just before it hits the ground.</p>
+        <div class="answer-row">
+          <label class="answer-label" for="ec-apple">v =</label>
+          <input class="answer" id="ec-apple" type="text" inputmode="decimal" autocomplete="off">
+          <span class="answer-unit">m s⁻¹</span>
+          <button type="button" class="tool q-check">Check</button>
+        </div>
+        <p class="mistake" data-value="4.704" data-v-value="m * 9.8 * h">That's the gravitational potential energy lost, in joules. It all becomes kinetic energy: use E<sub>k</sub> = ½mv² to find the speed.</p>
+        <p class="mistake" data-value="62.72" data-v-value="2 * 9.8 * h">That's v², not v. Take the square root to find the speed.</p>
+        <p class="mistake" data-value="5.6" data-v-value="sqrt(9.8 * h)">Have you left out the ½ in E<sub>k</sub> = ½mv²?</p>
+        <p class="mistake" data-value="31.36" data-v-value="9.8 * h">Have you left out the ½ in E<sub>k</sub> = ½mv²? And that's v², so take the square root too.</p>
+        <p class="mistake" data-value="3.96" data-v-value="sqrt(9.8 * h / 2)">You've halved. To undo the ½ in E<sub>k</sub> = ½mv², multiply by 2.</p>
+        <p class="mistake" data-value="3.067" data-v-value="sqrt(2 * m * 9.8 * h)">Have you divided by the mass when you rearranged E<sub>k</sub> = ½mv²?</p>
+        <details class="hint"><summary>Hint</summary><p>Work out the gravitational potential energy it loses. That all becomes kinetic energy.</p><details class="hint"><summary>Another hint</summary><p>E<sub>p</sub> = mgh = <span data-v="m">0.15</span> × 9.8 × <span data-v="h">3.2</span>. Then E<sub>k</sub> = E<sub>p</sub>.</p><details class="hint"><summary>Another hint</summary><p>Put E<sub>k</sub> into E<sub>k</sub> = ½mv². Find v² first, then take the square root.</p></details></details></details>
+        <div class="q-explain">
+          <ul class="working">
+            <li>E<sub>p</sub> = mgh</li>
+            <li>E<sub>p</sub> = <span data-v="m">0.15</span> × 9.8 × <span data-v="h">3.2</span> = <span data-v="m * 9.8 * h|3sf">4.70</span> J</li>
+            <li>E<sub>k</sub> gained = E<sub>p</sub> lost = <span data-v="m * 9.8 * h|3sf">4.70</span> J</li>
+            <li>E<sub>k</sub> = ½mv²</li>
+            <li><span data-v="m * 9.8 * h|3sf">4.70</span> = ½ × <span data-v="m">0.15</span> × v²</li>
+            <li>v = <span data-v="v|2sf">7.9</span> m s⁻¹</li>
+          </ul>
+        </div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-mcq" data-qid="5cmxq">
+        <p class="q-prompt"><span class="q-num">3.</span>A 0.50 kg ball and a 5.0 kg ball are dropped from the same height. Air resistance is small enough to ignore. Which one is faster when it reaches the ground?</p>
+        <div class="options">
+          <button type="button" class="option" data-feedback="It does lose ten times the gravitational potential energy. But it also needs ten times the kinetic energy to reach the same speed.">The 5.0 kg ball</button>
+          <button type="button" class="option" data-feedback="It has less gravitational potential energy to turn into kinetic energy. But it also needs less kinetic energy to reach the same speed.">The 0.50 kg ball</button>
+          <button type="button" class="option" data-correct>They are both the same speed</button>
+          <button type="button" class="option" data-feedback="They fall the same height, so the height is the same for both. Write mgh = ½mv² and look at what happens to the mass.">You can't tell without knowing the height</button>
+        </div>
+        <div class="q-explain">E<sub>p</sub> lost = E<sub>k</sub> gained, so mgh = ½mv². The mass is on both sides, so it <strong>cancels</strong>: v² = 2gh. The speed depends on the height, not the mass.</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-input" data-qid="59lf7" data-answer="2.5" data-v-answer="v * v / (2 * 9.8)"
+        data-vary="what, m = football, 0.43 | tennis ball, 0.058 | cricket ball, 0.16 | netball, 0.40; v = 5.0..14.0 by 0.5; h = v * v / (2 * 9.8);
+          keep abs(sf(h, 2) - h) <= 0.005 * h">
+        <p class="q-prompt"><span class="q-num">4.</span>A pupil throws a <span data-v="what">football</span> of mass <span data-v="m">0.43</span> kg straight up at <span data-v="v">7.0</span> m s⁻¹. Air resistance is small enough to ignore. Calculate the greatest height it rises.</p>
+        <div class="answer-row">
+          <label class="answer-label" for="ec-throw">h =</label>
+          <input class="answer" id="ec-throw" type="text" inputmode="decimal" autocomplete="off">
+          <span class="answer-unit">m</span>
+          <button type="button" class="tool q-check">Check</button>
+        </div>
+        <p class="mistake" data-value="10.535" data-v-value="0.5 * m * v * v">That's the kinetic energy it starts with, in joules. At the top it has all become gravitational potential energy: use E<sub>p</sub> = mgh to find h.</p>
+        <p class="mistake" data-value="5" data-v-value="v * v / 9.8">Have you left out the ½ in E<sub>k</sub> = ½mv²?</p>
+        <p class="mistake" data-value="0.357" data-v-value="v / (2 * 9.8)">Have you squared the speed? In E<sub>k</sub> = ½mv², the v is squared.</p>
+        <p class="mistake" data-value="24.5" data-v-value="v * v / 2">Have you divided by g? On Earth, g = 9.8 N kg⁻¹.</p>
+        <p class="mistake" data-value="1.075" data-v-value="0.5 * m * v * v / 9.8">Have you divided by the mass as well as g? E<sub>p</sub> = mgh.</p>
+        <details class="hint"><summary>Hint</summary><p>Work out the kinetic energy it starts with. At the top, all of it has become gravitational potential energy.</p><details class="hint"><summary>Another hint</summary><p>E<sub>k</sub> = ½mv² = ½ × <span data-v="m">0.43</span> × <span data-v="v">7.0</span>². Then E<sub>p</sub> = E<sub>k</sub>.</p><details class="hint"><summary>Another hint</summary><p>Put E<sub>p</sub> into E<sub>p</sub> = mgh, then divide both sides by <span data-v="m">0.43</span> × 9.8 to get h on its own.</p></details></details></details>
+        <div class="q-explain">
+          <ul class="working">
+            <li>E<sub>k</sub> = ½mv²</li>
+            <li>E<sub>k</sub> = ½ × <span data-v="m">0.43</span> × <span data-v="v">7.0</span>² = <span data-v="0.5 * m * v * v|3sf">10.5</span> J</li>
+            <li>E<sub>p</sub> gained = E<sub>k</sub> lost = <span data-v="0.5 * m * v * v|3sf">10.5</span> J</li>
+            <li>E<sub>p</sub> = mgh</li>
+            <li><span data-v="0.5 * m * v * v|3sf">10.5</span> = <span data-v="m">0.43</span> × 9.8 × h</li>
+            <li>h = <span data-v="h|2sf">2.5</span> m</li>
+          </ul>
+        </div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-input" data-qid="58lim" data-answer="6110" data-v-answer="m * 9.8 * h - 0.5 * m * v * v"
+        data-vary="m = 50..90 by 5; h = 10..40 by 5; v = 8..24; Ep = m * 9.8 * h; Ek = 0.5 * m * v * v; W = Ep - Ek;
+          keep (m * v * v) % 2 == 0 && Ek < 0.85 * Ep && Ek > 0.55 * Ep && abs(sf(W, 2) - W) <= 0.005 * W && abs(3 * Ek - 2 * Ep) > 0.05 * W">
+        <p class="q-prompt"><span class="q-num">5.</span>A skier of mass <span data-v="m">65</span> kg starts from rest at the top of a slope. The bottom of the slope is <span data-v="h">30</span> m lower. Her speed at the bottom is <span data-v="v">20</span> m s⁻¹. Calculate the energy transferred as heat and sound on the way down.</p>
+        <div class="answer-row">
+          <label class="answer-label" for="ec-ski">Energy =</label>
+          <input class="answer" id="ec-ski" type="text" inputmode="decimal" autocomplete="off">
+          <span class="answer-unit">J</span>
+          <button type="button" class="tool q-check">Check</button>
+        </div>
+        <p class="mistake" data-value="19110" data-v-value="Ep">That's the gravitational potential energy she loses. Some of it became kinetic energy: take that away.</p>
+        <p class="mistake" data-value="13000" data-v-value="Ek">That's the kinetic energy she gains. Find the gravitational potential energy she loses too, then find the difference.</p>
+        <p class="mistake" data-value="32110" data-v-value="Ep + Ek">You've added. The energy that became heat and sound is the difference between the two.</p>
+        <p class="mistake" data-value="-6890" data-v-value="Ep - m * v * v">Have you left out the ½ in E<sub>k</sub> = ½mv²?</p>
+        <p class="mistake" data-value="6890" data-v-value="m * v * v - Ep">Have you left out the ½ in E<sub>k</sub> = ½mv²?</p>
+        <details class="hint"><summary>Hint</summary><p>Work out the gravitational potential energy she loses and the kinetic energy she gains.</p><details class="hint"><summary>Another hint</summary><p>E<sub>p</sub> = mgh = <span data-v="m">65</span> × 9.8 × <span data-v="h">30</span>. E<sub>k</sub> = ½mv² = ½ × <span data-v="m">65</span> × <span data-v="v">20</span>².</p><details class="hint"><summary>Another hint</summary><p>The energy that didn't become kinetic energy became heat and sound. Take E<sub>k</sub> away from E<sub>p</sub>.</p></details></details></details>
+        <div class="q-explain">
+          <ul class="working">
+            <li>E<sub>p</sub> = mgh = <span data-v="m">65</span> × 9.8 × <span data-v="h">30</span> = <span data-v="Ep|g">19110</span> J</li>
+            <li>E<sub>k</sub> = ½mv² = ½ × <span data-v="m">65</span> × <span data-v="v">20</span>² = <span data-v="Ek|g">13000</span> J</li>
+            <li>Heat and sound = <span data-v="Ep|g">19110</span> − <span data-v="Ek|g">13000</span> = <span data-v="W|2sf">6100</span> J</li>
+          </ul>
+          <p>This is the work done against friction and air resistance. It warms the skis, the snow and the air, and makes sound.</p>
+        </div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-mcq" data-qid="523cs">
+        <p class="q-prompt"><span class="q-num">6.</span>A pupil lets a trolley roll down a slope from rest. She works out the gravitational potential energy it loses and the kinetic energy it gains. The kinetic energy gained is always a bit less. Why?</p>
+        <figure class="figure">
+          <svg class="circuit" viewBox="0 0 400 175" role="img" aria-label="A trolley with a card on top sits at the top of a slope of height h. A light gate is near the bottom of the slope.">
+            <path class="wire" d="M10 160H390"/>
+            <path class="wire" d="M20 40L330 160H20Z"/>
+            <g transform="translate(78 62.45) rotate(21.16)">
+              <rect class="wire" x="-28" y="-23" width="56" height="15" rx="3"/>
+              <circle class="dot" cx="-17" cy="-5" r="5"/>
+              <circle class="dot" cx="17" cy="-5" r="5"/>
+              <rect class="dot" x="-2.5" y="-43" width="5" height="20"/>
+            </g>
+            <path class="wire" d="M280 140.6V96H302V149.2" style="stroke-width:4"/>
+            <text class="label" x="310" y="104" style="font-size:15px">light gate</text>
+            <text class="label" x="30" y="125" style="font-size:16px">h</text>
+          </svg>
+        </figure>
+        <div class="options">
+          <button type="button" class="option" data-correct>Friction does work on the trolley, so some energy is transferred as heat and sound</button>
+          <button type="button" class="option" data-feedback="Energy can't be destroyed. The missing energy has gone somewhere else.">Some energy is destroyed as the trolley rolls</button>
+          <button type="button" class="option" data-feedback="The light gate's beam doesn't push on the trolley. It only times the card.">The light gate slows the trolley down</button>
+          <button type="button" class="option" data-feedback="g is the same at the top and the bottom of the slope.">Gravity is weaker at the bottom of the slope</button>
+        </div>
+        <div class="q-explain">Friction and air resistance do work against the trolley's motion. That energy is transferred as <strong>heat and sound</strong>, so E<sub>k</sub> gained is a little less than E<sub>p</sub> lost. The total energy is still the same.</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-match" data-qid="5e9re">
+        <p class="q-prompt"><span class="q-num">7.</span>Put the steps of the trolley-down-a-slope experiment in order. Two steps are not needed.</p>
+        <div class="match is-order">
+          <p class="match-hint">Drag each step onto its place, or tap a step and then its place.</p>
+          <div class="match-items">
+            <button type="button" class="match-item is-text" data-key="3" data-label="3">Use a light gate at the bottom of the slope to time the card on the trolley, and work out its speed.</button>
+            <button type="button" class="match-item is-text" data-key="no" data-label="Not needed" data-feedback="A push gives the trolley kinetic energy before it starts, so the kinetic energy at the bottom isn't all from the height it loses.">Give the trolley a push to start it moving.</button>
+            <button type="button" class="match-item is-text" data-key="1" data-label="1">Measure the mass of the trolley, the length of the card, and the height the trolley drops to the light gate.</button>
+            <button type="button" class="match-item is-text" data-key="4" data-label="4">Work out the gravitational potential energy lost and the kinetic energy gained, and compare them.</button>
+            <button type="button" class="match-item is-text" data-key="no" data-label="Not needed" data-feedback="That gives the average speed down the whole slope, not the speed at the bottom.">Time the trolley from the top to the bottom with a stopwatch.</button>
+            <button type="button" class="match-item is-text" data-key="2" data-label="2">Release the trolley from rest at the top of the slope.</button>
+          </div>
+          <div class="match-targets">
+            <button type="button" class="match-target" data-key="1">1</button>
+            <button type="button" class="match-target" data-key="2">2</button>
+            <button type="button" class="match-target" data-key="3">3</button>
+            <button type="button" class="match-target" data-key="4">4</button>
+            <button type="button" class="match-target" data-key="no">Not needed</button>
+          </div>
+        </div>
+        <div class="q-explain">The mass and height give E<sub>p</sub> lost = mgh. The light gate gives the speed at the bottom, so E<sub>k</sub> gained = ½mv². The trolley starts <strong>from rest</strong>, so all its kinetic energy comes from the height it loses.</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-input q-challenge" data-qid="5p9p6" data-answer="19.97">
+        <p class="q-prompt"><span class="q-tag">Challenge</span><span class="q-num">8.</span>A rollercoaster car of mass 500 kg goes over the top of a hill at 12 m s⁻¹. The bottom of the next dip is 13 m lower. Friction is small enough to ignore. Calculate the speed of the car at the bottom of the dip.</p>
+        <figure class="figure">
+          <svg class="circuit" viewBox="0 0 400 185" role="img" aria-label="A rollercoaster car at the top of a hill, moving at 12 m s⁻¹. The track drops into a dip whose bottom is 13 m lower than the top of the hill.">
+            <path class="wire" d="M10 80C35 55 60 45 85 45C120 45 150 170 210 170C260 170 300 120 390 105"/>
+            <rect class="wire" x="68" y="28" width="34" height="13" rx="3"/>
+            <circle class="dot" cx="76" cy="42" r="3.5"/>
+            <circle class="dot" cx="94" cy="42" r="3.5"/>
+            <path class="wire" d="M110 26H144"/>
+            <path class="dot" d="M154 26L143 20.5V31.5Z"/>
+            <text class="label" x="130" y="16" text-anchor="middle" style="font-size:15px">12 m s⁻¹</text>
+            <path class="wire" d="M104 45H252M210 170H252" style="stroke-dasharray:5 5;stroke-width:1.5"/>
+            <path class="wire" d="M240 56V159" style="stroke-width:2"/>
+            <path class="dot" d="M240 46L234.5 57H245.5Z"/>
+            <path class="dot" d="M240 169L234.5 158H245.5Z"/>
+            <text class="label" x="252" y="113" style="font-size:16px">13 m</text>
+          </svg>
+        </figure>
+        <div class="answer-row">
+          <label class="answer-label" for="ec-coaster">v =</label>
+          <input class="answer" id="ec-coaster" type="text" inputmode="decimal" autocomplete="off">
+          <span class="answer-unit">m s⁻¹</span>
+          <button type="button" class="tool q-check">Check</button>
+        </div>
+        <p class="mistake" data-value="15.96">That's the speed it would have if it started from rest. The car was already moving at the top: add the kinetic energy it had there.</p>
+        <p class="mistake" data-value="27.96">You've added the speeds. Add the energies instead, then find the speed.</p>
+        <p class="mistake" data-value="398.8">That's v², not v. Take the square root to find the speed.</p>
+        <p class="mistake" data-value="99700">That's the kinetic energy at the bottom, in joules. Use E<sub>k</sub> = ½mv² to find the speed.</p>
+        <p class="mistake" data-value="63700">That's the gravitational potential energy lost, in joules. Add the kinetic energy it had at the top, then find the speed.</p>
+        <p class="mistake" data-value="14.12">Have you used the ½ when you rearranged E<sub>k</sub> = ½mv² to find v?</p>
+        <details class="hint"><summary>Hint</summary><p>The car has kinetic energy at the top, and gains more as it loses height. Add them to get the kinetic energy at the bottom.</p><details class="hint"><summary>Another hint</summary><p>At the top, E<sub>k</sub> = ½ × 500 × 12². The E<sub>p</sub> lost = 500 × 9.8 × 13.</p><details class="hint"><summary>Another hint</summary><p>Put the total into E<sub>k</sub> = ½mv². Find v² first, then take the square root.</p></details></details></details>
+        <div class="q-explain">
+          <ul class="working">
+            <li>E<sub>k</sub> at the top = ½mv² = ½ × 500 × 12² = 36000 J</li>
+            <li>E<sub>p</sub> lost = mgh = 500 × 9.8 × 13 = 63700 J</li>
+            <li>E<sub>k</sub> at the bottom = 36000 + 63700 = 99700 J</li>
+            <li>E<sub>k</sub> = ½mv²</li>
+            <li>99700 = ½ × 500 × v²</li>
+            <li>v = 20 m s⁻¹</li>
+          </ul>
+          <p>You can't add the speeds, but you can add the energies.</p>
+        </div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">Free for teachers to use. No logins, no tracking.</div>
+  </footer>
+</body>
+</html>

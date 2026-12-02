@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Acceleration: a = (v − u)/t · N5 · Sloss Physics</title>
+  <meta name="description" content="National 5 Physics starter (Dynamics · Acceleration): what acceleration means, symbols and units, calculating acceleration from rest and when slowing down (a negative answer), changing minutes into seconds, finding a final velocity, and why a ball at the top of its throw is still accelerating.">
+  <link rel="stylesheet" href="../../assets/css/main.css">
+  <link rel="stylesheet" href="../../assets/css/starter.css">
+  <script src="../../assets/js/starter.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../../index.html"><svg viewBox="0 0 34 22" aria-hidden="true"><path d="M2 11Q9.5-3 17 11T32 11" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Sloss<span>Physics</span></a>
+      <nav class="level-nav" aria-label="Levels">
+        <ul>
+          <li><a data-level="bge" href="../../bge/index.html">BGE</a></li>
+          <li><a data-level="n4" href="../../n4/index.html">N4</a></li>
+          <li><a data-level="n5" href="../index.html" aria-current="true">N5</a></li>
+          <li><a data-level="higher" href="../../higher/index.html">Higher</a></li>
+          <li><a data-level="ah" href="../../ah/index.html">AH</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap starter" data-level="n5">
+    <ol class="crumbs">
+      <li><a href="../../index.html">All levels</a></li>
+      <li><a href="../index.html">National 5 Physics</a></li>
+      <li><a href="index.html">Starters</a></li>
+      <li>Dynamics</li>
+    </ol>
+
+    <p class="spec-ref">N5 · Dynamics · Acceleration</p>
+    <h1>Acceleration: a = (v − u)/t</h1>
+    <div class="lisc">
+      <p><strong>LI:</strong> I am learning to use a = (v − u)/t to find an acceleration.</p>
+      <p><strong>SC:</strong> I can say what acceleration means · I can calculate an acceleration, including a negative one when something slows down · I can rearrange a = (v − u)/t to find v or t · I can set out my working in my jotter.</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="timer" data-timer>
+        <select aria-label="Timer length">
+          <option value="5">5 min</option>
+          <option value="8" selected>8 min</option>
+          <option value="10">10 min</option>
+        </select>
+        <output class="timer-display">8:00</output>
+        <button type="button" class="tool" data-timer-toggle>Start</button>
+      </div>
+      <button type="button" class="tool" data-reset>Reset</button>
+    </div>
+
+      <div class="q q-mcq" data-qid="5fx9t">
+        <p class="q-prompt"><span class="q-num">1.</span>What is acceleration?</p>
+        <div class="options">
+          <button type="button" class="option" data-feedback="That's speed: the distance travelled each second.">The distance travelled per unit time</button>
+          <button type="button" class="option" data-feedback="Close. Acceleration also depends on how long the change takes. Think about the unit, m s⁻².">The change in velocity</button>
+          <button type="button" class="option" data-correct>The change in velocity per unit time</button>
+          <button type="button" class="option" data-feedback="That's speed or velocity. A car going fast at a steady velocity has no acceleration at all.">How fast an object is moving</button>
+        </div>
+        <div class="q-explain">Acceleration is the <strong>change in velocity per unit time</strong>: how much the velocity changes each second. That is why its unit is m s⁻² (metres per second, per second).</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-match" data-qid="5858f">
+        <p class="q-prompt"><span class="q-num">2.</span>Match each quantity in a = (v − u)/t to its symbol and unit.</p>
+        <div class="match">
+          <p class="match-hint">Drag each quantity onto its symbol and unit, or tap a quantity and then its symbol and unit.</p>
+          <div class="match-items">
+            <button type="button" class="match-item is-text" data-key="u" data-label="u, in metres per second (m s⁻¹)" data-feedback="Initial means at the start. In the alphabet, u comes before v.">Initial velocity</button>
+            <button type="button" class="match-item is-text" data-key="a" data-label="a, in metres per second per second (m s⁻²)" data-feedback="Acceleration is a change in velocity (m s⁻¹) each second, so its unit has one more ÷ s.">Acceleration</button>
+            <button type="button" class="match-item is-text" data-key="t" data-label="t, in seconds (s)" data-feedback="Time has the symbol t and is measured in seconds.">Time</button>
+            <button type="button" class="match-item is-text" data-key="v" data-label="v, in metres per second (m s⁻¹)" data-feedback="Final means at the end. In the alphabet, v comes after u.">Final velocity</button>
+          </div>
+          <div class="match-targets">
+            <button type="button" class="match-target" data-key="a">a, in metres per second per second (m s⁻²)</button>
+            <button type="button" class="match-target" data-key="v">v, in metres per second (m s⁻¹)</button>
+            <button type="button" class="match-target" data-key="t">t, in seconds (s)</button>
+            <button type="button" class="match-target" data-key="u">u, in metres per second (m s⁻¹)</button>
+          </div>
+        </div>
+        <div class="q-explain">u is the <strong>initial</strong> velocity and v the <strong>final</strong> velocity, both in m s⁻¹. Dividing the change in velocity by the time t in seconds gives the acceleration a in <strong>m s⁻²</strong>.</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-input" data-qid="5i8lh" data-answer="3" data-v-answer="v / t"
+        data-vary="who, lo, hi, amin, amax = car, 14, 30, 1.5, 4.0 | motorbike, 16, 30, 2.0, 5.0 | bus, 8, 16, 0.5, 1.5; v = lo..hi; t = 4.0..16.0 by 0.5; a = v / t; keep nice(a, 2) && a >= amin && a <= amax && abs(a - 1) > 0.05">
+        <p class="q-prompt"><span class="q-num">3.</span><span data-v="who|A">A car</span> starts from rest and reaches a velocity of <span data-v="v">24</span> m s⁻¹ in <span data-v="t">8.0</span> s. Calculate its acceleration.</p>
+        <div class="answer-row">
+          <label class="answer-label" for="ac-rest">a =</label>
+          <input class="answer" id="ac-rest" type="text" inputmode="decimal" autocomplete="off">
+          <span class="answer-unit">m s⁻²</span>
+          <button type="button" class="tool q-check">Check</button>
+        </div>
+        <p class="mistake" data-value="192" data-v-value="v * t">You've multiplied by the time. Acceleration is the change in velocity <strong>divided</strong> by the time.</p>
+        <p class="mistake" data-value="0.333" data-v-value="t / v">You've divided the time by the velocity. It's the other way up: the change in velocity goes on top.</p>
+        <p class="mistake" data-value="24" data-v-value="v">That's the final velocity, straight from the question. Now divide the change in velocity by the time.</p>
+        <details class="hint"><summary>Hint</summary><p>Which relationship links acceleration, initial velocity, final velocity and time?</p><details class="hint"><summary>Another hint</summary><p>a = (v − u)/t. "Starts from rest" means the initial velocity u is 0 m s⁻¹.</p><details class="hint"><summary>Another hint</summary><p>a = (<span data-v="v">24</span> − 0)/<span data-v="t">8.0</span>. Work out the top, then divide.</p></details></details></details>
+        <div class="q-explain">
+          <ul class="working">
+            <li>a = <span class="frac"><span>v − u</span><span>t</span></span></li>
+            <li>a = <span class="frac"><span><span data-v="v">24</span> − 0</span><span><span data-v="t">8.0</span></span></span></li>
+            <li>a = <span data-v="a|2sf">3.0</span> m s⁻²</li>
+          </ul>
+        </div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-input" data-qid="5rp1m" data-answer="-1.2" data-v-answer="(v - u) / t"
+        data-vary="who, lo, hi, dmin, dmax = train, 20, 40, 0.5, 1.5 | lorry, 15, 28, 1.0, 3.0 | bus, 10, 18, 1.0, 2.5; u = lo..hi; v = 2..u - 4; t = 4..20; d = (u - v) / t; keep nice(d, 2) && d >= dmin && d <= dmax && abs(u - 2 * v) > 0.5 && abs((u - v) * t - (u + v) / t) > 1">
+        <p class="q-prompt"><span class="q-num">4.</span><span data-v="who|A">A train</span> slows down from <span data-v="u">30</span> m s⁻¹ to <span data-v="v">12</span> m s⁻¹ in <span data-v="t">15</span> s. Calculate its acceleration.</p>
+        <div class="answer-row">
+          <label class="answer-label" for="ac-slow">a =</label>
+          <input class="answer" id="ac-slow" type="text" inputmode="decimal" autocomplete="off">
+          <span class="answer-unit">m s⁻²</span>
+          <button type="button" class="tool q-check">Check</button>
+        </div>
+        <p class="mistake" data-value="1.2" data-v-value="(u - v) / t">Nearly. The <span data-v="who">train</span> is slowing down, so its velocity gets smaller and the acceleration is negative. Work out v − u (final take away initial) and type the minus sign.</p>
+        <p class="mistake" data-value="0.8" data-v-value="v / t">You've divided the final velocity by the time. Take away the initial velocity first: v − u.</p>
+        <p class="mistake" data-value="2.8" data-v-value="(u + v) / t">You've added the velocities. Acceleration uses the <strong>change</strong> in velocity, v − u.</p>
+        <p class="mistake" data-value="-270" data-v-value="(v - u) * t">You've multiplied by the time. Divide the change in velocity by the time.</p>
+        <p class="mistake" data-value="270" data-v-value="(u - v) * t">You've multiplied by the time. Divide the change in velocity by the time.</p>
+        <details class="hint"><summary>Hint</summary><p>Which relationship links acceleration, initial velocity, final velocity and time?</p><details class="hint"><summary>Another hint</summary><p>a = (v − u)/t. The initial velocity u is <span data-v="u">30</span> m s⁻¹ and the final velocity v is <span data-v="v">12</span> m s⁻¹.</p><details class="hint"><summary>Another hint</summary><p>v − u = <span data-v="v">12</span> − <span data-v="u">30</span>, which is negative. Divide it by the time.</p></details></details></details>
+        <div class="q-explain">
+          <ul class="working">
+            <li>a = <span class="frac"><span>v − u</span><span>t</span></span></li>
+            <li>a = <span class="frac"><span><span data-v="v">12</span> − <span data-v="u">30</span></span><span><span data-v="t">15</span></span></span></li>
+            <li>a = −<span data-v="d|2sf">1.2</span> m s⁻²</li>
+          </ul>
+          <p>The minus sign shows the <span data-v="who">train</span> is slowing down (decelerating).</p>
+        </div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-mcq" data-qid="5sa5h">
+        <p class="q-prompt"><span class="q-num">5.</span>A ball is thrown straight up. At the very top of its flight it stops for an instant before it falls back down. What is true about its acceleration at the top?</p>
+        <div class="options">
+          <button type="button" class="option" data-feedback="Its velocity is zero for an instant, but it is still changing: a moment later the ball is moving down. A changing velocity means an acceleration.">It is zero, because the ball has stopped</button>
+          <button type="button" class="option" data-correct>It is still accelerating downwards</button>
+          <button type="button" class="option" data-feedback="The ball's weight still pulls it down at the top, and nothing holds it up. The forces are not balanced.">It is zero, because the forces on the ball are balanced</button>
+          <button type="button" class="option" data-feedback="On the way up the ball was slowing down. Slowing down while moving up means the acceleration points down.">It is accelerating upwards, because it was just moving up</button>
+        </div>
+        <div class="q-explain">At the top the velocity is zero for an instant, but it is changing from upwards to downwards. Gravity pulls the ball down the whole time, so it accelerates <strong>downwards</strong> at 9.8 m s⁻² on the way up, at the top and on the way down (ignoring air resistance). Zero velocity does not mean zero acceleration.</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-input" data-qid="59wog" data-answer="0.25" data-v-answer="dv / (min * 60)"
+        data-vary="u = 4..30 by 2; v = 14..60 by 2; dv = v - u; min = 1.0..4.0 by 0.5; a = dv / (min * 60); keep dv >= 10 && nice(a, 2) && a >= 0.1">
+        <p class="q-prompt"><span class="q-num">6.</span>A train speeds up from <span data-v="u">20</span> m s⁻¹ to <span data-v="v">50</span> m s⁻¹ in <span data-v="min">2.0</span> minutes. Calculate its acceleration.</p>
+        <div class="answer-row">
+          <label class="answer-label" for="ac-minutes">a =</label>
+          <input class="answer" id="ac-minutes" type="text" inputmode="decimal" autocomplete="off">
+          <span class="answer-unit">m s⁻²</span>
+          <button type="button" class="tool q-check">Check</button>
+        </div>
+        <p class="mistake" data-value="15" data-v-value="dv / min">Have you changed minutes into seconds? The time must be in seconds.</p>
+        <p class="mistake" data-value="25" data-v-value="v / min">Change minutes into seconds, and take away the initial velocity first: v − u.</p>
+        <p class="mistake" data-value="0.417" data-v-value="v / (min * 60)">You've divided the final velocity by the time. Take away the initial velocity first: v − u.</p>
+        <p class="mistake" data-value="0.583" data-v-value="(u + v) / (min * 60)">You've added the velocities. Acceleration uses the <strong>change</strong> in velocity, v − u.</p>
+        <p class="mistake" data-value="3600" data-v-value="dv * min * 60">You've multiplied by the time. Divide the change in velocity by the time.</p>
+        <details class="hint"><summary>Hint</summary><p>Which relationship links acceleration, initial velocity, final velocity and time? Change the time into seconds first.</p><details class="hint"><summary>Another hint</summary><p>a = (v − u)/t. The time is <span data-v="min">2.0</span> × 60 = <span data-v="min * 60|g">120</span> s.</p><details class="hint"><summary>Another hint</summary><p>a = (<span data-v="v">50</span> − <span data-v="u">20</span>)/<span data-v="min * 60|g">120</span>. Work out the top, then divide.</p></details></details></details>
+        <div class="q-explain">
+          <ul class="working">
+            <li>a = <span class="frac"><span>v − u</span><span>t</span></span></li>
+            <li>a = <span class="frac"><span><span data-v="v">50</span> − <span data-v="u">20</span></span><span><span data-v="min * 60|g">120</span></span></span></li>
+            <li>a = <span data-v="a|2sf">0.25</span> m s⁻²</li>
+          </ul>
+        </div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-input" data-qid="59f8x" data-answer="27" data-v-answer="u + a * t"
+        data-vary="who = car | motorbike | van; u = 8..20; a = 1.0..3.0 by 0.5; t = 2.0..8.0 by 0.5; v = u + a * t; keep nice(v, 2) && v <= 32 && abs(u - a * t) > 1 && abs(u - 2 * a * t) > 1">
+        <p class="q-prompt"><span class="q-num">7.</span><span data-v="who|A">A car</span> is travelling at <span data-v="u">15</span> m s⁻¹. It accelerates at <span data-v="a">2.0</span> m s⁻² for <span data-v="t">6.0</span> s. Calculate its final velocity.</p>
+        <div class="answer-row">
+          <label class="answer-label" for="ac-final">v =</label>
+          <input class="answer" id="ac-final" type="text" inputmode="decimal" autocomplete="off">
+          <span class="answer-unit">m s⁻¹</span>
+          <button type="button" class="tool q-check">Check</button>
+        </div>
+        <p class="mistake" data-value="12" data-v-value="a * t">That's how much the velocity goes up. The <span data-v="who">car</span> was already moving: add the initial velocity.</p>
+        <p class="mistake" data-value="3" data-v-value="u - a * t">You've taken away. The <span data-v="who">car</span> speeds up, so its final velocity is bigger than <span data-v="u">15</span> m s⁻¹.</p>
+        <p class="mistake" data-value="-3" data-v-value="a * t - u">You've taken away. The <span data-v="who">car</span> speeds up, so its final velocity is bigger than <span data-v="u">15</span> m s⁻¹.</p>
+        <details class="hint"><summary>Hint</summary><p>Which relationship links acceleration, initial velocity, final velocity and time?</p><details class="hint"><summary>Another hint</summary><p>a = (v − u)/t. Put in the numbers: <span data-v="a">2.0</span> = (v − <span data-v="u">15</span>)/<span data-v="t">6.0</span>.</p><details class="hint"><summary>Another hint</summary><p>Multiply both sides by <span data-v="t">6.0</span>, then add <span data-v="u">15</span> to both sides.</p></details></details></details>
+        <div class="q-explain">
+          <ul class="working">
+            <li>a = <span class="frac"><span>v − u</span><span>t</span></span></li>
+            <li><span data-v="a">2.0</span> = <span class="frac"><span>v − <span data-v="u">15</span></span><span><span data-v="t">6.0</span></span></span></li>
+            <li>v = <span data-v="v|2sf">27</span> m s⁻¹</li>
+          </ul>
+        </div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-input q-challenge" data-qid="5cgyz" data-answer="0.898" data-v-answer="u / 9.8"
+        data-vary="u = 5.0..12.0 by 0.1; t = u / 9.8; keep abs(sf(t, 2) - t) <= 0.005 * t && abs(u - 9.8) > 0.5">
+        <p class="q-prompt"><span class="q-tag">Challenge</span><span class="q-num">8.</span>A tennis ball is thrown straight up at <span data-v="u">8.8</span> m s⁻¹. On the way up it slows down: its acceleration is −9.8 m s⁻². Ignoring air resistance, calculate how long it takes to reach the top of its flight.</p>
+        <div class="answer-row">
+          <label class="answer-label" for="ac-throw">t =</label>
+          <input class="answer" id="ac-throw" type="text" inputmode="decimal" autocomplete="off">
+          <span class="answer-unit">s</span>
+          <button type="button" class="tool q-check">Check</button>
+        </div>
+        <p class="mistake" data-value="-0.898" data-v-value="-u / 9.8">A time can't be negative. The ball starts at u = <span data-v="u">8.8</span> m s⁻¹, its velocity at the top is v = 0, and its acceleration is −9.8 m s⁻².</p>
+        <p class="mistake" data-value="86.2" data-v-value="u * 9.8">You've multiplied. Rearrange a = (v − u)/t to get t on its own.</p>
+        <p class="mistake" data-value="1.11" data-v-value="9.8 / u">That's upside down. Rearrange a = (v − u)/t to get t on its own: t = (v − u)/a.</p>
+        <details class="hint"><summary>Hint</summary><p>What is the ball's velocity at the very top of its flight? That is its final velocity v.</p><details class="hint"><summary>Another hint</summary><p>v = 0 at the top. a = (v − u)/t, so −9.8 = (0 − <span data-v="u">8.8</span>)/t.</p><details class="hint"><summary>Another hint</summary><p>Multiply both sides by t, then divide both sides by −9.8.</p></details></details></details>
+        <div class="q-explain">
+          <ul class="working">
+            <li>a = <span class="frac"><span>v − u</span><span>t</span></span></li>
+            <li>−9.8 = <span class="frac"><span>0 − <span data-v="u">8.8</span></span><span>t</span></span></li>
+            <li>t = <span data-v="t|2sf">0.90</span> s</li>
+          </ul>
+          <p>At the top the ball stops for an instant, so v = 0. Its acceleration is −9.8 m s⁻² the whole time, even at the top.</p>
+        </div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">Free for teachers to use. No logins, no tracking.</div>
+  </footer>
+</body>
+</html>

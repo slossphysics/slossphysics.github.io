@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Measuring speed and acceleration · N5 · Sloss Physics</title>
+  <meta name="description" content="National 5 Physics starter (Dynamics · Acceleration): instantaneous speed from a card and one light gate, why the card is short, the method for measuring acceleration with two light gates or a double-mask card, and acceleration as the gradient of a velocity–time graph.">
+  <link rel="stylesheet" href="../../assets/css/main.css">
+  <link rel="stylesheet" href="../../assets/css/starter.css">
+  <script src="../../assets/js/starter.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../../index.html"><svg viewBox="0 0 34 22" aria-hidden="true"><path d="M2 11Q9.5-3 17 11T32 11" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Sloss<span>Physics</span></a>
+      <nav class="level-nav" aria-label="Levels">
+        <ul>
+          <li><a data-level="bge" href="../../bge/index.html">BGE</a></li>
+          <li><a data-level="n4" href="../../n4/index.html">N4</a></li>
+          <li><a data-level="n5" href="../index.html" aria-current="true">N5</a></li>
+          <li><a data-level="higher" href="../../higher/index.html">Higher</a></li>
+          <li><a data-level="ah" href="../../ah/index.html">AH</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap starter" data-level="n5">
+    <ol class="crumbs">
+      <li><a href="../../index.html">All levels</a></li>
+      <li><a href="../index.html">National 5 Physics</a></li>
+      <li><a href="index.html">Starters</a></li>
+      <li>Dynamics</li>
+    </ol>
+
+    <p class="spec-ref">N5 · Dynamics · Acceleration</p>
+    <h1>Measuring speed and acceleration</h1>
+    <div class="lisc">
+      <p><strong>LI:</strong> I am learning how light gates measure instantaneous speed and acceleration.</p>
+      <p><strong>SC:</strong> I can calculate an instantaneous speed from a card and a light gate · I can describe how to measure acceleration · I can find an acceleration from the gradient of a velocity–time graph.</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="timer" data-timer>
+        <select aria-label="Timer length">
+          <option value="5">5 min</option>
+          <option value="8" selected>8 min</option>
+          <option value="10">10 min</option>
+        </select>
+        <output class="timer-display">8:00</output>
+        <button type="button" class="tool" data-timer-toggle>Start</button>
+      </div>
+      <button type="button" class="tool" data-reset>Reset</button>
+    </div>
+
+      <div class="q q-mcq" data-qid="5vpqq">
+        <p class="q-prompt"><span class="q-num">1.</span>A trolley rolls down a ramp. A card on the trolley passes through a light gate connected to a timer. What does the timer measure?</p>
+        <figure class="figure">
+          <svg class="circuit" viewBox="0 0 420 200" role="img" aria-label="A trolley with a card standing up on it rolls down a ramp. Further down the ramp is a light gate at the height of the card, connected by a cable to a timer.">
+            <path d="M20 125L400 185H20Z" fill="currentColor" fill-opacity="0.08" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+            <g transform="translate(120 140.8) rotate(9)">
+              <rect x="-20" y="-62" width="40" height="32" fill="currentColor" fill-opacity="0.3" stroke="currentColor" stroke-width="2"/>
+              <rect x="-42" y="-30" width="84" height="16" rx="3" fill="currentColor" fill-opacity="0.15" stroke="currentColor" stroke-width="2.5"/>
+              <circle cx="-25" cy="-8" r="8" fill="currentColor"/>
+              <circle cx="25" cy="-8" r="8" fill="currentColor"/>
+            </g>
+            <rect x="270" y="96" width="14" height="68" rx="2" fill="currentColor" fill-opacity="0.15" stroke="currentColor" stroke-width="2.5"/>
+            <circle cx="277" cy="118" r="4" fill="currentColor"/>
+            <path class="wire" d="M284 104C312 104 318 60 330 50"/>
+            <rect x="330" y="22" width="80" height="40" rx="4" fill="none" stroke="currentColor" stroke-width="2.5"/>
+            <text class="label" x="370" y="48" text-anchor="middle" style="font-size:16px">timer</text>
+            <text class="label" x="262" y="116" text-anchor="end" style="font-size:16px">light gate</text>
+            <text class="label" x="60" y="66" text-anchor="middle" style="font-size:16px">card</text>
+            <path class="wire" d="M78 66L108 80" style="stroke-width:1.5"/>
+          </svg>
+        </figure>
+        <div class="options">
+          <button type="button" class="option" data-feedback="The timer starts when the card first cuts the light beam, not when the trolley is let go.">The time for the trolley to roll from the top of the ramp to the light gate</button>
+          <button type="button" class="option" data-correct>The time for the card to pass through the light gate</button>
+          <button type="button" class="option" data-feedback="A timer only measures a time. You work out the speed from the card length and that time.">The speed of the trolley at the light gate</button>
+          <button type="button" class="option" data-feedback="You measure the card with a ruler before the run. The timer measures a time.">The length of the card</button>
+        </div>
+        <div class="q-explain">The card blocks the light beam as it passes through the gate. The timer measures how long the beam is blocked: the <strong>time for the card to pass through</strong>. Then speed = card length ÷ time.</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-input" data-qid="566o9" data-answer="2" data-v-answer="L / 100 / t"
+        data-vary="L = 3.0..8.0 by 0.5; t = 0.020..0.100 by 0.005; v = L / 100 / t; keep nice(v, 2) && v >= 0.4 && v <= 2.5 && abs(v - 1) > 0.05 && abs(L * t - v) > 0.05 * v">
+        <p class="q-prompt"><span class="q-num">2.</span>A card <span data-v="L">5.0</span> cm long is fixed to a trolley. As the trolley rolls down a ramp, the card takes <span data-v="t">0.025</span> s to pass through a light gate. Calculate the instantaneous speed of the trolley at the light gate.</p>
+        <div class="answer-row">
+          <label class="answer-label" for="ma-speed">v =</label>
+          <input class="answer" id="ma-speed" type="text" inputmode="decimal" autocomplete="off">
+          <span class="answer-unit">m s⁻¹</span>
+          <button type="button" class="tool q-check">Check</button>
+        </div>
+        <p class="mistake" data-value="200" data-v-value="L / t">Have you changed the card length into metres? Centi means × 10⁻².</p>
+        <p class="mistake" data-value="0.5" data-v-value="100 * t / L">You've divided the time by the length. Speed is the length of the card divided by the time.</p>
+        <p class="mistake" data-value="0.00125" data-v-value="L / 100 * t">You've multiplied. Rearrange d = vt to get v on its own.</p>
+        <p class="mistake" data-value="0.125" data-v-value="L * t">You've multiplied. Rearrange d = vt to get v on its own, and change the card length into metres.</p>
+        <details class="hint"><summary>Hint</summary><p>The distance is the length of the card. Which relationship links distance, speed and time?</p><details class="hint"><summary>Another hint</summary><p>d = vt. Change cm into m: the card is <span data-v="L">5.0</span> × 10⁻² m long.</p><details class="hint"><summary>Another hint</summary><p><span data-v="L">5.0</span> × 10⁻² = v × <span data-v="t">0.025</span>. Divide both sides by <span data-v="t">0.025</span>.</p></details></details></details>
+        <div class="q-explain">
+          <ul class="working">
+            <li>d = vt</li>
+            <li><span data-v="L">5.0</span> × 10⁻² = v × <span data-v="t">0.025</span></li>
+            <li>v = <span data-v="v|2sf">2.0</span> m s⁻¹</li>
+          </ul>
+        </div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-mcq" data-qid="562q7">
+        <p class="q-prompt"><span class="q-num">3.</span>To measure the instantaneous speed of a trolley at a light gate, why do we use a short card?</p>
+        <div class="options">
+          <button type="button" class="option" data-feedback="A shorter card blocks the beam for a shorter time, not a longer one.">A short card blocks the beam for longer, which is easier to time</button>
+          <button type="button" class="option" data-feedback="The card's mass makes almost no difference. Think about how much the speed can change while the card is in the gate.">A short card is lighter, so it doesn't slow the trolley down</button>
+          <button type="button" class="option" data-feedback="That would need the whole distance and the whole time for the run. A light gate and a card give the speed at one place.">A short card measures the average speed for the whole ramp</button>
+          <button type="button" class="option" data-correct>The speed hardly changes while a short card passes through, so the result is close to the speed at that point</button>
+        </div>
+        <div class="q-explain">Card length ÷ time is really the average speed while the card is in the gate. With a <strong>short card</strong> the speed has very little time to change, so the answer is very close to the <strong>instantaneous speed</strong> at the gate.</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-match" data-qid="5h14z">
+        <p class="q-prompt"><span class="q-num">4.</span>Put the method for measuring the acceleration of a trolley with two light gates in order. Two of the sentences are not needed.</p>
+        <div class="match is-order">
+          <p class="match-hint">Drag each sentence onto its place, or tap a sentence and then its place.</p>
+          <div class="match-items">
+            <button type="button" class="match-item is-text" data-key="3" data-label="3">Read the time for the card to pass through each gate, and the time to go from the first gate to the second.</button>
+            <button type="button" class="match-item is-text" data-key="no" data-label="Not needed" data-feedback="Reaction time makes a stopwatch far too slow for times this short. The light gates and the timer do all the timing.">Time the trolley between the two gates with a stopwatch.</button>
+            <button type="button" class="match-item is-text" data-key="1" data-label="1">Measure the length of the card on the trolley with a ruler.</button>
+            <button type="button" class="match-item is-text" data-key="4" data-label="4">Work out u and v (card length ÷ time at each gate), then a = (v − u)/t.</button>
+            <button type="button" class="match-item is-text" data-key="no" data-label="Not needed" data-feedback="A long card gives an average speed over a long distance, not the speed at the gate. Use a short card.">Use a long card, so the speed is measured over a long distance.</button>
+            <button type="button" class="match-item is-text" data-key="2" data-label="2">Let the trolley roll down the ramp so the card passes through both light gates.</button>
+          </div>
+          <div class="match-targets">
+            <button type="button" class="match-target" data-key="1">1</button>
+            <button type="button" class="match-target" data-key="2">2</button>
+            <button type="button" class="match-target" data-key="3">3</button>
+            <button type="button" class="match-target" data-key="4">4</button>
+            <button type="button" class="match-target" data-key="no">Not needed</button>
+          </div>
+        </div>
+        <div class="q-explain">The timer gives three times: the card at the first gate (for the initial speed u), the card at the second gate (for the final speed v) and the time between the gates (t). Then a = (v − u)/t.</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-input" data-qid="5t3li" data-answer="0.75" data-v-answer="(v - u) / T"
+        data-vary="L = 3.0..6.0 by 0.5; t1 = 0.060..0.150 by 0.005; t2 = 0.020..0.080 by 0.005; T = 0.20..0.90 by 0.05; u = L / 100 / t1; v = L / 100 / t2; a = (v - u) / T; keep t2 <= t1 - 0.02 && nice(u, 2) && nice(v, 2) && nice(a, 2) && a >= 0.2 && a <= 3 && v <= 2.5 && abs(v - a) > 0.05 * a && abs((t1 - t2) / T - a) > 0.05 * a && abs((t1 - t2) / T - v) > 0.05 * v && abs((v - u) * T - (t1 - t2) / T) > 0.05 * (v - u) * T">
+        <p class="q-prompt"><span class="q-num">5.</span>A trolley with a card on it rolls down a ramp through two light gates. Use the results in the table to calculate the acceleration of the trolley.</p>
+        <table class="data-table">
+          <tr><th>Length of card</th><td><span data-v="L">4.0</span> cm</td></tr>
+          <tr><th>Time for card to pass through the first gate</th><td><span data-v="t1">0.080</span> s</td></tr>
+          <tr><th>Time for card to pass through the second gate</th><td><span data-v="t2">0.050</span> s</td></tr>
+          <tr><th>Time to go from the first gate to the second</th><td><span data-v="T">0.40</span> s</td></tr>
+        </table>
+        <div class="answer-row">
+          <label class="answer-label" for="ma-gates">a =</label>
+          <input class="answer" id="ma-gates" type="text" inputmode="decimal" autocomplete="off">
+          <span class="answer-unit">m s⁻²</span>
+          <button type="button" class="tool q-check">Check</button>
+        </div>
+        <p class="mistake" data-value="75" data-v-value="100 * a">Have you changed the card length into metres? Centi means × 10⁻².</p>
+        <p class="mistake" data-value="2" data-v-value="v / T">You've divided the final speed by the time. Take away the initial speed first: v − u.</p>
+        <p class="mistake" data-value="-0.75" data-v-value="(u - v) / T">The trolley speeds up, so its acceleration is positive. v is the speed at the second gate: work out v − u.</p>
+        <p class="mistake" data-value="0.8" data-v-value="v">That's the speed at the second gate. Now work out the speed at the first gate and use a = (v − u)/t.</p>
+        <p class="mistake" data-value="0.075" data-v-value="(t1 - t2) / T">You've used the times at the gates instead of speeds. Work out each speed first: card length ÷ time.</p>
+        <p class="mistake" data-value="-0.075" data-v-value="(t2 - t1) / T">You've used the times at the gates instead of speeds. Work out each speed first: card length ÷ time.</p>
+        <p class="mistake" data-value="0.12" data-v-value="(v - u) * T">You've multiplied by the time. Divide the change in speed by the time between the gates.</p>
+        <details class="hint"><summary>Hint</summary><p>Work out the speed at each gate first: speed = card length ÷ time. The card length is <span data-v="L">4.0</span> × 10⁻² m.</p><details class="hint"><summary>Another hint</summary><p>u = <span data-v="L">4.0</span> × 10⁻² ÷ <span data-v="t1">0.080</span> and v = <span data-v="L">4.0</span> × 10⁻² ÷ <span data-v="t2">0.050</span>.</p><details class="hint"><summary>Another hint</summary><p>Then a = (v − u)/t, where t is the time to go from the first gate to the second, <span data-v="T">0.40</span> s.</p></details></details></details>
+        <div class="q-explain">
+          <ul class="working">
+            <li>u = <span class="frac"><span><span data-v="L">4.0</span> × 10⁻²</span><span><span data-v="t1">0.080</span></span></span> = <span data-v="u|2sf">0.50</span> m s⁻¹, v = <span class="frac"><span><span data-v="L">4.0</span> × 10⁻²</span><span><span data-v="t2">0.050</span></span></span> = <span data-v="v|2sf">0.80</span> m s⁻¹</li>
+            <li>a = <span class="frac"><span>v − u</span><span>t</span></span></li>
+            <li>a = <span class="frac"><span><span data-v="v|2sf">0.80</span> − <span data-v="u|2sf">0.50</span></span><span><span data-v="T">0.40</span></span></span></li>
+            <li>a = <span data-v="a|2sf">0.75</span> m s⁻²</li>
+          </ul>
+        </div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-mcq" data-qid="5ykn5">
+        <p class="q-prompt"><span class="q-num">6.</span>A trolley carries a double-mask card: two tabs of the same length. It rolls through one light gate connected to a computer. How can this measure the trolley's acceleration?</p>
+        <figure class="figure">
+          <svg class="circuit" viewBox="0 0 420 200" role="img" aria-label="A trolley with a double-mask card rolls down a ramp. The card has two tabs of the same length with a gap between them. Further down the ramp is one light gate, connected by a cable to a computer.">
+            <path d="M20 125L400 185H20Z" fill="currentColor" fill-opacity="0.08" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+            <g transform="translate(120 140.8) rotate(9)">
+              <path d="M-36 -30V-62H-14V-42H14V-62H36V-30Z" fill="currentColor" fill-opacity="0.3" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+              <rect x="-42" y="-30" width="84" height="16" rx="3" fill="currentColor" fill-opacity="0.15" stroke="currentColor" stroke-width="2.5"/>
+              <circle cx="-25" cy="-8" r="8" fill="currentColor"/>
+              <circle cx="25" cy="-8" r="8" fill="currentColor"/>
+            </g>
+            <rect x="270" y="96" width="14" height="68" rx="2" fill="currentColor" fill-opacity="0.15" stroke="currentColor" stroke-width="2.5"/>
+            <circle cx="277" cy="116" r="4" fill="currentColor"/>
+            <path class="wire" d="M284 104C312 104 318 72 336 64"/>
+            <rect x="336" y="14" width="64" height="44" rx="3" fill="none" stroke="currentColor" stroke-width="2.5"/>
+            <path d="M326 58H410L404 68H332Z" fill="currentColor" fill-opacity="0.15" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+            <text class="label" x="368" y="86" text-anchor="middle" style="font-size:16px">computer</text>
+            <text class="label" x="262" y="116" text-anchor="end" style="font-size:16px">light gate</text>
+            <text class="label" x="22" y="40" style="font-size:16px">double-mask card</text>
+            <path class="wire" d="M80 46L104 76" style="stroke-width:1.5"/>
+          </svg>
+        </figure>
+        <div class="options">
+          <button type="button" class="option" data-correct>It times each tab passing through the gate and the time between them, so it can work out u, v and a</button>
+          <button type="button" class="option" data-feedback="One time for the whole card gives only one speed. Acceleration needs two speeds and the time between them.">It times the whole card passing through the gate, which gives the acceleration straight away</button>
+          <button type="button" class="option" data-feedback="Each tab gives its own speed as it passes the same gate, one just after the other. One gate is enough.">It can't: a second light gate is always needed</button>
+          <button type="button" class="option" data-feedback="A light gate only measures times. You measure the length of a tab with a ruler and type it into the computer.">It measures the length of each tab and the gap between them</button>
+        </div>
+        <div class="q-explain">The first tab gives the initial speed u (tab length ÷ its time) and the second tab gives the final speed v. The computer also times from the first tab to the second, t. Then a = (v − u)/t.</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-input" data-qid="5jkew" data-answer="2.5" data-v-answer="k / m"
+        data-vary="k = 2 | 4 | 5 | 6; m = 2 | 4 | 5; keep k != m && nice(k / m, 2)">
+        <p class="q-prompt"><span class="q-num">7.</span>The velocity–time graph shows the motion of a car on a straight road. Calculate the car's acceleration.</p>
+        <figure class="figure">
+          <svg class="circuit" viewBox="0 0 345 285" role="img" aria-label="Velocity–time graph for a car. Velocity in metres per second from 0 to 25, time in seconds from 0 to 10. A straight line goes from 5 metres per second at 0 seconds up to 25 metres per second at 8 seconds." data-vt-aria-label="Velocity–time graph for a car. Velocity in metres per second from 0 to {5 * k|g}, time in seconds from 0 to {5 * m|g}. A straight line goes from {k|g} metres per second at 0 seconds up to {5 * k|g} metres per second at {4 * m|g} seconds.">
+            <path d="M87 30V230M141 30V230M195 30V230M249 30V230M303 30V230M60 210H330M60 170H330M60 130H330M60 90H330M60 50H330" fill="none" stroke="currentColor" stroke-opacity="0.1" stroke-width="1"/>
+            <path d="M114 30V230M168 30V230M222 30V230M276 30V230M330 30V230M60 190H330M60 150H330M60 110H330M60 70H330M60 30H330" fill="none" stroke="currentColor" stroke-opacity="0.25" stroke-width="1"/>
+            <path class="wire" d="M60 22V230H338"/>
+            <g fill="currentColor" font-size="13" text-anchor="middle"><text x="60" y="250">0</text><text x="114" y="250" data-v="m">2</text><text x="168" y="250" data-v="2 * m|g">4</text><text x="222" y="250" data-v="3 * m|g">6</text><text x="276" y="250" data-v="4 * m|g">8</text><text x="330" y="250" data-v="5 * m|g">10</text></g>
+            <g fill="currentColor" font-size="13" text-anchor="end"><text x="52" y="235">0</text><text x="52" y="195" data-v="k">5</text><text x="52" y="155" data-v="2 * k|g">10</text><text x="52" y="115" data-v="3 * k|g">15</text><text x="52" y="75" data-v="4 * k|g">20</text><text x="52" y="35" data-v="5 * k|g">25</text></g>
+            <text class="label" x="195" y="276" text-anchor="middle" style="font-size:15px">time (s)</text>
+            <text class="label" transform="rotate(-90)" x="-130" y="16" text-anchor="middle" style="font-size:15px">velocity (m s⁻¹)</text>
+            <path class="wire" d="M60 190L276 30" style="stroke-width:3"/>
+          </svg>
+        </figure>
+        <div class="answer-row">
+          <label class="answer-label" for="ma-gradient">a =</label>
+          <input class="answer" id="ma-gradient" type="text" inputmode="decimal" autocomplete="off">
+          <span class="answer-unit">m s⁻²</span>
+          <button type="button" class="tool q-check">Check</button>
+        </div>
+        <p class="mistake" data-value="3.125" data-v-value="5 * k / (4 * m)">You've divided the final velocity by the time. The car didn't start from rest: take away the initial velocity first.</p>
+        <p class="mistake" data-value="0.4" data-v-value="m / k">That's upside down. The gradient is the change in velocity divided by the time.</p>
+        <p class="mistake" data-value="160" data-v-value="16 * k * m">You've multiplied. The gradient is the change in velocity divided by the time.</p>
+        <details class="hint"><summary>Hint</summary><p>The acceleration is the gradient of a velocity–time graph.</p><details class="hint"><summary>Another hint</summary><p>Read the velocity where the line starts (u) and where it ends (v), and the time between them.</p><details class="hint"><summary>Another hint</summary><p>u = <span data-v="k">5</span> m s⁻¹, v = <span data-v="5 * k|g">25</span> m s⁻¹ and t = <span data-v="4 * m|g">8</span> s. Use a = (v − u)/t.</p></details></details></details>
+        <div class="q-explain">
+          <ul class="working">
+            <li>a = <span class="frac"><span>v − u</span><span>t</span></span></li>
+            <li>a = <span class="frac"><span><span data-v="5 * k|g">25</span> − <span data-v="k">5</span></span><span><span data-v="4 * m|g">8</span></span></span></li>
+            <li>a = <span data-v="k / m|2sf">2.5</span> m s⁻²</li>
+          </ul>
+        </div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-input q-challenge" data-qid="51q6x" data-answer="-3">
+        <p class="q-prompt"><span class="q-tag">Challenge</span><span class="q-num">8.</span>The velocity–time graph shows a car's journey between two sets of traffic lights. Calculate the car's acceleration while it is braking.</p>
+        <figure class="figure">
+          <svg class="circuit" viewBox="0 0 345 285" role="img" aria-label="Velocity–time graph for a car. Velocity in metres per second from 0 to 15, time in seconds from 0 to 14. The line rises in a straight line from 0 at 0 seconds to 12 metres per second at 6 seconds, stays at 12 metres per second until 10 seconds, then falls in a straight line to 0 at 14 seconds.">
+            <path d="M70 30V230M110 30V230M150 30V230M190 30V230M230 30V230M270 30V230M310 30V230M50 210H330M50 170H330M50 130H330M50 90H330M50 50H330" fill="none" stroke="currentColor" stroke-opacity="0.1" stroke-width="1"/>
+            <path d="M90 30V230M130 30V230M170 30V230M210 30V230M250 30V230M290 30V230M330 30V230M50 190H330M50 150H330M50 110H330M50 70H330M50 30H330" fill="none" stroke="currentColor" stroke-opacity="0.25" stroke-width="1"/>
+            <path class="wire" d="M50 22V230H338"/>
+            <g fill="currentColor" font-size="13" text-anchor="middle"><text x="50" y="250">0</text><text x="90" y="250">2</text><text x="130" y="250">4</text><text x="170" y="250">6</text><text x="210" y="250">8</text><text x="250" y="250">10</text><text x="290" y="250">12</text><text x="330" y="250">14</text></g>
+            <g fill="currentColor" font-size="13" text-anchor="end"><text x="42" y="235">0</text><text x="42" y="195">3</text><text x="42" y="155">6</text><text x="42" y="115">9</text><text x="42" y="75">12</text><text x="42" y="35">15</text></g>
+            <text class="label" x="190" y="276" text-anchor="middle" style="font-size:15px">time (s)</text>
+            <text class="label" transform="rotate(-90)" x="-130" y="14" text-anchor="middle" style="font-size:15px">velocity (m s⁻¹)</text>
+            <path class="wire" d="M50 230L170 70H250L330 230" style="stroke-width:3"/>
+          </svg>
+        </figure>
+        <div class="answer-row">
+          <label class="answer-label" for="ma-braking">a =</label>
+          <input class="answer" id="ma-braking" type="text" inputmode="decimal" autocomplete="off">
+          <span class="answer-unit">m s⁻²</span>
+          <button type="button" class="tool q-check">Check</button>
+        </div>
+        <p class="mistake" data-value="3">Nearly. The car is slowing down, so its acceleration is negative: v − u is 0 − 12. Type the minus sign.</p>
+        <p class="mistake" data-value="2">That's the acceleration at the start, when the car speeds up. Use the part of the graph where it brakes.</p>
+        <p class="mistake" data-value="-0.857">You've used the time for the whole journey. Use only the time the braking takes.</p>
+        <p class="mistake" data-value="-1.2">10 s is when the braking starts, not how long it lasts. Take the time at the start of braking away from the time at the end.</p>
+        <p class="mistake" data-value="-0.333">That's upside down. The gradient is the change in velocity divided by the time.</p>
+        <details class="hint"><summary>Hint</summary><p>The car is braking where the line slopes down. Its acceleration there is the gradient of that part of the line.</p><details class="hint"><summary>Another hint</summary><p>It slows from 12 m s⁻¹ to 0 between 10 s and 14 s. How long does the braking take?</p><details class="hint"><summary>Another hint</summary><p>Use a = (v − u)/t with u = 12 m s⁻¹, v = 0 and t = 14 − 10 = 4 s.</p></details></details></details>
+        <div class="q-explain">
+          <ul class="working">
+            <li>a = <span class="frac"><span>v − u</span><span>t</span></span></li>
+            <li>a = <span class="frac"><span>0 − 12</span><span>14 − 10</span></span></li>
+            <li>a = −3.0 m s⁻²</li>
+          </ul>
+          <p>The line slopes down, so the gradient is negative: the car is slowing down.</p>
+        </div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">Free for teachers to use. No logins, no tracking.</div>
+  </footer>
+</body>
+</html>

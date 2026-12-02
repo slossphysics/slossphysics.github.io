@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Resultant of two vectors · N5 · Sloss Physics</title>
+  <meta name="description" content="National 5 Physics starter (Dynamics · Vectors and scalars): the resultant of two forces in a line, and of two vectors at right angles, with its size from Pythagoras and its direction from tan as an angle or a three-figure bearing.">
+  <link rel="stylesheet" href="../../assets/css/main.css">
+  <link rel="stylesheet" href="../../assets/css/starter.css">
+  <script src="../../assets/js/starter.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../../index.html"><svg viewBox="0 0 34 22" aria-hidden="true"><path d="M2 11Q9.5-3 17 11T32 11" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Sloss<span>Physics</span></a>
+      <nav class="level-nav" aria-label="Levels">
+        <ul>
+          <li><a data-level="bge" href="../../bge/index.html">BGE</a></li>
+          <li><a data-level="n4" href="../../n4/index.html">N4</a></li>
+          <li><a data-level="n5" href="../index.html" aria-current="true">N5</a></li>
+          <li><a data-level="higher" href="../../higher/index.html">Higher</a></li>
+          <li><a data-level="ah" href="../../ah/index.html">AH</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap starter" data-level="n5">
+    <ol class="crumbs">
+      <li><a href="../../index.html">All levels</a></li>
+      <li><a href="../index.html">National 5 Physics</a></li>
+      <li><a href="index.html">Starters</a></li>
+      <li>Dynamics</li>
+    </ol>
+
+    <p class="spec-ref">N5 · Dynamics · Vectors and scalars</p>
+    <h1>Resultant of two vectors</h1>
+    <div class="lisc">
+      <p><strong>LI:</strong> I am learning to find the resultant of two vectors.</p>
+      <p><strong>SC:</strong> I can add two forces in a line · I can use Pythagoras for the size of a resultant at right angles · I can use tan for its direction, as an angle or a bearing.</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="timer" data-timer>
+        <select aria-label="Timer length">
+          <option value="5">5 min</option>
+          <option value="8" selected>8 min</option>
+          <option value="10">10 min</option>
+        </select>
+        <output class="timer-display">8:00</output>
+        <button type="button" class="tool" data-timer-toggle>Start</button>
+      </div>
+      <button type="button" class="tool" data-reset>Reset</button>
+    </div>
+
+      <div class="q q-input" data-qid="57b7u" data-answer="570" data-v-answer="F1 + F2"
+        data-vary="F1 = 200..400 by 10; F2 = 150..350 by 10; keep abs(F1 - F2) >= 30">
+        <p class="q-prompt"><span class="q-num">1.</span>Two pupils push a broken-down car along a flat road. One pushes with a force of <span data-v="F1">320</span> N and the other with a force of <span data-v="F2">250</span> N, both in the same direction. Calculate the resultant of these two forces.</p>
+        <figure class="figure">
+          <svg class="circuit" viewBox="0 0 360 135" role="img" aria-label="A car with two arrows pushing it to the right from behind, labelled 320 N and 250 N." data-vt-aria-label="A car with two arrows pushing it to the right from behind, labelled {F1} N and {F2} N.">
+            <path class="wire" d="M200 95V62H232L250 38H300L318 62H342V95Z"/>
+            <circle cx="228" cy="98" r="12" fill="currentColor"/>
+            <circle cx="314" cy="98" r="12" fill="currentColor"/>
+            <path d="M170 112H355" fill="none" stroke="currentColor" stroke-opacity="0.4" stroke-width="2"/>
+            <path class="wire" d="M40 58H182" style="stroke-width:3"/>
+            <polygon points="194,58 180,51 180,65" fill="currentColor"/>
+            <path class="wire" d="M40 88H182" style="stroke-width:3"/>
+            <polygon points="194,88 180,81 180,95" fill="currentColor"/>
+            <text class="label" x="110" y="46" text-anchor="middle" style="font-size:16px"><tspan data-v="F1">320</tspan> N</text>
+            <text class="label" x="110" y="118" text-anchor="middle" style="font-size:16px"><tspan data-v="F2">250</tspan> N</text>
+          </svg>
+        </figure>
+        <div class="answer-row">
+          <label class="answer-label" for="rv-push">F =</label>
+          <input class="answer" id="rv-push" type="text" inputmode="decimal" autocomplete="off">
+          <span class="answer-unit">N</span>
+          <button type="button" class="tool q-check">Check</button>
+        </div>
+        <p class="mistake" data-value="70" data-v-value="F1 - F2">You've taken one force away from the other. Both pupils push the same way, so their forces add up.</p>
+        <p class="mistake" data-value="285" data-v-value="(F1 + F2) / 2">That's the average of the two forces. The resultant is the one force that has the same effect as both together.</p>
+        <details class="hint"><summary>Hint</summary><p>Both forces act in the same direction.</p><details class="hint"><summary>Another hint</summary><p>Forces in the same direction add together.</p></details></details>
+        <div class="q-explain">
+          <ul class="working">
+            <li>F = <span data-v="F1">320</span> + <span data-v="F2">250</span></li>
+            <li>F = <span data-v="F1 + F2|int">570</span> N in the direction they push</li>
+          </ul>
+        </div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-mcq" data-qid="5zwj7">
+        <p class="q-prompt"><span class="q-num">2.</span>In a tug of war, team A pulls the rope to the left with a force of 420 N. Team B pulls it to the right with a force of 380 N. What is the resultant force on the rope?</p>
+        <figure class="figure">
+          <svg class="circuit" viewBox="0 0 360 115" role="img" aria-label="A rope. An arrow labelled 420 N points left towards team A, and an arrow labelled 380 N points right towards team B.">
+            <path d="M20 70H340" fill="none" stroke="currentColor" stroke-width="5" stroke-opacity="0.5"/>
+            <rect x="174" y="62" width="12" height="16" fill="currentColor"/>
+            <path class="wire" d="M170 38H44" style="stroke-width:3"/>
+            <polygon points="32,38 46,31 46,45" fill="currentColor"/>
+            <path class="wire" d="M190 38H316" style="stroke-width:3"/>
+            <polygon points="328,38 314,31 314,45" fill="currentColor"/>
+            <text class="label" x="105" y="26" text-anchor="middle" style="font-size:16px">420 N</text>
+            <text class="label" x="255" y="26" text-anchor="middle" style="font-size:16px">380 N</text>
+            <text x="40" y="100" text-anchor="middle" fill="currentColor" font-size="14">team A</text>
+            <text x="320" y="100" text-anchor="middle" fill="currentColor" font-size="14">team B</text>
+          </svg>
+        </figure>
+        <div class="options">
+          <button type="button" class="option" data-feedback="The size is right, but which team pulls harder? The resultant acts in that team's direction.">40 N to the right</button>
+          <button type="button" class="option" data-correct>40 N to the left</button>
+          <button type="button" class="option" data-feedback="The forces act in opposite directions, so they don't add up. They partly cancel out.">800 N to the left</button>
+          <button type="button" class="option" data-feedback="The forces act in opposite directions, so they partly cancel out. Take the smaller from the bigger.">800 N to the right</button>
+        </div>
+        <div class="q-explain">Take left as positive: 420 + (−380) = 40 N. The resultant is <strong>40 N to the left</strong>, the direction of the bigger force.</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-input" data-qid="5ke80" data-answer="65" data-v-answer="R"
+        data-vary="F1 = 30..80 by 5; F2 = 20..60 by 5; R = sqrt(F1 * F1 + F2 * F2); keep F1 > F2 && F2 * 3 >= F1 && abs(sf(R, 2) - R) <= 0.005 * R">
+        <p class="q-prompt"><span class="q-num">3.</span>Two pupils pull a crate across the floor with ropes. One pulls with a force of <span data-v="F1">60</span> N to the east. The other pulls with a force of <span data-v="F2">25</span> N to the north. The diagram shows the crate from above. Calculate the magnitude of the resultant of these two forces.</p>
+        <figure class="figure">
+          <svg class="circuit" viewBox="0 0 320 215" role="img" aria-label="A crate seen from above. One arrow pulls it east with 60 N and another pulls it north with 25 N." data-vt-aria-label="A crate seen from above. One arrow pulls it east with {F1} N and another pulls it north with {F2} N.">
+            <rect x="60" y="135" width="60" height="60" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="2.5"/>
+            <path d="M60 135L120 195M120 135L60 195" fill="none" stroke="currentColor" stroke-opacity="0.35" stroke-width="1.5"/>
+            <path class="wire" d="M120 165H258" style="stroke-width:3"/>
+            <polygon points="270,165 256,158 256,172" fill="currentColor"/>
+            <path class="wire" d="M90 135V42" style="stroke-width:3"/>
+            <polygon points="90,30 83,44 97,44" fill="currentColor"/>
+            <text class="label" x="195" y="153" text-anchor="middle" style="font-size:16px"><tspan data-v="F1">60</tspan> N</text>
+            <text class="label" x="100" y="90" style="font-size:16px"><tspan data-v="F2">25</tspan> N</text>
+            <path class="wire" d="M280 80V42"/>
+            <polygon points="280,30 274,44 286,44" fill="currentColor"/>
+            <text class="label" x="280" y="22" text-anchor="middle" style="font-size:15px">N</text>
+          </svg>
+        </figure>
+        <div class="answer-row">
+          <label class="answer-label" for="rv-crate">F =</label>
+          <input class="answer" id="rv-crate" type="text" inputmode="decimal" autocomplete="off">
+          <span class="answer-unit">N</span>
+          <button type="button" class="tool q-check">Check</button>
+        </div>
+        <p class="mistake" data-value="85" data-v-value="F1 + F2">You've added the sizes. The forces are at right angles, so use Pythagoras.</p>
+        <p class="mistake" data-value="35" data-v-value="F1 - F2">You've taken one force from the other. The forces are at right angles, so use Pythagoras.</p>
+        <p class="mistake" data-value="4225" data-v-value="F1 * F1 + F2 * F2">That's the resultant squared. Take the square root.</p>
+        <p class="mistake" data-value="54.5" data-v-value="sqrt(F1 * F1 - F2 * F2)">You've taken one square from the other. The resultant is the longest side, so add the squares.</p>
+        <details class="hint"><summary>Hint</summary><p>Sketch the two forces nose to tail in your jotter. They make a right-angled triangle, and the resultant is the longest side.</p><details class="hint"><summary>Another hint</summary><p>Use Pythagoras: F² = <span data-v="F1">60</span>² + <span data-v="F2">25</span>². Or draw a scale diagram in your jotter and measure the resultant.</p><details class="hint"><summary>Another hint</summary><p>Add the squares, then take the square root.</p></details></details></details>
+        <div class="q-explain">
+          <ul class="working">
+            <li>F² = <span data-v="F1">60</span>² + <span data-v="F2">25</span>²</li>
+            <li>F² = <span data-v="F1 * F1|int">3600</span> + <span data-v="F2 * F2|int">625</span> = <span data-v="F1 * F1 + F2 * F2|int">4225</span></li>
+            <li>F = <span data-v="R|2sf">65</span> N</li>
+          </ul>
+        </div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-mcq" data-qid="54xzh">
+        <p class="q-prompt"><span class="q-num">4.</span>A pupil walks 120 m east, then 50 m north. The dashed line is her resultant displacement. Which calculation gives the angle θ between the resultant and east?</p>
+        <figure class="figure">
+          <svg class="circuit" viewBox="0 0 400 205" role="img" aria-label="A right-angled triangle. An arrow goes 120 m east, then an arrow goes 50 m north. A dashed line joins the start to the end. The angle theta is at the start, between east and the dashed line.">
+            <path class="wire" d="M40 170H278" style="stroke-width:3"/>
+            <polygon points="290,170 276,163 276,177" fill="currentColor"/>
+            <path class="wire" d="M290 170V72" style="stroke-width:3"/>
+            <polygon points="290,60 283,74 297,74" fill="currentColor"/>
+            <path class="wire" d="M40 170L290 60" style="stroke-width:3" stroke-dasharray="9 6"/>
+            <polygon points="171.4,112.2 161.4,124.2 155.8,111.4" fill="currentColor"/>
+            <path class="wire" d="M278 170V158H290"/>
+            <path class="wire" d="M95 170A55 55 0 0 0 90.3 147.9"/>
+            <circle cx="40" cy="170" r="5" fill="currentColor"/>
+            <text class="label" x="108" y="163" style="font-size:17px">θ</text>
+            <text class="label" x="165" y="194" text-anchor="middle" style="font-size:16px">120 m east</text>
+            <text class="label" x="300" y="122" style="font-size:16px">50 m north</text>
+          </svg>
+        </figure>
+        <div class="options">
+          <button type="button" class="option" data-feedback="That's upside down: it gives the angle at the other end of the resultant. For θ, 50 m is opposite and 120 m is adjacent."><span class="eq">tan θ = <span class="frac"><span>120</span><span>50</span></span></span></button>
+          <button type="button" class="option" data-feedback="Sin is opposite over hypotenuse. The hypotenuse is the resultant, not the 120 m side."><span class="eq">sin θ = <span class="frac"><span>50</span><span>120</span></span></span></button>
+          <button type="button" class="option" data-correct><span class="eq">tan θ = <span class="frac"><span>50</span><span>120</span></span></span></button>
+          <button type="button" class="option" data-feedback="Cos is adjacent over hypotenuse. Neither 50 m nor 120 m is the hypotenuse."><span class="eq">cos θ = <span class="frac"><span>50</span><span>120</span></span></span></button>
+        </div>
+        <div class="q-explain">The 50 m side is opposite θ and the 120 m side is next to it (adjacent), so tan θ = opposite/adjacent = 50/120. That gives θ = 23°.</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-input" data-qid="5ch1v" data-answer="33.69" data-v-answer="th" data-tol="0.04"
+        data-vary="b, c, th, sn, cs, wr, rad, mag = 3.0, 2.0, 33.69, 41.81, 48.19, 56.31, 0.588, 3.61 | 2.5, 1.5, 30.96, 36.87, 53.13, 59.04, 0.540, 2.92 | 3.5, 2.0, 29.74, 34.85, 55.15, 60.26, 0.519, 4.03 | 4.0, 2.5, 32.01, 38.68, 51.32, 57.99, 0.559, 4.72">
+        <p class="q-prompt"><span class="q-num">5.</span>A boat steers straight across a river at <span data-v="b">3.0</span> m s⁻¹. The current carries it downstream at <span data-v="c">2.0</span> m s⁻¹. Calculate the angle θ between the boat's resultant velocity and the straight-across direction.</p>
+        <figure class="figure">
+          <svg class="circuit" viewBox="0 0 360 230" role="img" aria-label="A river between two banks. From the start, an arrow of 3.0 metres per second points straight across. From its tip, an arrow of 2.0 metres per second points downstream. A dashed resultant joins the start to the end, and theta is the angle between straight across and the resultant." data-vt-aria-label="A river between two banks. From the start, an arrow of {b} metres per second points straight across. From its tip, an arrow of {c} metres per second points downstream. A dashed resultant joins the start to the end, and theta is the angle between straight across and the resultant.">
+            <path d="M10 30H350M10 205H350" fill="none" stroke="currentColor" stroke-width="3" stroke-opacity="0.45"/>
+            <path class="wire" d="M110 190V72" style="stroke-width:3"/>
+            <polygon points="110,60 103,74 117,74" fill="currentColor"/>
+            <path class="wire" d="M110 60H188" style="stroke-width:3"/>
+            <polygon points="200,60 186,53 186,67" fill="currentColor"/>
+            <path class="wire" d="M110 190L200 60" style="stroke-width:3" stroke-dasharray="9 6"/>
+            <polygon points="159.0,119.2 156.8,134.7 145.3,126.8" fill="currentColor"/>
+            <path class="wire" d="M110 140A50 50 0 0 1 138.5 148.9"/>
+            <circle cx="110" cy="190" r="5" fill="currentColor"/>
+            <text class="label" x="121" y="132" style="font-size:17px">θ</text>
+            <text class="label" x="100" y="125" text-anchor="end" style="font-size:16px"><tspan data-v="b">3.0</tspan> m s⁻¹</text>
+            <text class="label" x="155" y="50" text-anchor="middle" style="font-size:16px"><tspan data-v="c">2.0</tspan> m s⁻¹</text>
+            <path class="wire" d="M250 160H318"/>
+            <polygon points="330,160 316,154 316,166" fill="currentColor"/>
+            <text x="290" y="150" text-anchor="middle" fill="currentColor" font-size="14">current</text>
+            <text x="300" y="22" text-anchor="middle" fill="currentColor" font-size="14">river bank</text>
+            <text x="300" y="224" text-anchor="middle" fill="currentColor" font-size="14">river bank</text>
+          </svg>
+        </figure>
+        <div class="answer-row">
+          <label class="answer-label" for="rv-boat">θ =</label>
+          <input class="answer" id="rv-boat" type="text" inputmode="decimal" autocomplete="off">
+          <span class="answer-unit">°</span>
+          <button type="button" class="tool q-check">Check</button>
+        </div>
+        <p class="mistake" data-value="56.31" data-v-value="wr">That's the angle between the resultant and the current. θ is measured from the straight-across direction: check which side is opposite θ.</p>
+        <p class="mistake" data-value="41.81" data-v-value="sn">You've used sin. The boat's speed is next to θ, not the hypotenuse, so use tan θ = opposite/adjacent.</p>
+        <p class="mistake" data-value="48.19" data-v-value="cs">You've used cos. Neither speed is the hypotenuse, so use tan θ = opposite/adjacent.</p>
+        <p class="mistake" data-value="0.588" data-v-value="rad">Is your calculator in degrees? Look for D or DEG at the top of the screen.</p>
+        <p class="mistake" data-value="3.61" data-v-value="mag">That's the size of the resultant velocity, in m s⁻¹. The question asks for its angle.</p>
+        <details class="hint"><summary>Hint</summary><p>The boat's velocity and the current's velocity are at right angles. θ is at the start, between straight across and the resultant.</p><details class="hint"><summary>Another hint</summary><p>The current's <span data-v="c">2.0</span> m s⁻¹ is opposite θ and the boat's <span data-v="b">3.0</span> m s⁻¹ is next to it (adjacent). Use tan θ = opposite/adjacent. Or draw a scale diagram in your jotter and measure θ with a protractor.</p><details class="hint"><summary>Another hint</summary><p>tan θ = <span data-v="c">2.0</span>/<span data-v="b">3.0</span>. Use tan⁻¹ (shift, then tan) on your calculator, in degrees.</p></details></details></details>
+        <div class="q-explain">
+          <ul class="working">
+            <li>tan θ = <span class="frac"><span>opposite</span><span>adjacent</span></span></li>
+            <li>tan θ = <span class="frac"><span data-v="c">2.0</span><span data-v="b">3.0</span></span></li>
+            <li>θ = <span data-v="th * 1|2sf">34</span>°</li>
+          </ul>
+          <p>The boat moves at <span data-v="th * 1|2sf">34</span>° to the straight-across direction, downstream.</p>
+        </div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-input" data-qid="5w7ah" data-answer="250" data-v-answer="R"
+        data-vary="p = 120..300 by 10; w = 30..90 by 5; R = sqrt(p * p + w * w); keep p > w && w * 4 >= p && abs(sf(R, 2) - R) <= 0.005 * R">
+        <p class="q-prompt"><span class="q-num">6.</span>A plane flies north at <span data-v="p">240</span> m s⁻¹ through the air. A crosswind blows it east at <span data-v="w">70</span> m s⁻¹. Calculate the magnitude of the plane's resultant velocity.</p>
+        <figure class="figure">
+          <svg class="circuit" viewBox="0 0 300 240" role="img" aria-label="An arrow of 240 metres per second points north. From its tip, an arrow of 70 metres per second points east. A dashed resultant joins the start to the end." data-vt-aria-label="An arrow of {p} metres per second points north. From its tip, an arrow of {w} metres per second points east. A dashed resultant joins the start to the end.">
+            <path class="wire" d="M100 220V52" style="stroke-width:3"/>
+            <polygon points="100,40 93,54 107,54" fill="currentColor"/>
+            <path class="wire" d="M100 40H158" style="stroke-width:3"/>
+            <polygon points="170,40 156,33 156,47" fill="currentColor"/>
+            <path class="wire" d="M100 220L170 40" style="stroke-width:3" stroke-dasharray="9 6"/>
+            <polygon points="137.5,123.5 139.0,139.1 125.9,134.0" fill="currentColor"/>
+            <circle cx="100" cy="220" r="5" fill="currentColor"/>
+            <text class="label" x="90" y="135" text-anchor="end" style="font-size:16px"><tspan data-v="p">240</tspan> m s⁻¹</text>
+            <text class="label" x="135" y="28" text-anchor="middle" style="font-size:16px"><tspan data-v="w">70</tspan> m s⁻¹</text>
+            <path class="wire" d="M260 90V52"/>
+            <polygon points="260,40 254,54 266,54" fill="currentColor"/>
+            <text class="label" x="260" y="32" text-anchor="middle" style="font-size:15px">N</text>
+          </svg>
+        </figure>
+        <div class="answer-row">
+          <label class="answer-label" for="rv-plane">v =</label>
+          <input class="answer" id="rv-plane" type="text" inputmode="decimal" autocomplete="off">
+          <span class="answer-unit">m s⁻¹</span>
+          <button type="button" class="tool q-check">Check</button>
+        </div>
+        <p class="mistake" data-value="310" data-v-value="p + w">You've added the sizes. The velocities are at right angles, so use Pythagoras.</p>
+        <p class="mistake" data-value="170" data-v-value="p - w">You've taken one velocity from the other. They are at right angles, so use Pythagoras.</p>
+        <p class="mistake" data-value="62500" data-v-value="p * p + w * w">That's the resultant squared. Take the square root.</p>
+        <p class="mistake" data-value="229.6" data-v-value="sqrt(p * p - w * w)">You've taken one square from the other. The resultant is the longest side, so add the squares.</p>
+        <details class="hint"><summary>Hint</summary><p>The plane's velocity and the wind's velocity are at right angles. The resultant is the longest side of the triangle.</p><details class="hint"><summary>Another hint</summary><p>Use Pythagoras: v² = <span data-v="p">240</span>² + <span data-v="w">70</span>². Or draw a scale diagram in your jotter and measure the resultant.</p><details class="hint"><summary>Another hint</summary><p>Add the squares, then take the square root.</p></details></details></details>
+        <div class="q-explain">
+          <ul class="working">
+            <li>v² = <span data-v="p">240</span>² + <span data-v="w">70</span>²</li>
+            <li>v² = <span data-v="p * p + w * w|int">62500</span></li>
+            <li>v = <span data-v="R|2sf">250</span> m s⁻¹</li>
+          </ul>
+          <p>The plane moves faster over the ground than through the air, and a little east of north.</p>
+        </div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-input" data-qid="5zq3x" data-answer="31" data-tol="0.04">
+        <p class="q-prompt"><span class="q-num">7.</span>A hill walker walks 5.0 km north, then 3.0 km east. Calculate the bearing of where she ends up from where she started. Give a bearing such as 045 by typing 45.</p>
+        <figure class="figure">
+          <svg class="circuit" viewBox="0 0 300 240" role="img" aria-label="An arrow goes 5.0 km north from the start, then an arrow goes 3.0 km east to the end. A compass arrow shows north.">
+            <path class="wire" d="M100 215V62" style="stroke-width:3"/>
+            <polygon points="100,50 93,64 107,64" fill="currentColor"/>
+            <path class="wire" d="M100 50H178" style="stroke-width:3"/>
+            <polygon points="190,50 176,43 176,57" fill="currentColor"/>
+            <circle cx="100" cy="215" r="5" fill="currentColor"/>
+            <text x="100" y="234" text-anchor="middle" fill="currentColor" font-size="14">start</text>
+            <text x="200" y="55" fill="currentColor" font-size="14">end</text>
+            <text class="label" x="90" y="138" text-anchor="end" style="font-size:16px">5.0 km</text>
+            <text class="label" x="145" y="38" text-anchor="middle" style="font-size:16px">3.0 km</text>
+            <path class="wire" d="M260 110V72"/>
+            <polygon points="260,60 254,74 266,74" fill="currentColor"/>
+            <text class="label" x="260" y="52" text-anchor="middle" style="font-size:15px">N</text>
+          </svg>
+        </figure>
+        <div class="answer-row">
+          <label class="answer-label" for="rv-walk">bearing =</label>
+          <input class="answer" id="rv-walk" type="text" inputmode="decimal" autocomplete="off">
+          <span class="answer-unit">°</span>
+          <button type="button" class="tool q-check">Check</button>
+        </div>
+        <p class="mistake" data-value="59.04">That's the angle from east. A bearing is measured clockwise from north.</p>
+        <p class="mistake" data-value="36.87">You've used sin with 5.0 km as the hypotenuse. The 5.0 km side is next to the angle at the start: use tan θ = opposite/adjacent.</p>
+        <p class="mistake" data-value="53.13">You've used cos. Neither 5.0 km nor 3.0 km is the hypotenuse, so use tan θ = opposite/adjacent.</p>
+        <p class="mistake" data-value="0.540">Is your calculator in degrees? Look for D or DEG at the top of the screen.</p>
+        <p class="mistake" data-value="5.83">That's the size of her displacement, in km. The question asks for its bearing.</p>
+        <p class="mistake" data-value="329">That bearing points west of north. She walked east, so measure clockwise from north.</p>
+        <details class="hint"><summary>Hint</summary><p>Sketch the route nose to tail in your jotter, and draw the resultant from the start to the end. A bearing is the angle measured clockwise from north.</p><details class="hint"><summary>Another hint</summary><p>The angle you need is at the start, between north and the resultant. The 3.0 km side is opposite it and the 5.0 km side is next to it. Or draw a scale diagram in your jotter and measure the angle with a protractor.</p><details class="hint"><summary>Another hint</summary><p>tan θ = 3.0/5.0. Use tan⁻¹ in degrees, then write the bearing with three figures.</p></details></details></details>
+        <div class="q-explain">
+          <ul class="working">
+            <li>tan θ = <span class="frac"><span>3.0</span><span>5.0</span></span></li>
+            <li>θ = 31°</li>
+            <li>bearing = 031</li>
+          </ul>
+          <p>Her displacement is √(5.0² + 3.0²) = 5.8 km on a bearing of 031.</p>
+        </div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-match" data-qid="55wq0">
+        <p class="q-prompt"><span class="q-num">8.</span>Put the steps in order to find the resultant of two vectors at right angles by calculation.</p>
+        <div class="match is-order">
+          <p class="match-hint">Drag each step onto its place, or tap a step and then its place.</p>
+          <div class="match-items">
+            <button type="button" class="match-item is-text" data-key="3" data-label="3">Use Pythagoras for the size of the resultant, and tan for its angle.</button>
+            <button type="button" class="match-item is-text" data-key="1" data-label="1">Sketch the two vectors nose to tail.</button>
+            <button type="button" class="match-item is-text" data-key="no" data-label="Not needed" data-feedback="Adding the sizes only works for vectors in the same direction. At right angles the resultant is the hypotenuse.">Add the sizes of the two vectors together.</button>
+            <button type="button" class="match-item is-text" data-key="4" data-label="4">Give the answer as a size and a direction, such as 65 N at 023.</button>
+            <button type="button" class="match-item is-text" data-key="2" data-label="2">Draw the resultant from the start of the first vector to the end of the second.</button>
+          </div>
+          <div class="match-targets">
+            <button type="button" class="match-target" data-key="1">1</button>
+            <button type="button" class="match-target" data-key="2">2</button>
+            <button type="button" class="match-target" data-key="3">3</button>
+            <button type="button" class="match-target" data-key="4">4</button>
+            <button type="button" class="match-target" data-key="no">Not needed</button>
+          </div>
+        </div>
+        <div class="q-explain">Sketch the vectors nose to tail, draw the resultant from start to end, then use Pythagoras and tan. A vector answer needs a size <strong>and</strong> a direction.</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-input q-challenge" data-qid="5c25a" data-answer="217">
+        <p class="q-prompt"><span class="q-tag">Challenge</span><span class="q-num">9.</span>An orienteer runs 80 m south, then 60 m west. Calculate the bearing of where she ends up from where she started.</p>
+        <figure class="figure">
+          <svg class="circuit" viewBox="0 0 300 215" role="img" aria-label="An arrow goes 80 m south from the start, then an arrow goes 60 m west to the end. A compass arrow shows north.">
+            <path class="wire" d="M220 30V138" style="stroke-width:3"/>
+            <polygon points="220,150 213,136 227,136" fill="currentColor"/>
+            <path class="wire" d="M220 150H142" style="stroke-width:3"/>
+            <polygon points="130,150 144,143 144,157" fill="currentColor"/>
+            <circle cx="220" cy="30" r="5" fill="currentColor"/>
+            <text x="230" y="35" fill="currentColor" font-size="14">start</text>
+            <text x="122" y="155" text-anchor="end" fill="currentColor" font-size="14">end</text>
+            <text class="label" x="230" y="96" style="font-size:16px">80 m</text>
+            <text class="label" x="175" y="176" text-anchor="middle" style="font-size:16px">60 m</text>
+            <path class="wire" d="M50 80V42"/>
+            <polygon points="50,30 44,44 56,44" fill="currentColor"/>
+            <text class="label" x="50" y="22" text-anchor="middle" style="font-size:15px">N</text>
+          </svg>
+        </figure>
+        <div class="answer-row">
+          <label class="answer-label" for="rv-orient">bearing =</label>
+          <input class="answer" id="rv-orient" type="text" inputmode="decimal" autocomplete="off">
+          <span class="answer-unit">°</span>
+          <button type="button" class="tool q-check">Check</button>
+        </div>
+        <p class="mistake" data-value="36.87">That's the angle between south and the resultant. A bearing is measured clockwise from north, all the way round.</p>
+        <p class="mistake" data-value="53.13">That's the angle between west and the resultant. A bearing is measured clockwise from north, all the way round.</p>
+        <p class="mistake" data-value="143.13">That bearing points east of south. She ran west, so she is further round than south: add the angle to 180.</p>
+        <p class="mistake" data-value="233.13">You've added the angle from west. Add the angle between south and the resultant to 180 instead.</p>
+        <p class="mistake" data-value="323.13">That bearing points west of north. She ran south first, so she ends up south of the start.</p>
+        <p class="mistake" data-value="100">That's the size of her displacement, in m. The question asks for its bearing.</p>
+        <details class="hint"><summary>Hint</summary><p>Sketch the route and the resultant in your jotter. She ends up south and a bit west of the start.</p><details class="hint"><summary>Another hint</summary><p>Find the angle between south and the resultant: tan θ = 60/80.</p><details class="hint"><summary>Another hint</summary><p>Going clockwise from north, south is at 180°. She is past south, towards west, so add θ to 180°.</p></details></details></details>
+        <div class="q-explain">
+          <ul class="working">
+            <li>tan θ = <span class="frac"><span>60</span><span>80</span></span></li>
+            <li>θ = 37° west of south</li>
+            <li>bearing = 180 + 37 = 217</li>
+          </ul>
+          <p>Her displacement is 100 m on a bearing of 217.</p>
+        </div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">Free for teachers to use. No logins, no tracking.</div>
+  </footer>
+</body>
+</html>

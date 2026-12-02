@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projectiles · N5 · Sloss Physics</title>
+  <meta name="description" content="National 5 Physics starter (Dynamics · Projectile motion): constant horizontal velocity and constant vertical acceleration, horizontal distance, final vertical velocity and time of flight from a horizontal launch, and range and height from the areas under v–t graphs.">
+  <link rel="stylesheet" href="../../assets/css/main.css">
+  <link rel="stylesheet" href="../../assets/css/starter.css">
+  <script src="../../assets/js/starter.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../../index.html"><svg viewBox="0 0 34 22" aria-hidden="true"><path d="M2 11Q9.5-3 17 11T32 11" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Sloss<span>Physics</span></a>
+      <nav class="level-nav" aria-label="Levels">
+        <ul>
+          <li><a data-level="bge" href="../../bge/index.html">BGE</a></li>
+          <li><a data-level="n4" href="../../n4/index.html">N4</a></li>
+          <li><a data-level="n5" href="../index.html" aria-current="true">N5</a></li>
+          <li><a data-level="higher" href="../../higher/index.html">Higher</a></li>
+          <li><a data-level="ah" href="../../ah/index.html">AH</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap starter" data-level="n5">
+    <ol class="crumbs">
+      <li><a href="../../index.html">All levels</a></li>
+      <li><a href="../index.html">National 5 Physics</a></li>
+      <li><a href="index.html">Starters</a></li>
+      <li>Dynamics</li>
+    </ol>
+
+    <p class="spec-ref">N5 · Dynamics · Projectile motion</p>
+    <h1>Projectiles</h1>
+    <div class="lisc">
+      <p><strong>LI:</strong> I am learning to explain and calculate the motion of a projectile launched horizontally.</p>
+      <p><strong>SC:</strong> I can explain projectile motion as a constant horizontal velocity and a constant vertical acceleration · I can use v<sub>h</sub> = s/t and v<sub>v</sub> = u<sub>v</sub> + at · I can find the range and the height from the areas under v<sub>h</sub>–t and v<sub>v</sub>–t graphs.</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="timer" data-timer>
+        <select aria-label="Timer length">
+          <option value="5">5 min</option>
+          <option value="8" selected>8 min</option>
+          <option value="10">10 min</option>
+        </select>
+        <output class="timer-display">8:00</output>
+        <button type="button" class="tool" data-timer-toggle>Start</button>
+      </div>
+      <button type="button" class="tool" data-reset>Reset</button>
+    </div>
+
+      <div class="q q-mcq" data-qid="5h7e7">
+        <p class="q-prompt"><span class="q-num">1.</span>A ball rolls off the edge of a table. Air resistance can be ignored. What happens to the ball's horizontal velocity and vertical velocity as it falls?</p>
+        <div class="options">
+          <button type="button" class="option" data-correct>The horizontal velocity stays the same and the vertical velocity increases</button>
+          <button type="button" class="option" data-feedback="Once the ball leaves the table, no force acts on it sideways. What could slow it down horizontally?">The horizontal velocity decreases and the vertical velocity increases</button>
+          <button type="button" class="option" data-feedback="The ball's weight acts downwards on it the whole way down. An unbalanced force changes a velocity.">Both velocities stay the same</button>
+          <button type="button" class="option" data-feedback="The weight acts downwards, the same way the ball is falling. Does that speed up the fall or slow it down?">The horizontal velocity stays the same and the vertical velocity decreases</button>
+        </div>
+        <div class="q-explain">Once the ball leaves the table, the only force on it is its <strong>weight</strong>, acting downwards. Nothing acts sideways, so the <strong>horizontal velocity stays the same</strong>. The weight makes it accelerate downwards at 9.8 m s⁻², so the <strong>vertical velocity increases</strong>.</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-mcq" data-qid="5aoe4">
+        <p class="q-prompt"><span class="q-num">2.</span>A ball rolls off a table. A camera takes a photo of it every 0.10 s, and the photos are put together into one picture. Air resistance can be ignored. Which picture shows the ball's positions?</p>
+        <div class="options">
+          <button type="button" class="option" aria-label="Picture A: the gaps across are all the same and the gaps down are all the same, so the balls lie on a straight sloping line" data-feedback="Equal gaps downwards would mean the ball falls at a steady speed. Its weight makes it speed up as it falls."><svg class="circuit" viewBox="0 0 250 142" aria-hidden="true" style="max-width:250px;margin:0 auto"><rect x="0" y="14" width="34" height="6" fill="currentColor"/><path d="M8 20V137M0 137H250" fill="none" stroke="currentColor" stroke-width="2.5"/><g fill="currentColor"><circle cx="32" cy="8" r="6"/><circle cx="72" cy="32.5" r="6"/><circle cx="112" cy="57" r="6"/><circle cx="152" cy="81.5" r="6"/><circle cx="192" cy="106" r="6"/><circle cx="232" cy="130.5" r="6"/></g></svg><span>A</span></button>
+          <button type="button" class="option" aria-label="Picture B: the gaps across get smaller and the gaps down get bigger" data-feedback="The gaps across get smaller, so the ball is slowing down sideways. Does any force act on it sideways?"><svg class="circuit" viewBox="0 0 250 142" aria-hidden="true" style="max-width:250px;margin:0 auto"><rect x="0" y="14" width="34" height="6" fill="currentColor"/><path d="M8 20V137M0 137H250" fill="none" stroke="currentColor" stroke-width="2.5"/><g fill="currentColor"><circle cx="32" cy="8" r="6"/><circle cx="72" cy="12.9" r="6"/><circle cx="104" cy="27.6" r="6"/><circle cx="128" cy="52.1" r="6"/><circle cx="144" cy="86.4" r="6"/><circle cx="152" cy="130.5" r="6"/></g></svg><span>B</span></button>
+          <button type="button" class="option" aria-label="Picture C: the gaps across are all the same and the gaps down get smaller" data-feedback="The gaps downwards get smaller, so the ball is slowing down as it falls. Which way does its weight act?"><svg class="circuit" viewBox="0 0 250 142" aria-hidden="true" style="max-width:250px;margin:0 auto"><rect x="0" y="14" width="34" height="6" fill="currentColor"/><path d="M8 20V137M0 137H250" fill="none" stroke="currentColor" stroke-width="2.5"/><g fill="currentColor"><circle cx="32" cy="8" r="6"/><circle cx="72" cy="52.1" r="6"/><circle cx="112" cy="86.4" r="6"/><circle cx="152" cy="110.9" r="6"/><circle cx="192" cy="125.6" r="6"/><circle cx="232" cy="130.5" r="6"/></g></svg><span>C</span></button>
+          <button type="button" class="option" aria-label="Picture D: the gaps across are all the same and the gaps down get bigger, so the balls lie on a curve" data-correct><svg class="circuit" viewBox="0 0 250 142" aria-hidden="true" style="max-width:250px;margin:0 auto"><rect x="0" y="14" width="34" height="6" fill="currentColor"/><path d="M8 20V137M0 137H250" fill="none" stroke="currentColor" stroke-width="2.5"/><g fill="currentColor"><circle cx="32" cy="8" r="6"/><circle cx="72" cy="12.9" r="6"/><circle cx="112" cy="27.6" r="6"/><circle cx="152" cy="52.1" r="6"/><circle cx="192" cy="86.4" r="6"/><circle cx="232" cy="130.5" r="6"/></g></svg><span>D</span></button>
+        </div>
+        <details class="hint"><summary>Hint</summary><p>Look at the gaps across and the gaps down separately. Which one should stay the same, and which should grow?</p></details>
+        <div class="q-explain">In D the gaps across are all the same: the <strong>horizontal velocity is constant</strong>. The gaps down get bigger each time: the ball <strong>accelerates downwards</strong>. Put together, the two motions make the curved path.</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-mcq" data-qid="5mxnr">
+        <p class="q-prompt"><span class="q-num">3.</span>Ball A is dropped from the height of a table at the same moment as ball B is pushed off the table horizontally. Air resistance can be ignored. Which ball reaches the floor first?</p>
+        <figure class="figure">
+          <svg class="circuit" viewBox="0 0 320 175" role="img" aria-label="A table. Ball A is dropped from beside the left edge of the table and falls straight down. Ball B leaves the right edge of the table moving sideways and follows a curved path to the floor, landing further away.">
+            <rect x="88" y="50" width="104" height="7" fill="currentColor"/>
+            <path class="wire" d="M96 57V166M184 57V166M10 166H315"/>
+            <circle cx="72" cy="43" r="7" fill="currentColor"/>
+            <circle cx="190" cy="43" r="7" fill="currentColor"/>
+            <path d="M72 54V158M198 43Q241 43 284 158" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="6 5"/>
+            <path class="wire" d="M182 22H210"/>
+            <path d="M-5 -4.5L5 0L-5 4.5Z" fill="currentColor" transform="translate(212 22)"/>
+            <text class="label" x="50" y="49" text-anchor="middle">A</text>
+            <text class="label" x="168" y="27" text-anchor="middle">B</text>
+          </svg>
+        </figure>
+        <div class="options">
+          <button type="button" class="option" data-feedback="Ball B travels further, but moving sideways doesn't make it take longer to fall. Its horizontal motion and its vertical motion don't affect each other.">Ball A</button>
+          <button type="button" class="option" data-feedback="Moving sideways doesn't make ball B fall any faster. Both balls start with no vertical velocity.">Ball B</button>
+          <button type="button" class="option" data-correct>They reach the floor at the same time</button>
+        </div>
+        <div class="q-explain">Both balls start with <strong>no vertical velocity</strong>, and both accelerate downwards at 9.8 m s⁻². So they fall the same height in the same time and <strong>land together</strong>. Ball B also moves sideways at a steady speed, so it lands further away.</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-input" data-qid="5ik64" data-answer="0.96" data-v-answer="v * t"
+        data-vary="what, from, vlo, vhi, vby, tlo, thi, tby = A marble rolls off a table, table, 1.0, 3.0, 0.1, 0.35, 0.50, 0.05 | A stone is thrown horizontally from a bridge, bridge, 4.0, 12, 0.5, 1.2, 2.0, 0.1 | A food parcel is dropped from a plane flying horizontally, plane, 40, 70, 5, 3.0, 5.0, 0.5; v = vlo..vhi by vby; t = tlo..thi by tby; keep nice(v, 2) && abs(sf(v * t, 2) - v * t) <= 0.005 * v * t && abs(v / t - 9.8 * t) > 0.1 * 9.8 * t && abs(v - 9.8) > 0.5">
+        <p class="q-prompt"><span class="q-num">4.</span><span data-v="what">A marble rolls off a table</span>. It leaves the <span data-v="from">table</span> with a horizontal velocity of <span data-v="v|2sf">2.4</span> m s⁻¹ and lands <span data-v="t|2sf">0.40</span> s later. Air resistance can be ignored. Calculate the horizontal distance it travels before it lands.</p>
+        <div class="answer-row">
+          <label class="answer-label" for="pj-range">s =</label>
+          <input class="answer" id="pj-range" type="text" inputmode="decimal" autocomplete="off">
+          <span class="answer-unit">m</span>
+          <button type="button" class="tool q-check">Check</button>
+        </div>
+        <p class="mistake" data-value="6" data-v-value="v / t">You've divided the velocity by the time. Rearrange v<sub>h</sub> = s/t to get s on its own.</p>
+        <p class="mistake" data-value="0.167" data-v-value="t / v">You've divided the time by the velocity. Rearrange v<sub>h</sub> = s/t to get s on its own.</p>
+        <p class="mistake" data-value="3.92" data-v-value="9.8 * t">That's the vertical velocity when it lands. The horizontal distance comes from the horizontal velocity, which stays the same.</p>
+        <details class="hint"><summary>Hint</summary><p>Which relationship links horizontal velocity, horizontal distance and time?</p><details class="hint"><summary>Another hint</summary><p>v<sub>h</sub> = s/t. The horizontal velocity is <span data-v="v|2sf">2.4</span> m s⁻¹ and the time is <span data-v="t|2sf">0.40</span> s.</p><details class="hint"><summary>Another hint</summary><p>Put in the numbers, then multiply both sides by <span data-v="t|2sf">0.40</span> to get s on its own.</p></details></details></details>
+        <div class="q-explain">
+          <ul class="working">
+            <li>v<sub>h</sub> = <span class="frac"><span>s</span><span>t</span></span></li>
+            <li><span data-v="v|2sf">2.4</span> = <span class="frac"><span>s</span><span><span data-v="t|2sf">0.40</span></span></span></li>
+            <li>s = <span data-v="v * t|2sf">0.96</span> m</li>
+          </ul>
+        </div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-input" data-qid="5v1ke" data-answer="8.82" data-v-answer="9.8 * t"
+        data-vary="what, tlo, thi = A ball is kicked horizontally off the top of a wall, 0.50, 0.90 | A ball is thrown horizontally out of an upstairs window, 0.85, 0.95 | A ball rolls horizontally off a flat roof, 0.80, 0.95; vh = 2.0..8.0 by 0.5; t = tlo..thi by 0.05; keep abs(sf(9.8 * t, 2) - 9.8 * t) <= 0.005 * 9.8 * t && abs(vh - 9.8 * t) > 0.1 * 9.8 * t && abs(vh + 9.8 * t - 9.8 / t) > 0.05 * 9.8 / t && abs(vh + 9.8 * t - 9.8) > 0.3">
+        <p class="q-prompt"><span class="q-num">5.</span><span data-v="what">A ball is kicked horizontally off the top of a wall</span> at <span data-v="vh">3.0</span> m s⁻¹. It lands <span data-v="t">0.90</span> s later. Air resistance can be ignored. Calculate its vertical velocity just before it lands.</p>
+        <div class="answer-row">
+          <label class="answer-label" for="pj-vv">v<sub>v</sub> =</label>
+          <input class="answer" id="pj-vv" type="text" inputmode="decimal" autocomplete="off">
+          <span class="answer-unit">m s⁻¹</span>
+          <button type="button" class="tool q-check">Check</button>
+        </div>
+        <p class="mistake" data-value="11.82" data-v-value="vh + 9.8 * t">The ball is launched horizontally, so its initial vertical velocity u<sub>v</sub> is 0. The velocity in the question is horizontal.</p>
+        <p class="mistake" data-value="3" data-v-value="vh">That's the horizontal velocity, which stays the same during the flight. The question asks for the vertical velocity.</p>
+        <p class="mistake" data-value="10.89" data-v-value="9.8 / t">You've divided the acceleration by the time. In v<sub>v</sub> = u<sub>v</sub> + at, a and t are multiplied.</p>
+        <p class="mistake" data-value="0.0918" data-v-value="t / 9.8">You've divided the time by the acceleration. In v<sub>v</sub> = u<sub>v</sub> + at, a and t are multiplied.</p>
+        <p class="mistake" data-value="9.8">That's the acceleration. Use it in v<sub>v</sub> = u<sub>v</sub> + at to find the vertical velocity.</p>
+        <p class="mistake" data-value="2.7" data-v-value="vh * t">That's the horizontal distance the ball travels. The question asks for its vertical velocity.</p>
+        <details class="hint"><summary>Hint</summary><p>The ball is launched horizontally. What is its initial vertical velocity, u<sub>v</sub>?</p><details class="hint"><summary>Another hint</summary><p>Use v<sub>v</sub> = u<sub>v</sub> + at, with u<sub>v</sub> = 0 and a = 9.8 m s⁻².</p><details class="hint"><summary>Another hint</summary><p>The time is <span data-v="t">0.90</span> s. The horizontal velocity isn't needed.</p></details></details></details>
+        <div class="q-explain">
+          <ul class="working">
+            <li>v<sub>v</sub> = u<sub>v</sub> + at</li>
+            <li>v<sub>v</sub> = 0 + 9.8 × <span data-v="t">0.90</span></li>
+            <li>v<sub>v</sub> = <span data-v="9.8 * t|2sf">8.8</span> m s⁻¹</li>
+          </ul>
+        </div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-match" data-qid="5eum2">
+        <p class="q-prompt"><span class="q-num">6.</span>A ball is launched horizontally from a cliff. Air resistance can be ignored. Sort each quantity by what happens to it while the ball is in the air.</p>
+        <div class="match is-sort">
+          <p class="match-hint">Drag each quantity into a group, or tap a quantity and then its group.</p>
+          <div class="match-items">
+            <button type="button" class="match-item is-text" data-key="up" data-label="Increases" data-feedback="The ball's weight makes it accelerate downwards, so it falls faster and faster.">Vertical velocity</button>
+            <button type="button" class="match-item is-text" data-key="same" data-label="Stays the same" data-feedback="No force acts on the ball sideways, so nothing changes its horizontal velocity.">Horizontal velocity</button>
+            <button type="button" class="match-item is-text" data-key="down" data-label="Decreases" data-feedback="The ball is falling the whole time, so it gets closer to the ground.">Height above the ground</button>
+            <button type="button" class="match-item is-text" data-key="same" data-label="Stays the same" data-feedback="The ball accelerates downwards at 9.8 m s⁻² for the whole flight. Its velocity changes, but its acceleration doesn't.">Vertical acceleration</button>
+            <button type="button" class="match-item is-text" data-key="up" data-label="Increases" data-feedback="The ball keeps moving forward the whole time, so it gets further from the cliff.">Horizontal distance from the cliff</button>
+            <button type="button" class="match-item is-text" data-key="same" data-label="Stays the same" data-feedback="The ball's mass and the gravitational field strength don't change during the flight.">Weight of the ball</button>
+          </div>
+          <div class="match-targets">
+            <button type="button" class="match-target" data-key="up">Increases</button>
+            <button type="button" class="match-target" data-key="down">Decreases</button>
+            <button type="button" class="match-target" data-key="same">Stays the same</button>
+          </div>
+        </div>
+        <div class="q-explain">The only force on the ball is its <strong>weight</strong>, which stays the same. So it has a <strong>constant horizontal velocity</strong> and a <strong>constant vertical acceleration</strong> of 9.8 m s⁻² downwards: its vertical velocity increases as it falls.</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-mcq" data-qid="5kcpa">
+        <p class="q-prompt"><span class="q-num">7.</span>These graphs are for a ball launched horizontally from a cliff. It lands 2.0 s later. How far does the ball travel horizontally?</p>
+        <figure class="figure">
+          <svg class="circuit" viewBox="0 0 600 240" style="max-width:600px" role="img" aria-label="Two graphs. Left: horizontal velocity against time, a flat line at 6.0 metres per second from 0 to 2.0 seconds. Right: vertical velocity against time, a straight line from the origin up to 19.6 metres per second at 2.0 seconds.">
+            <path class="wire" d="M70 22V200H285M370 22V200H585"/>
+            <path class="wire" d="M70 80H250M370 200L550 44" style="stroke-width:3.5"/>
+            <path d="M250 80V200M550 44V200M370 44H550" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="5 4"/>
+            <path d="M160 200V206M460 200V206" fill="none" stroke="currentColor" stroke-width="2"/>
+            <g fill="currentColor" font-size="15" text-anchor="middle"><text x="70" y="220">0</text><text x="160" y="220">1.0</text><text x="250" y="220">2.0</text><text x="370" y="220">0</text><text x="460" y="220">1.0</text><text x="550" y="220">2.0</text></g>
+            <g fill="currentColor" font-size="15" text-anchor="end"><text x="62" y="205">0</text><text x="62" y="85">6.0</text><text x="362" y="205">0</text><text x="362" y="49">19.6</text></g>
+            <g fill="currentColor" font-size="15" text-anchor="middle"><text x="178" y="238">time (s)</text><text x="478" y="238">time (s)</text></g>
+            <text class="label" transform="rotate(-90)" x="-111" y="22" text-anchor="middle" style="font-size:15px;font-weight:400">horizontal velocity (m s⁻¹)</text>
+            <text class="label" transform="rotate(-90)" x="-111" y="312" text-anchor="middle" style="font-size:15px;font-weight:400">vertical velocity (m s⁻¹)</text>
+          </svg>
+        </figure>
+        <div class="options">
+          <button type="button" class="option" data-feedback="That's the area under the vertical velocity graph: the height the ball falls. Which graph is about the horizontal motion?">19.6 m</button>
+          <button type="button" class="option" data-correct>12 m</button>
+          <button type="button" class="option" data-feedback="6.0 m s⁻¹ is the horizontal velocity. The distance is the area under the horizontal velocity graph, and that area is a rectangle.">6.0 m</button>
+          <button type="button" class="option" data-feedback="You've divided 6.0 by 2.0. The area of a rectangle is its height multiplied by its width.">3.0 m</button>
+        </div>
+        <details class="hint"><summary>Hint</summary><p>The horizontal distance is the area under one of these graphs. Which one?</p></details>
+        <div class="q-explain">The horizontal distance (the range) is the <strong>area under the v<sub>h</sub>–t graph</strong>: a rectangle, 6.0 × 2.0 = <strong>12 m</strong>. That is the same as using v<sub>h</sub> = s/t. The area under the v<sub>v</sub>–t graph is the height it falls.</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-input" data-qid="547r1" data-answer="44.1" data-v-answer="4.9 * t * t"
+        data-vary="t = 1.5 | 2.3 | 2.6 | 3.0 | 3.1 | 3.2 | 3.5">
+        <p class="q-prompt"><span class="q-num">8.</span>A stone is thrown horizontally from the top of a cliff and lands in the sea. This graph shows its vertical velocity during the flight. Air resistance can be ignored. Calculate the height of the cliff.</p>
+        <figure class="figure">
+          <svg class="circuit" viewBox="0 0 345 260" role="img" aria-label="Graph of vertical velocity against time. A straight line from the origin up to 29.4 metres per second at 3.0 seconds." data-vt-aria-label="Graph of vertical velocity against time. A straight line from the origin up to {9.8 * t|3sf} metres per second at {t} seconds.">
+            <path class="wire" d="M70 22V210H330"/>
+            <path class="wire" d="M70 210L300 50" style="stroke-width:3.5"/>
+            <path d="M300 50V210M70 50H300" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="5 4"/>
+            <g fill="currentColor" font-size="15"><text x="70" y="230" text-anchor="middle">0</text><text x="300" y="230" text-anchor="middle" data-v="t">3.0</text><text x="62" y="215" text-anchor="end">0</text><text x="62" y="55" text-anchor="end" data-v="9.8 * t|3sf">29.4</text></g>
+            <text x="185" y="252" fill="currentColor" font-size="15" text-anchor="middle">time (s)</text>
+            <text class="label" transform="rotate(-90)" x="-120" y="22" text-anchor="middle" style="font-size:15px;font-weight:400">vertical velocity (m s⁻¹)</text>
+          </svg>
+        </figure>
+        <div class="answer-row">
+          <label class="answer-label" for="pj-height">height =</label>
+          <input class="answer" id="pj-height" type="text" inputmode="decimal" autocomplete="off">
+          <span class="answer-unit">m</span>
+          <button type="button" class="tool q-check">Check</button>
+        </div>
+        <p class="mistake" data-value="88.2" data-v-value="9.8 * t * t">You've multiplied the velocity by the time. The area under this line is a triangle, so don't forget the ½.</p>
+        <p class="mistake" data-value="9.8">That's the gradient of the graph: the acceleration. The height is the area under the graph.</p>
+        <p class="mistake" data-value="29.4" data-v-value="9.8 * t">That's the vertical velocity when the stone lands. The height is the area under the graph.</p>
+        <p class="mistake" data-value="0.102" data-v-value="1 / 9.8">You've divided the time by the velocity. The height is the area under the graph.</p>
+        <details class="hint"><summary>Hint</summary><p>The height the stone falls is the area under the v<sub>v</sub>–t graph.</p><details class="hint"><summary>Another hint</summary><p>The area under the line is a triangle: ½ × base × height.</p><details class="hint"><summary>Another hint</summary><p>The base is <span data-v="t">3.0</span> s and the height of the triangle is <span data-v="9.8 * t|3sf">29.4</span> m s⁻¹.</p></details></details></details>
+        <div class="q-explain">
+          <ul class="working">
+            <li>height = area under v<sub>v</sub>–t graph</li>
+            <li>height = ½ × <span data-v="t">3.0</span> × <span data-v="9.8 * t|3sf">29.4</span></li>
+            <li>height = <span data-v="4.9 * t * t|2sf">44</span> m</li>
+          </ul>
+        </div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-input q-challenge" data-qid="598ef" data-answer="1.5">
+        <p class="q-prompt"><span class="q-tag">Challenge</span><span class="q-num">9.</span>A marble rolls off a table and lands 0.60 m from the foot of the table. Just before it lands, its vertical velocity is 3.92 m s⁻¹. Air resistance can be ignored. Calculate the horizontal velocity of the marble as it leaves the table.</p>
+        <div class="answer-row">
+          <label class="answer-label" for="pj-challenge">v<sub>h</sub> =</label>
+          <input class="answer" id="pj-challenge" type="text" inputmode="decimal" autocomplete="off">
+          <span class="answer-unit">m s⁻¹</span>
+          <button type="button" class="tool q-check">Check</button>
+        </div>
+        <p class="mistake" data-value="0.4">That's the time the marble is in the air. Now use it to find the horizontal velocity.</p>
+        <p class="mistake" data-value="0.153">You've divided the distance by the vertical velocity. Use the vertical velocity to find the time first.</p>
+        <p class="mistake" data-value="0.24">Check the time: rearrange v<sub>v</sub> = u<sub>v</sub> + at to get t on its own. Then divide the distance by the time.</p>
+        <p class="mistake" data-value="0.0156">Check the time: rearrange v<sub>v</sub> = u<sub>v</sub> + at to get t on its own. Then divide the distance by the time.</p>
+        <p class="mistake" data-value="0.667">You've divided the time by the distance. v<sub>h</sub> = s/t: the distance goes on top.</p>
+        <p class="mistake" data-value="3.92">That's the vertical velocity. The horizontal velocity stays the same during the flight, and you need the time to find it.</p>
+        <details class="hint"><summary>Hint</summary><p>You need the time the marble is in the air. Which relationship gives it from the vertical velocity?</p><details class="hint"><summary>Another hint</summary><p>v<sub>v</sub> = u<sub>v</sub> + at, with u<sub>v</sub> = 0 and a = 9.8 m s⁻²: 3.92 = 0 + 9.8 × t.</p><details class="hint"><summary>Another hint</summary><p>Once you have the time, use v<sub>h</sub> = s/t with the horizontal distance.</p></details></details></details>
+        <div class="q-explain">
+          <ul class="working">
+            <li>v<sub>v</sub> = u<sub>v</sub> + at</li>
+            <li>3.92 = 0 + 9.8 × t, so t = 0.40 s</li>
+            <li>v<sub>h</sub> = <span class="frac"><span>s</span><span>t</span></span></li>
+            <li>v<sub>h</sub> = <span class="frac"><span>0.60</span><span>0.40</span></span></li>
+            <li>v<sub>h</sub> = 1.5 m s⁻¹</li>
+          </ul>
+          <p>The vertical motion gives the time in the air, and the horizontal motion uses that same time.</p>
+        </div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">Free for teachers to use. No logins, no tracking.</div>
+  </footer>
+</body>
+</html>

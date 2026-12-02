@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Weight, mass and g · N5 · Sloss Physics</title>
+  <meta name="description" content="National 5 Physics starter (Dynamics · Newton's laws): mass, weight and gravitational field strength, W = mg on Earth, the Moon and other planets with the data sheet values, rearranging for m and g, and finding a planet from g.">
+  <link rel="stylesheet" href="../../assets/css/main.css">
+  <link rel="stylesheet" href="../../assets/css/starter.css">
+  <script src="../../assets/js/starter.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../../index.html"><svg viewBox="0 0 34 22" aria-hidden="true"><path d="M2 11Q9.5-3 17 11T32 11" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Sloss<span>Physics</span></a>
+      <nav class="level-nav" aria-label="Levels">
+        <ul>
+          <li><a data-level="bge" href="../../bge/index.html">BGE</a></li>
+          <li><a data-level="n4" href="../../n4/index.html">N4</a></li>
+          <li><a data-level="n5" href="../index.html" aria-current="true">N5</a></li>
+          <li><a data-level="higher" href="../../higher/index.html">Higher</a></li>
+          <li><a data-level="ah" href="../../ah/index.html">AH</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap starter" data-level="n5">
+    <ol class="crumbs">
+      <li><a href="../../index.html">All levels</a></li>
+      <li><a href="../index.html">National 5 Physics</a></li>
+      <li><a href="index.html">Starters</a></li>
+      <li>Dynamics</li>
+    </ol>
+
+    <p class="spec-ref">N5 · Dynamics · Newton's laws</p>
+    <h1>Weight, mass and g</h1>
+    <div class="lisc">
+      <p><strong>LI:</strong> I am learning to use W = mg on Earth and in other places.</p>
+      <p><strong>SC:</strong> I can say how mass and weight are different · I can use W = mg with the data sheet values of g · I can rearrange W = mg to find m or g · I can find a planet from its value of g.</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="timer" data-timer>
+        <select aria-label="Timer length">
+          <option value="5">5 min</option>
+          <option value="8" selected>8 min</option>
+          <option value="10">10 min</option>
+        </select>
+        <output class="timer-display">8:00</output>
+        <button type="button" class="tool" data-timer-toggle>Start</button>
+      </div>
+      <button type="button" class="tool" data-reset>Reset</button>
+    </div>
+
+      <div class="q q-match" data-qid="5vkr5">
+        <p class="q-prompt"><span class="q-num">1.</span>Sort each statement: is it about mass, weight or gravitational field strength?</p>
+        <div class="match is-sort">
+          <p class="match-hint">Drag each statement into a group, or tap a statement and then its group.</p>
+          <div class="match-items">
+            <button type="button" class="match-item is-text" data-key="w" data-label="Weight" data-feedback="Newtons are the unit of force. Which of the three is a force?">A force, measured in newtons (N)</button>
+            <button type="button" class="match-item is-text" data-key="g" data-label="Gravitational field strength" data-feedback="This unit is newtons per kilogram. Which quantity tells you the newtons on each kilogram?">Measured in newtons per kilogram (N kg⁻¹)</button>
+            <button type="button" class="match-item is-text" data-key="m" data-label="Mass" data-feedback="Which of the three is measured in kilograms?">Measured in kilograms (kg)</button>
+            <button type="button" class="match-item is-text" data-key="w" data-label="Weight" data-feedback="This is the pull of gravity on an object. Which quantity is that force?">The pull of a planet on an object, towards its centre</button>
+            <button type="button" class="match-item is-text" data-key="m" data-label="Mass" data-feedback="The amount of matter in an object doesn't depend on where it is. Which quantity is that?">The same on the Earth, the Moon and Mars</button>
+            <button type="button" class="match-item is-text" data-key="g" data-label="Gravitational field strength" data-feedback="This is the weight of each kilogram. Which quantity is weight divided by mass?">The weight of each kilogram of mass</button>
+          </div>
+          <div class="match-targets">
+            <button type="button" class="match-target" data-key="m">Mass</button>
+            <button type="button" class="match-target" data-key="w">Weight</button>
+            <button type="button" class="match-target" data-key="g">Gravitational field strength</button>
+          </div>
+        </div>
+        <div class="q-explain"><strong>Mass</strong> (kg) is the same everywhere. <strong>Weight</strong> (N) is a force, the pull of gravity. <strong>Gravitational field strength</strong> g (N kg⁻¹) is the weight per kilogram, so W = mg.</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-mcq" data-qid="54mey">
+        <p class="q-prompt"><span class="q-num">2.</span>An astronaut has a mass of 75 kg on Earth. She travels to Mars, where g is 3.7 N kg⁻¹. What is her mass on Mars?</p>
+        <div class="options">
+          <button type="button" class="option" data-feedback="Her weight is smaller on Mars, but her mass is the amount of matter in her body. Does that change when she travels?">28 kg</button>
+          <button type="button" class="option" data-correct>75 kg</button>
+          <button type="button" class="option" data-feedback="75 × 3.7 is her weight on Mars, a force in newtons. The question asks for her mass.">280 kg</button>
+          <button type="button" class="option" data-feedback="75 × 9.8 is her weight on Earth, a force in newtons. The question asks for her mass.">735 kg</button>
+        </div>
+        <div class="q-explain">Mass is the amount of matter in her body, so it is <strong>75 kg everywhere</strong>. Her weight changes: on Mars it is 75 × 3.7 = 280 N, much less than on Earth.</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-input" data-qid="56zfb" data-answer="4.9" data-v-answer="m / 1000 * 9.8"
+        data-vary="what, m = bag of sugar, 500 | football, 430 | pineapple, 900 | tin of soup, 400 | can of cola, 350 | hardback book, 800">
+        <p class="q-prompt"><span class="q-num">3.</span><span data-v="what|A">A bag of sugar</span> has a mass of <span data-v="m">500</span> g. Calculate its weight on Earth.</p>
+        <div class="answer-row">
+          <label class="answer-label" for="wm-earth">W =</label>
+          <input class="answer" id="wm-earth" type="text" inputmode="decimal" autocomplete="off">
+          <span class="answer-unit">N</span>
+          <button type="button" class="tool q-check">Check</button>
+        </div>
+        <p class="mistake" data-value="4900" data-v-value="m * 9.8">Have you changed grams into kilograms? There are 1000 g in 1 kg.</p>
+        <p class="mistake" data-value="51" data-v-value="m / 9.8">You've divided, and the mass is still in grams. In W = mg, multiply the mass in kilograms by g.</p>
+        <p class="mistake" data-value="0.051" data-v-value="m / 1000 / 9.8">You've divided the mass by g. In W = mg, multiply them.</p>
+        <p class="mistake" data-value="19.6" data-v-value="9.8 / (m / 1000)">You've divided g by the mass. In W = mg, multiply them.</p>
+        <p class="mistake" data-value="0.5" data-v-value="m / 1000">That's the mass in kilograms. Weight is a force: use W = mg.</p>
+        <details class="hint"><summary>Hint</summary><p>Which relationship links weight, mass and gravitational field strength?</p><details class="hint"><summary>Another hint</summary><p>W = mg. The mass is <span data-v="m">500</span> × 10⁻³ kg and g on Earth is 9.8 N kg⁻¹.</p><details class="hint"><summary>Another hint</summary><p>W is already on its own, so put the numbers in and multiply.</p></details></details></details>
+        <div class="q-explain">
+          <ul class="working">
+            <li>W = mg</li>
+            <li>W = <span data-v="m">500</span> × 10⁻³ × 9.8</li>
+            <li>W = <span data-v="m / 1000 * 9.8|2sf">4.9</span> N</li>
+          </ul>
+        </div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-input" data-qid="5vhif" data-answer="3330" data-v-answer="m * g"
+        data-vary="what = space probe | rover | lander; place, g = Mars, 3.7 | the Moon, 1.6 | Venus, 8.9 | Mercury, 3.7; m = 200..1000 by 50; keep abs(sf(m * g, 2) - m * g) <= 0.01 * m * g">
+        <p class="q-prompt"><span class="q-num">4.</span>A <span data-v="what">space probe</span> with a mass of <span data-v="m">900</span> kg lands on <span data-v="place">Mars</span>. Use the table to calculate its weight on <span data-v="place">Mars</span>.</p>
+        <table class="data-table">
+          <tbody>
+            <tr><th scope="row">Place</th><td>Earth</td><td>Mercury</td><td>Venus</td><td>Mars</td><td>Moon</td></tr>
+            <tr><th scope="row">g (N kg⁻¹)</th><td>9.8</td><td>3.7</td><td>8.9</td><td>3.7</td><td>1.6</td></tr>
+          </tbody>
+        </table>
+        <div class="answer-row">
+          <label class="answer-label" for="wm-planet">W =</label>
+          <input class="answer" id="wm-planet" type="text" inputmode="decimal" autocomplete="off">
+          <span class="answer-unit">N</span>
+          <button type="button" class="tool q-check">Check</button>
+        </div>
+        <p class="mistake" data-value="8820" data-v-value="m * 9.8">You've used g on Earth (9.8 N kg⁻¹). The <span data-v="what">space probe</span> is on <span data-v="place">Mars</span>: find its g in the table.</p>
+        <p class="mistake" data-value="243" data-v-value="m / g">You've divided the mass by g. In W = mg, multiply them.</p>
+        <p class="mistake" data-value="0.00411" data-v-value="g / m">You've divided g by the mass. In W = mg, multiply them.</p>
+        <p class="mistake" data-value="900" data-v-value="m">That's the mass, in kilograms. Weight is a force: use W = mg.</p>
+        <details class="hint"><summary>Hint</summary><p>Which relationship links weight, mass and gravitational field strength?</p><details class="hint"><summary>Another hint</summary><p>W = mg. Find g on <span data-v="place">Mars</span> in the table, not g on Earth.</p><details class="hint"><summary>Another hint</summary><p>Multiply the mass by g on <span data-v="place">Mars</span>.</p></details></details></details>
+        <div class="q-explain">
+          <ul class="working">
+            <li>W = mg</li>
+            <li>W = <span data-v="m">900</span> × <span data-v="g">3.7</span></li>
+            <li>W = <span data-v="m * g|2sf">3300</span> N</li>
+          </ul>
+        </div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-input" data-qid="5unwe" data-answer="150" data-v-answer="W / g"
+        data-vary="place, g = the Moon, 1.6 | Mars, 3.7; W = 150..750 by 10; keep W / g >= 100 && W / g <= 200; keep abs(sf(W / g, 2) - W / g) <= 0.005 * W / g">
+        <p class="q-prompt"><span class="q-num">5.</span>An astronaut in her spacesuit weighs <span data-v="W">240</span> N on <span data-v="place">the Moon</span>, where g is <span data-v="g">1.6</span> N kg⁻¹. Calculate the mass of the astronaut and her spacesuit.</p>
+        <div class="answer-row">
+          <label class="answer-label" for="wm-mass">m =</label>
+          <input class="answer" id="wm-mass" type="text" inputmode="decimal" autocomplete="off">
+          <span class="answer-unit">kg</span>
+          <button type="button" class="tool q-check">Check</button>
+        </div>
+        <p class="mistake" data-value="384" data-v-value="W * g">You've multiplied. Rearrange W = mg to get m on its own.</p>
+        <p class="mistake" data-value="24.5" data-v-value="W / 9.8">You've used g on Earth (9.8 N kg⁻¹). She is on <span data-v="place">the Moon</span>.</p>
+        <p class="mistake" data-value="0.00667" data-v-value="g / W">You've divided g by the weight. It's the other way round: m = W/g.</p>
+        <p class="mistake" data-value="240" data-v-value="W">That's her weight, a force in newtons. Use W = mg to find her mass in kilograms.</p>
+        <details class="hint"><summary>Hint</summary><p>Which relationship links weight, mass and gravitational field strength?</p><details class="hint"><summary>Another hint</summary><p>W = mg. Put in the numbers: <span data-v="W">240</span> = m × <span data-v="g">1.6</span>.</p><details class="hint"><summary>Another hint</summary><p>To get m on its own, divide both sides by <span data-v="g">1.6</span>.</p></details></details></details>
+        <div class="q-explain">
+          <ul class="working">
+            <li>W = mg</li>
+            <li><span data-v="W">240</span> = m × <span data-v="g">1.6</span></li>
+            <li>m = <span data-v="W / g|2sf">150</span> kg</li>
+          </ul>
+        </div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-mcq" data-qid="5fksb">
+        <p class="q-prompt"><span class="q-num">6.</span>A probe with a mass of 50 kg lands on a planet. Its weight there is 445 N. Use the table to find which planet it is on.</p>
+        <table class="data-table">
+          <tbody>
+            <tr><th scope="row">Planet</th><td>Earth</td><td>Mars</td><td>Neptune</td><td>Saturn</td><td>Uranus</td><td>Venus</td></tr>
+            <tr><th scope="row">g (N kg⁻¹)</th><td>9.8</td><td>3.7</td><td>11.2</td><td>10.4</td><td>8.7</td><td>8.9</td></tr>
+          </tbody>
+        </table>
+        <div class="options">
+          <button type="button" class="option" data-feedback="Uranus has g = 8.7 N kg⁻¹, which is close. Work out g = W/m carefully and look again.">Uranus</button>
+          <button type="button" class="option" data-feedback="Earth has g = 9.8 N kg⁻¹. Work out g for this planet with W = mg.">Earth</button>
+          <button type="button" class="option" data-correct>Venus</button>
+          <button type="button" class="option" data-feedback="Neptune has g = 11.2 N kg⁻¹. Did you divide the mass by the weight? g = W/m.">Neptune</button>
+        </div>
+        <details class="hint"><summary>Hint</summary><p>Rearrange W = mg to find g, then find that value in the table.</p></details>
+        <div class="q-explain">
+          <ul class="working">
+            <li>W = mg</li>
+            <li>445 = 50 × g</li>
+            <li>g = 8.9 N kg⁻¹</li>
+          </ul>
+          <p>On the data sheet, g = 8.9 N kg⁻¹ is <strong>Venus</strong>.</p>
+        </div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-mcq" data-qid="5mmg8">
+        <p class="q-prompt"><span class="q-num">7.</span>Sam says, "I weigh 60 kg." Which of these is the correct way to say it, on Earth?</p>
+        <div class="options">
+          <button type="button" class="option" data-correct>My mass is 60 kg, so my weight is about 590 N.</button>
+          <button type="button" class="option" data-feedback="60 kg is a mass. To find the weight in newtons, use W = mg.">My weight is 60 N.</button>
+          <button type="button" class="option" data-feedback="Mass is measured in kilograms. Newtons are for forces, like weight.">My mass is 590 N.</button>
+          <button type="button" class="option" data-feedback="Weight is a force, so it is measured in newtons. And W = mg multiplies the mass by g.">My weight is 6.1 kg.</button>
+        </div>
+        <div class="q-explain">Kilograms measure <strong>mass</strong>. Weight is a <strong>force</strong> in newtons: W = mg = 60 × 9.8 = 588 N, about 590 N.</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-input q-challenge" data-qid="5kblq" data-answer="222" data-v-answer="WE / 9.8 * g"
+        data-vary="what = robot | rover | probe; place, g = Mars, 3.7 | the Moon, 1.6 | Venus, 8.9 | Mercury, 3.7; WE = 392..1176 by 49; keep abs(sf(WE / 9.8 * g, 2) - WE / 9.8 * g) <= 0.01 * WE / 9.8 * g">
+        <p class="q-prompt"><span class="q-tag">Challenge</span><span class="q-num">8.</span>A <span data-v="what">robot</span> weighs <span data-v="WE">588</span> N on Earth. It is sent to <span data-v="place">Mars</span>. Use the table to calculate its weight on <span data-v="place">Mars</span>.</p>
+        <table class="data-table">
+          <tbody>
+            <tr><th scope="row">Place</th><td>Earth</td><td>Mercury</td><td>Venus</td><td>Mars</td><td>Moon</td></tr>
+            <tr><th scope="row">g (N kg⁻¹)</th><td>9.8</td><td>3.7</td><td>8.9</td><td>3.7</td><td>1.6</td></tr>
+          </tbody>
+        </table>
+        <div class="answer-row">
+          <label class="answer-label" for="wm-robot">W =</label>
+          <input class="answer" id="wm-robot" type="text" inputmode="decimal" autocomplete="off">
+          <span class="answer-unit">N</span>
+          <button type="button" class="tool q-check">Check</button>
+        </div>
+        <p class="mistake" data-value="2176" data-v-value="WE * g">You've used the weight as if it were the mass. Find the mass first, from its weight on Earth.</p>
+        <p class="mistake" data-value="588" data-v-value="WE">That's its weight on Earth. On <span data-v="place">Mars</span> g is different, so the weight changes.</p>
+        <p class="mistake" data-value="60" data-v-value="WE / 9.8">That's its mass, which is the same everywhere. Now use it to find the weight on <span data-v="place">Mars</span>.</p>
+        <p class="mistake" data-value="159" data-v-value="WE / g">You've divided the weight on Earth by g on <span data-v="place">Mars</span>. Find the mass with g on Earth first.</p>
+        <p class="mistake" data-value="1557" data-v-value="WE * 9.8 / g">Your weight has gone up. g on <span data-v="place">Mars</span> is smaller than on Earth, so the weight should go down.</p>
+        <details class="hint"><summary>Hint</summary><p>The mass is the same everywhere. Find it first from the weight on Earth.</p><details class="hint"><summary>Another hint</summary><p>W = mg on Earth: <span data-v="WE">588</span> = m × 9.8.</p><details class="hint"><summary>Another hint</summary><p>Now use W = mg again, with the same mass and g on <span data-v="place">Mars</span> from the table.</p></details></details></details>
+        <div class="q-explain">
+          <ul class="working">
+            <li>W = mg</li>
+            <li><span data-v="WE">588</span> = m × 9.8, so m = <span data-v="WE / 9.8|g">60</span> kg</li>
+            <li>W = mg</li>
+            <li>W = <span data-v="WE / 9.8|g">60</span> × <span data-v="g">3.7</span></li>
+            <li>W = <span data-v="WE / 9.8 * g|2sf">220</span> N</li>
+          </ul>
+          <p>The mass stays the same. The weight changes because g on <span data-v="place">Mars</span> is different.</p>
+        </div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">Free for teachers to use. No logins, no tracking.</div>
+  </footer>
+</body>
+</html>

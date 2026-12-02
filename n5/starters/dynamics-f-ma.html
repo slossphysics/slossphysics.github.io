@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>F = ma · N5 · Sloss Physics</title>
+  <meta name="description" content="National 5 Physics starter (Dynamics · Newton's laws): F = ma with more than one force acting, the unbalanced force from forces in one dimension or at right angles, rearranging for mass and force, and changing grams into kilograms.">
+  <link rel="stylesheet" href="../../assets/css/main.css">
+  <link rel="stylesheet" href="../../assets/css/starter.css">
+  <script src="../../assets/js/starter.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../../index.html"><svg viewBox="0 0 34 22" aria-hidden="true"><path d="M2 11Q9.5-3 17 11T32 11" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Sloss<span>Physics</span></a>
+      <nav class="level-nav" aria-label="Levels">
+        <ul>
+          <li><a data-level="bge" href="../../bge/index.html">BGE</a></li>
+          <li><a data-level="n4" href="../../n4/index.html">N4</a></li>
+          <li><a data-level="n5" href="../index.html" aria-current="true">N5</a></li>
+          <li><a data-level="higher" href="../../higher/index.html">Higher</a></li>
+          <li><a data-level="ah" href="../../ah/index.html">AH</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap starter" data-level="n5">
+    <ol class="crumbs">
+      <li><a href="../../index.html">All levels</a></li>
+      <li><a href="../index.html">National 5 Physics</a></li>
+      <li><a href="index.html">Starters</a></li>
+      <li>Dynamics</li>
+    </ol>
+
+    <p class="spec-ref">N5 · Dynamics · Newton's laws</p>
+    <h1>F = ma</h1>
+    <div class="lisc">
+      <p><strong>LI:</strong> I am learning to use F = ma when more than one force acts on an object.</p>
+      <p><strong>SC:</strong> I can find the unbalanced force when forces act in one dimension or at right angles · I can use F = ma to find acceleration, mass or force · I can change grams into kilograms.</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="timer" data-timer>
+        <select aria-label="Timer length">
+          <option value="5">5 min</option>
+          <option value="8" selected>8 min</option>
+          <option value="10">10 min</option>
+        </select>
+        <output class="timer-display">8:00</output>
+        <button type="button" class="tool" data-timer-toggle>Start</button>
+      </div>
+      <button type="button" class="tool" data-reset>Reset</button>
+    </div>
+
+      <div class="q q-match" data-qid="5ikhh">
+        <p class="q-prompt"><span class="q-num">1.</span>Match each quantity in F = ma to its symbol and unit.</p>
+        <div class="match">
+          <p class="match-hint">Drag each quantity onto its symbol and unit, or tap a quantity and then its symbol and unit.</p>
+          <div class="match-items">
+            <button type="button" class="match-item is-text" data-key="a" data-label="a, measured in metres per second squared (m s⁻²)" data-feedback="Acceleration is the change in velocity (m s⁻¹) each second, so its unit has seconds in it twice.">Acceleration</button>
+            <button type="button" class="match-item is-text" data-key="f" data-label="F, measured in newtons (N)" data-feedback="A force has the symbol F. Its unit is named after Isaac Newton.">Unbalanced force</button>
+            <button type="button" class="match-item is-text" data-key="m" data-label="m, measured in kilograms (kg)" data-feedback="Mass has the symbol m. Its SI unit is the kilogram, not the gram.">Mass</button>
+          </div>
+          <div class="match-targets">
+            <button type="button" class="match-target" data-key="f">F, measured in newtons (N)</button>
+            <button type="button" class="match-target" data-key="m">m, measured in kilograms (kg)</button>
+            <button type="button" class="match-target" data-key="a">a, measured in metres per second squared (m s⁻²)</button>
+          </div>
+        </div>
+        <div class="q-explain">F is the <strong>unbalanced force</strong> in newtons (N), m is the <strong>mass</strong> in kilograms (kg) and a is the <strong>acceleration</strong> in metres per second squared (m s⁻²).</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-mcq" data-qid="50kcs">
+        <p class="q-prompt"><span class="q-num">2.</span>A go-kart's engine gives a forward force of 900 N. Friction and air resistance on the go-kart add up to 300 N. Which force do you use for F when you work out its acceleration with F = ma?</p>
+        <div class="options">
+          <button type="button" class="option" data-feedback="That's the forward force on its own. Friction and air resistance work against it.">900 N</button>
+          <button type="button" class="option" data-feedback="That's the backward force on its own. The forward force is bigger, so the go-kart speeds up.">300 N</button>
+          <button type="button" class="option" data-feedback="You've added two forces that act in opposite directions. They work against each other.">1200 N</button>
+          <button type="button" class="option" data-correct>600 N</button>
+        </div>
+        <div class="q-explain">F in F = ma is the <strong>unbalanced force</strong>. The forces act in opposite directions, so it is 900 − 300 = <strong>600 N</strong> forwards.</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-input" data-qid="5zgac" data-answer="2" data-v-answer="(E - R) / m"
+        data-vary="m = 800..1600 by 100; E = 2000..4000 by 200; R = 400..1200 by 100; keep E - R >= 800; keep abs(sf((E - R) / m, 2) - (E - R) / m) <= 0.005 * (E - R) / m; keep (E - R) / m >= 1.3">
+        <p class="q-prompt"><span class="q-num">3.</span>A car has a mass of <span data-v="m">1200</span> kg. The diagram shows the forces acting on it. Calculate the acceleration of the car.</p>
+        <figure class="figure">
+          <svg class="circuit" viewBox="0 52 372 114" role="img" aria-label="A car. An engine force of 3000 newtons acts forwards, to the right. Friction and air resistance of 600 newtons act backwards, to the left." data-vt-aria-label="A car. An engine force of {E|g} newtons acts forwards, to the right. Friction and air resistance of {R|g} newtons act backwards, to the left.">
+            <path class="wire" d="M120 160H300"/>
+            <path d="M130 146V122H160L178 100H232L252 122H280V146Z" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+            <circle cx="155" cy="148" r="11" fill="currentColor" fill-opacity="0.35" stroke="currentColor" stroke-width="2"/>
+            <circle cx="255" cy="148" r="11" fill="currentColor" fill-opacity="0.35" stroke="currentColor" stroke-width="2"/>
+            <path class="wire" d="M280 130H348M130 130H40"/>
+            <path d="M346 121L360 130L346 139ZM42 121L28 130L42 139Z" fill="currentColor"/>
+            <text x="318" y="94" text-anchor="middle" fill="currentColor" font-size="17">engine force</text>
+            <text class="label" x="318" y="116" text-anchor="middle"><tspan data-v="E">3000</tspan> N</text>
+            <text x="74" y="72" text-anchor="middle" fill="currentColor" font-size="17">friction and</text>
+            <text x="74" y="93" text-anchor="middle" fill="currentColor" font-size="17">air resistance</text>
+            <text class="label" x="74" y="116" text-anchor="middle"><tspan data-v="R">600</tspan> N</text>
+          </svg>
+        </figure>
+        <div class="answer-row">
+          <label class="answer-label" for="fm-car">a =</label>
+          <input class="answer" id="fm-car" type="text" inputmode="decimal" autocomplete="off">
+          <span class="answer-unit">m s⁻²</span>
+          <button type="button" class="tool q-check">Check</button>
+        </div>
+        <p class="mistake" data-value="2.5" data-v-value="E / m">You've used the engine force on its own. F = ma needs the unbalanced force.</p>
+        <p class="mistake" data-value="3" data-v-value="(E + R) / m">You've added forces that act in opposite directions. Find the unbalanced force first.</p>
+        <p class="mistake" data-value="0.5" data-v-value="m / (E - R)">You've divided the mass by the force. Rearrange F = ma to get a on its own: a = F/m.</p>
+        <p class="mistake" data-value="2880000" data-v-value="(E - R) * m">You've multiplied the force and the mass. Rearrange F = ma to get a on its own.</p>
+        <details class="hint"><summary>Hint</summary><p>First find the unbalanced force: the forces act in opposite directions.</p><details class="hint"><summary>Another hint</summary><p>The unbalanced force is <span data-v="E">3000</span> − <span data-v="R">600</span> N. Then use F = ma.</p><details class="hint"><summary>Another hint</summary><p>Put in the numbers, then divide both sides by the mass to get a on its own.</p></details></details></details>
+        <div class="q-explain">
+          <ul class="working">
+            <li>F = <span data-v="E">3000</span> − <span data-v="R">600</span> = <span data-v="E - R|g">2400</span> N</li>
+            <li>F = ma</li>
+            <li><span data-v="E - R|g">2400</span> = <span data-v="m">1200</span> × a</li>
+            <li>a = <span data-v="(E - R) / m|2sf">2.0</span> m s⁻²</li>
+          </ul>
+        </div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-input" data-qid="5ivi4" data-answer="2" data-v-answer="(F - R) / (m / 1000)"
+        data-vary="m = 300..800 by 50; F = 0.8..2.0 by 0.1; R = 0.10..0.50 by 0.05; keep F - R >= 0.4; keep abs(sf((F - R) / (m / 1000), 2) - (F - R) / (m / 1000)) <= 0.005 * (F - R) / (m / 1000); keep (F - R) / (m / 1000) >= 1.3 && (F - R) / (m / 1000) <= 4 && abs(F - R - 1) > 0.1">
+        <p class="q-prompt"><span class="q-num">4.</span>A model hovercraft has a mass of <span data-v="m">400</span> g. Its fan gives a forward force of <span data-v="F">1.2</span> N. Friction and air resistance on it add up to <span data-v="R">0.40</span> N. Calculate the acceleration of the hovercraft.</p>
+        <div class="answer-row">
+          <label class="answer-label" for="fm-hover">a =</label>
+          <input class="answer" id="fm-hover" type="text" inputmode="decimal" autocomplete="off">
+          <span class="answer-unit">m s⁻²</span>
+          <button type="button" class="tool q-check">Check</button>
+        </div>
+        <p class="mistake" data-value="0.002" data-v-value="(F - R) / m">Have you changed grams into kilograms? There are 1000 g in 1 kg.</p>
+        <p class="mistake" data-value="3" data-v-value="F / (m / 1000)">You've used the fan force on its own. F = ma needs the unbalanced force.</p>
+        <p class="mistake" data-value="4" data-v-value="(F + R) / (m / 1000)">You've added forces that act in opposite directions. Find the unbalanced force first.</p>
+        <p class="mistake" data-value="0.5" data-v-value="(m / 1000) / (F - R)">You've divided the mass by the force. Rearrange F = ma to get a on its own: a = F/m.</p>
+        <p class="mistake" data-value="0.32" data-v-value="(F - R) * m / 1000">You've multiplied the force and the mass. Rearrange F = ma to get a on its own.</p>
+        <p class="mistake" data-value="0.003" data-v-value="F / m">You've used the fan force on its own, and the mass is still in grams. Find the unbalanced force and change grams into kilograms.</p>
+        <details class="hint"><summary>Hint</summary><p>Find the unbalanced force, and change the mass into kilograms.</p><details class="hint"><summary>Another hint</summary><p>The unbalanced force is <span data-v="F">1.2</span> − <span data-v="R">0.40</span> N. The mass is <span data-v="m">400</span> × 10⁻³ kg.</p><details class="hint"><summary>Another hint</summary><p>Use F = ma, then divide both sides by the mass to get a on its own.</p></details></details></details>
+        <div class="q-explain">
+          <ul class="working">
+            <li>F = <span data-v="F">1.2</span> − <span data-v="R">0.40</span> = <span data-v="F - R|2dp">0.80</span> N</li>
+            <li>F = ma</li>
+            <li><span data-v="F - R|2dp">0.80</span> = <span data-v="m">400</span> × 10⁻³ × a</li>
+            <li>a = <span data-v="(F - R) / (m / 1000)|2sf">2.0</span> m s⁻²</li>
+          </ul>
+        </div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-mcq" data-qid="5uf2f">
+        <p class="q-prompt"><span class="q-num">5.</span>A car speeds up along a straight road. The engine force stays the same, but the air resistance gets bigger as the car goes faster. What happens to the car's acceleration?</p>
+        <div class="options">
+          <button type="button" class="option" data-feedback="The forward force stays the same, but the backward force grows. What happens to the unbalanced force?">It increases</button>
+          <button type="button" class="option" data-correct>It decreases</button>
+          <button type="button" class="option" data-feedback="The acceleration depends on the unbalanced force, a = F/m. Is the unbalanced force still the same?">It stays the same</button>
+        </div>
+        <details class="hint"><summary>Hint</summary><p>Unbalanced force = engine force − backward forces. Which of these changes?</p></details>
+        <div class="q-explain">The backward force gets bigger, so the <strong>unbalanced force gets smaller</strong>. The mass stays the same, so a = F/m <strong>decreases</strong>. The car still speeds up, but more slowly.</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-input" data-qid="529cg" data-answer="60" data-v-answer="(P - R) / a"
+        data-vary="what = wheelbarrow | garden trolley | handcart; P = 40..90 by 2; R = 10..30 by 2; a = 0.30..0.90 by 0.05; keep (P - R) / a >= 30 && (P - R) / a <= 120; keep abs(sf((P - R) / a, 2) - (P - R) / a) <= 0.005 * (P - R) / a">
+        <p class="q-prompt"><span class="q-num">6.</span>A gardener pushes a loaded <span data-v="what">wheelbarrow</span> along a flat path with a force of <span data-v="P">48</span> N. Friction on the <span data-v="what">wheelbarrow</span> is <span data-v="R">12</span> N. Its acceleration is <span data-v="a">0.60</span> m s⁻². Calculate the mass of the loaded <span data-v="what">wheelbarrow</span>.</p>
+        <div class="answer-row">
+          <label class="answer-label" for="fm-mass">m =</label>
+          <input class="answer" id="fm-mass" type="text" inputmode="decimal" autocomplete="off">
+          <span class="answer-unit">kg</span>
+          <button type="button" class="tool q-check">Check</button>
+        </div>
+        <p class="mistake" data-value="80" data-v-value="P / a">You've used the pushing force on its own. F = ma needs the unbalanced force.</p>
+        <p class="mistake" data-value="100" data-v-value="(P + R) / a">You've added forces that act in opposite directions. Find the unbalanced force first.</p>
+        <p class="mistake" data-value="0.0167" data-v-value="a / (P - R)">You've divided the acceleration by the force. Rearrange F = ma to get m on its own: m = F/a.</p>
+        <p class="mistake" data-value="21.6" data-v-value="(P - R) * a">You've multiplied the force and the acceleration. Rearrange F = ma to get m on its own.</p>
+        <details class="hint"><summary>Hint</summary><p>First find the unbalanced force: friction acts against the push.</p><details class="hint"><summary>Another hint</summary><p>The unbalanced force is <span data-v="P">48</span> − <span data-v="R">12</span> N. Then use F = ma.</p><details class="hint"><summary>Another hint</summary><p>Put in the numbers, then divide both sides by the acceleration to get m on its own.</p></details></details></details>
+        <div class="q-explain">
+          <ul class="working">
+            <li>F = <span data-v="P">48</span> − <span data-v="R">12</span> = <span data-v="P - R|g">36</span> N</li>
+            <li>F = ma</li>
+            <li><span data-v="P - R|g">36</span> = m × <span data-v="a">0.60</span></li>
+            <li>m = <span data-v="(P - R) / a|2sf">60</span> kg</li>
+          </ul>
+        </div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-input" data-qid="5s845" data-answer="2" data-v-answer="R / m"
+        data-vary="A, B = 30, 40 | 36, 48 | 45, 60 | 60, 80 | 24, 70 | 50, 120 | 21, 72 | 24, 32; m = 20..60 by 5; R = sqrt(A ^ 2 + B ^ 2); keep abs(sf(R / m, 2) - R / m) <= 0.005 * R / m; keep R / m >= 0.5 && R / m <= 3 && abs(R / m - 1) > 0.1">
+        <p class="q-prompt"><span class="q-num">7.</span>Two pupils pull a sledge across smooth, flat ice. Their ropes are at right angles, as shown in the view from above. Friction is small enough to ignore. The sledge and its load have a mass of <span data-v="m">25</span> kg. Calculate the size of the acceleration of the sledge.</p>
+        <figure class="figure">
+          <svg class="circuit" viewBox="110 10 270 190" role="img" aria-label="A sledge seen from above. A force of 30 newtons pulls it up the page and a force of 40 newtons pulls it to the right. The two forces are at right angles." data-vt-aria-label="A sledge seen from above. A force of {A|g} newtons pulls it up the page and a force of {B|g} newtons pulls it to the right. The two forces are at right angles.">
+            <rect x="140" y="110" width="100" height="60" rx="8" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="2.5"/>
+            <path class="wire" d="M190 140H336M190 140V34"/>
+            <path d="M334 131L348 140L334 149ZM181 36L190 22L199 36Z" fill="currentColor"/>
+            <path d="M190 126H204V140" fill="none" stroke="currentColor" stroke-width="2"/>
+            <circle class="dot" cx="190" cy="140" r="4"/>
+            <text class="label" x="206" y="64"><tspan data-v="A">30</tspan> N</text>
+            <text class="label" x="300" y="126" text-anchor="middle"><tspan data-v="B">40</tspan> N</text>
+            <text x="190" y="192" text-anchor="middle" fill="currentColor" font-size="16">view from above</text>
+          </svg>
+        </figure>
+        <div class="answer-row">
+          <label class="answer-label" for="fm-sledge">a =</label>
+          <input class="answer" id="fm-sledge" type="text" inputmode="decimal" autocomplete="off">
+          <span class="answer-unit">m s⁻²</span>
+          <button type="button" class="tool q-check">Check</button>
+        </div>
+        <p class="mistake" data-value="2.8" data-v-value="(A + B) / m">You've added the two forces. Forces at right angles don't add like that: use Pythagoras.</p>
+        <p class="mistake" data-value="1.6" data-v-value="B / m">You've used one force on its own. Both forces pull the sledge: find their resultant first.</p>
+        <p class="mistake" data-value="1.2" data-v-value="A / m">You've used one force on its own. Both forces pull the sledge: find their resultant first.</p>
+        <p class="mistake" data-value="0.4" data-v-value="(B - A) / m">You've taken one force away from the other. They are at right angles, not opposite: use Pythagoras.</p>
+        <p class="mistake" data-value="100" data-v-value="(A ^ 2 + B ^ 2) / m">Have you taken the square root? Pythagoras gives the resultant squared.</p>
+        <p class="mistake" data-value="0.5" data-v-value="m / R">You've divided the mass by the force. Rearrange F = ma to get a on its own: a = F/m.</p>
+        <p class="mistake" data-value="1250" data-v-value="R * m">You've multiplied the force and the mass. Rearrange F = ma to get a on its own.</p>
+        <details class="hint"><summary>Hint</summary><p>The forces are at right angles. Find the resultant force with Pythagoras.</p><details class="hint"><summary>Another hint</summary><p>F² = <span data-v="A">30</span>² + <span data-v="B">40</span>². Take the square root to find F.</p><details class="hint"><summary>Another hint</summary><p>Use F = ma, then divide both sides by the mass to get a on its own.</p></details></details></details>
+        <div class="q-explain">
+          <ul class="working">
+            <li>F² = <span data-v="A">30</span>² + <span data-v="B">40</span>², so F = <span data-v="R|g">50</span> N</li>
+            <li>F = ma</li>
+            <li><span data-v="R|g">50</span> = <span data-v="m">25</span> × a</li>
+            <li>a = <span data-v="R / m|2sf">2.0</span> m s⁻²</li>
+          </ul>
+        </div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-input q-challenge" data-qid="5c0lb" data-answer="130" data-v-answer="m * a + R"
+        data-vary="m = 60..95 by 5; a = 0.5..1.5 by 0.1; R = 20..60 by 5; keep abs(sf(m * a + R, 2) - (m * a + R)) <= 0.005 * (m * a + R); keep abs(m / a - (m * a + R)) > 0.05 * m / a && abs(m / a - m * a) > 0.05 * m / a && abs(m / a - (m * a - R)) > 0.05 * m / a">
+        <p class="q-prompt"><span class="q-tag">Challenge</span><span class="q-num">8.</span>A cyclist and her bike have a total mass of <span data-v="m">75</span> kg. She accelerates at <span data-v="a">1.2</span> m s⁻² along a flat road. Friction and air resistance on her add up to <span data-v="R">40</span> N. Calculate the forward force from her pedalling.</p>
+        <div class="answer-row">
+          <label class="answer-label" for="fm-pedal">forward force =</label>
+          <input class="answer" id="fm-pedal" type="text" inputmode="decimal" autocomplete="off">
+          <span class="answer-unit">N</span>
+          <button type="button" class="tool q-check">Check</button>
+        </div>
+        <p class="mistake" data-value="90" data-v-value="m * a">That's the unbalanced force. Her pedalling also has to overcome friction and air resistance.</p>
+        <p class="mistake" data-value="50" data-v-value="m * a - R">You've taken the backward force away. The forward force has to be bigger than the unbalanced force, not smaller.</p>
+        <p class="mistake" data-value="62.5" data-v-value="m / a">You've divided the mass by the acceleration. In F = ma, multiply them.</p>
+        <p class="mistake" data-value="0.016" data-v-value="a / m">You've divided the acceleration by the mass. In F = ma, multiply them.</p>
+        <details class="hint"><summary>Hint</summary><p>F = ma gives the unbalanced force, not the forward force.</p><details class="hint"><summary>Another hint</summary><p>Unbalanced force = <span data-v="m">75</span> × <span data-v="a">1.2</span>. The unbalanced force is the forward force minus the backward force.</p><details class="hint"><summary>Another hint</summary><p>forward force − <span data-v="R">40</span> = unbalanced force</p></details></details></details>
+        <div class="q-explain">
+          <ul class="working">
+            <li>F = ma</li>
+            <li>F = <span data-v="m">75</span> × <span data-v="a">1.2</span> = <span data-v="m * a|g">90</span> N (the unbalanced force)</li>
+            <li>forward force − <span data-v="R">40</span> = <span data-v="m * a|g">90</span></li>
+            <li>forward force = <span data-v="m * a + R|2sf">130</span> N</li>
+          </ul>
+        </div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">Free for teachers to use. No logins, no tracking.</div>
+  </footer>
+</body>
+</html>

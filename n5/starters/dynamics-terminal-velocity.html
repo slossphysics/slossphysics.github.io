@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Free-fall and terminal velocity · N5 · Sloss Physics</title>
+  <meta name="description" content="National 5 Physics starter (Dynamics · Newton's laws): a skydiver's fall explained with weight and air resistance, the velocity–time graph, how a parachute works, free-fall with no air resistance, and the acceleration part-way through a fall.">
+  <link rel="stylesheet" href="../../assets/css/main.css">
+  <link rel="stylesheet" href="../../assets/css/starter.css">
+  <script src="../../assets/js/starter.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../../index.html"><svg viewBox="0 0 34 22" aria-hidden="true"><path d="M2 11Q9.5-3 17 11T32 11" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Sloss<span>Physics</span></a>
+      <nav class="level-nav" aria-label="Levels">
+        <ul>
+          <li><a data-level="bge" href="../../bge/index.html">BGE</a></li>
+          <li><a data-level="n4" href="../../n4/index.html">N4</a></li>
+          <li><a data-level="n5" href="../index.html" aria-current="true">N5</a></li>
+          <li><a data-level="higher" href="../../higher/index.html">Higher</a></li>
+          <li><a data-level="ah" href="../../ah/index.html">AH</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap starter" data-level="n5">
+    <ol class="crumbs">
+      <li><a href="../../index.html">All levels</a></li>
+      <li><a href="../index.html">National 5 Physics</a></li>
+      <li><a href="index.html">Starters</a></li>
+      <li>Dynamics</li>
+    </ol>
+
+    <p class="spec-ref">N5 · Dynamics · Newton's laws</p>
+    <h1>Free-fall and terminal velocity</h1>
+    <div class="lisc">
+      <p><strong>LI:</strong> I am learning to explain free-fall and terminal velocity using Newton's laws.</p>
+      <p><strong>SC:</strong> I can compare the weight and the air resistance at each stage of a fall · I can match each stage to a velocity–time graph · I can explain how a parachute works · I can explain why objects in free-fall have the same acceleration.</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="timer" data-timer>
+        <select aria-label="Timer length">
+          <option value="5">5 min</option>
+          <option value="8" selected>8 min</option>
+          <option value="10">10 min</option>
+        </select>
+        <output class="timer-display">8:00</output>
+        <button type="button" class="tool" data-timer-toggle>Start</button>
+      </div>
+      <button type="button" class="tool" data-reset>Reset</button>
+    </div>
+
+      <div class="q q-mcq" data-qid="5aaqd">
+        <p class="q-prompt"><span class="q-num">1.</span>A skydiver jumps out of a plane. Which diagram shows the forces on her just after she jumps?</p>
+        <div class="options is-row">
+          <button type="button" class="option" aria-label="A: the air resistance arrow and the weight arrow are the same length" data-feedback="Equal forces are balanced, so her speed would stay the same. That happens later, at terminal velocity. Just after jumping she is still slow.">
+            <svg class="circuit" viewBox="0 0 200 236" aria-hidden="true" style="max-width: 250px; margin: 0 auto"><g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"><circle cx="45" cy="131" r="11" stroke-width="3"/><path d="M57 133L134 136M70 132L50 108M134 136L168 114"/></g><path d="M100 126V76M100 146V196" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><path d="M-12 -6L0 0L-12 6Z" fill="currentColor" transform="translate(100 66) rotate(-90)"/><path d="M-12 -6L0 0L-12 6Z" fill="currentColor" transform="translate(100 206) rotate(90)"/><text class="label" x="100" y="56" text-anchor="middle" style="font-size:15px">air resistance</text><text class="label" x="100" y="226" text-anchor="middle" style="font-size:15px">weight</text><text class="label" x="14" y="228" text-anchor="middle" style="paint-order:stroke;stroke:var(--surface);stroke-width:6px;stroke-linejoin:round">A</text></svg>
+          </button>
+          <button type="button" class="option" data-correct aria-label="B: the air resistance arrow is much shorter than the weight arrow">
+            <svg class="circuit" viewBox="0 0 200 236" aria-hidden="true" style="max-width: 250px; margin: 0 auto"><g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"><circle cx="45" cy="131" r="11" stroke-width="3"/><path d="M57 133L134 136M70 132L50 108M134 136L168 114"/></g><path d="M100 126V118M100 146V196" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><path d="M-12 -6L0 0L-12 6Z" fill="currentColor" transform="translate(100 108) rotate(-90)"/><path d="M-12 -6L0 0L-12 6Z" fill="currentColor" transform="translate(100 206) rotate(90)"/><text class="label" x="100" y="98" text-anchor="middle" style="font-size:15px">air resistance</text><text class="label" x="100" y="226" text-anchor="middle" style="font-size:15px">weight</text><text class="label" x="14" y="228" text-anchor="middle" style="paint-order:stroke;stroke:var(--surface);stroke-width:6px;stroke-linejoin:round">B</text></svg>
+          </button>
+          <button type="button" class="option" aria-label="C: the air resistance arrow is longer than the weight arrow" data-feedback="An air resistance bigger than her weight gives an unbalanced force upwards, so she would be slowing down. That happens when her parachute opens.">
+            <svg class="circuit" viewBox="0 0 200 236" aria-hidden="true" style="max-width: 250px; margin: 0 auto"><g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"><circle cx="45" cy="131" r="11" stroke-width="3"/><path d="M57 133L134 136M70 132L50 108M134 136L168 114"/></g><path d="M100 126V44M100 146V196" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><path d="M-12 -6L0 0L-12 6Z" fill="currentColor" transform="translate(100 34) rotate(-90)"/><path d="M-12 -6L0 0L-12 6Z" fill="currentColor" transform="translate(100 206) rotate(90)"/><text class="label" x="100" y="24" text-anchor="middle" style="font-size:15px">air resistance</text><text class="label" x="100" y="226" text-anchor="middle" style="font-size:15px">weight</text><text class="label" x="14" y="228" text-anchor="middle" style="paint-order:stroke;stroke:var(--surface);stroke-width:6px;stroke-linejoin:round">C</text></svg>
+          </button>
+        </div>
+        <details class="hint"><summary>Hint</summary><p>Air resistance gets bigger as you move faster. How fast is she falling just after she jumps?</p></details>
+        <div class="q-explain">Just after she jumps she is moving slowly, so the air resistance is <strong>small</strong>. Her weight is bigger than the air resistance, so the unbalanced force is downwards and she <strong>accelerates</strong> downwards.</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-mcq" data-qid="5dpmh">
+        <p class="q-prompt"><span class="q-num">2.</span>The skydiver falls faster and faster before she opens her parachute. What happens to the air resistance on her, and to her acceleration?</p>
+        <div class="options">
+          <button type="button" class="option" data-correct>The air resistance increases, so her acceleration decreases</button>
+          <button type="button" class="option" data-feedback="The air resistance acts upwards, against her weight. A bigger air resistance leaves a smaller unbalanced force downwards.">The air resistance increases, so her acceleration increases</button>
+          <button type="button" class="option" data-feedback="Air resistance depends on speed: the faster she falls, the bigger it gets.">The air resistance stays the same, so her acceleration stays the same</button>
+          <button type="button" class="option" data-feedback="The faster something moves through the air, the bigger the air resistance on it, not the smaller.">The air resistance decreases, so her acceleration increases</button>
+        </div>
+        <details class="hint"><summary>Hint</summary><p>Her weight stays the same. The unbalanced force is her weight take away the air resistance.</p></details>
+        <div class="q-explain">The air resistance <strong>increases</strong> as she speeds up. Her weight stays the same, so the unbalanced force (weight − air resistance) gets smaller, and by F = ma her acceleration <strong>decreases</strong>. She still speeds up, but more and more slowly.</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-mcq" data-qid="5p1oe">
+        <p class="q-prompt"><span class="q-num">3.</span>After a while, the skydiver falls at a constant speed: her terminal velocity. Which statement explains this?</p>
+        <div class="options">
+          <button type="button" class="option" data-feedback="Her mass doesn't change and nor does the gravitational field strength, so her weight stays the same all the way down.">Her weight has become zero, so nothing pulls her down</button>
+          <button type="button" class="option" data-feedback="If the air resistance were bigger than her weight, the unbalanced force would be upwards and she would slow down.">The air resistance is bigger than her weight</button>
+          <button type="button" class="option" data-feedback="Balanced forces don't stop a moving object. By Newton's first law, it carries on at a constant velocity.">The forces are balanced, so she stops moving</button>
+          <button type="button" class="option" data-correct>The air resistance equals her weight, so the forces are balanced and her velocity stays the same</button>
+        </div>
+        <div class="q-explain">The air resistance has grown until it <strong>equals her weight</strong>. The forces on her are balanced, so by Newton's first law she carries on at a <strong>constant velocity</strong>: her terminal velocity.</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-input" data-qid="5jnhz" data-answer="666.4" data-v-answer="9.8 * m"
+        data-vary="who, lo, hi = skydiver, 50, 90 | skydiving instructor, 60, 95 | free-fall photographer, 70, 100; m = lo..hi">
+        <p class="q-prompt"><span class="q-num">4.</span>A <span data-v="who">skydiver</span> of mass <span data-v="m">68</span> kg is falling at terminal velocity on Earth. Calculate the air resistance on the <span data-v="who">skydiver</span>.</p>
+        <div class="answer-row">
+          <label class="answer-label" for="tv-air">air resistance =</label>
+          <input class="answer" id="tv-air" type="text" inputmode="decimal" autocomplete="off">
+          <span class="answer-unit">N</span>
+          <button type="button" class="tool q-check">Check</button>
+        </div>
+        <p class="mistake" data-value="68" data-v-value="m">That's the mass, in kilograms. At terminal velocity the air resistance equals the weight, so work out the weight.</p>
+        <p class="mistake" data-value="6.94" data-v-value="m / 9.8">You've divided the mass by g. Check the relationship for weight: W = mg.</p>
+        <p class="mistake" data-value="0" data-v-value="0">That's the unbalanced force, which is zero at terminal velocity. The question asks for the air resistance on its own.</p>
+        <details class="hint"><summary>Hint</summary><p>At terminal velocity the forces are balanced. What does that tell you about the air resistance and the weight?</p><details class="hint"><summary>Another hint</summary><p>The air resistance equals the weight. Which relationship links weight, mass and gravitational field strength?</p><details class="hint"><summary>Another hint</summary><p>W = mg, with m = <span data-v="m">68</span> kg and g = 9.8 N kg⁻¹ on Earth.</p></details></details></details>
+        <div class="q-explain">
+          <ul class="working">
+            <li>W = mg</li>
+            <li>W = <span data-v="m">68</span> × 9.8</li>
+            <li>W = <span data-v="9.8 * m|2sf">670</span> N</li>
+            <li>The forces are balanced, so air resistance = W = <span data-v="9.8 * m|2sf">670</span> N</li>
+          </ul>
+        </div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-match" data-qid="58svh">
+        <p class="q-prompt"><span class="q-num">5.</span>The velocity–time graph shows a skydiver's fall, from jumping out of the plane until just before she lands. Match each description to its section of the graph.</p>
+        <figure class="figure">
+          <svg class="circuit" viewBox="0 0 380 260" style="max-width: 340px" role="img" aria-label="Velocity–time graph of a skydiver's fall in five sections. A: the velocity rises from zero along a curve that gets less steep. B: the line is flat at a high velocity. C: the velocity drops steeply. D: the velocity keeps falling along a curve that gets less steep. E: the line is flat at a low velocity." style="max-width:480px">
+            <path d="M140 46V215M200 46V215M225 46V215M285 46V215" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 5" opacity="0.5"/>
+            <path class="wire" d="M50 18V215H365"/>
+            <path d="M50 215C72 110 100 55 140 55H200C208 145 240 172 285 172H350" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+            <g class="label" text-anchor="middle" style="font-size:17px"><text x="95" y="38">A</text><text x="170" y="38">B</text><text x="212.5" y="38">C</text><text x="255" y="38">D</text><text x="317" y="38">E</text></g>
+            <text class="label" x="42" y="230" text-anchor="end" style="font-size:14px;font-weight:400">0</text>
+            <text class="label" x="207" y="244" text-anchor="middle" style="font-size:15px">time (s)</text>
+            <text class="label" transform="rotate(-90)" x="-118" y="30" text-anchor="middle" style="font-size:15px">velocity (m s⁻¹)</text>
+          </svg>
+        </figure>
+        <div class="match">
+          <p class="match-hint">Drag each description onto its section, or tap a description and then its section.</p>
+          <div class="match-items">
+            <button type="button" class="match-item is-text" data-key="d" data-label="Section D" data-feedback="Look for where the velocity is still going down, but the line is getting less steep.">The air resistance gets smaller as she slows down, so she slows down less and less quickly.</button>
+            <button type="button" class="match-item is-text" data-key="b" data-label="Section B" data-feedback="A steady speed is a flat line. There are two flat sections: which one is higher?">Her weight equals the air resistance. She falls at a high, steady speed.</button>
+            <button type="button" class="match-item is-text" data-key="e" data-label="Section E" data-feedback="A steady speed is a flat line. There are two flat sections: which one is lower?">Her weight equals the air resistance again. She falls at a low, steady speed.</button>
+            <button type="button" class="match-item is-text" data-key="a" data-label="Section A" data-feedback="Look for where the velocity is going up, but the line is getting less steep.">Her weight is bigger than the air resistance. She speeds up, but her acceleration gets smaller.</button>
+            <button type="button" class="match-item is-text" data-key="c" data-label="Section C" data-feedback="Slowing down quickly means the velocity drops steeply. Where is the line steepest on the way down?">Her parachute has just opened. The air resistance is much bigger than her weight, so she slows down quickly.</button>
+          </div>
+          <div class="match-targets">
+            <button type="button" class="match-target" data-key="a">Section A</button>
+            <button type="button" class="match-target" data-key="b">Section B</button>
+            <button type="button" class="match-target" data-key="c">Section C</button>
+            <button type="button" class="match-target" data-key="d">Section D</button>
+            <button type="button" class="match-target" data-key="e">Section E</button>
+          </div>
+        </div>
+        <details class="hint"><summary>Hint</summary><p>A flat line means a steady speed (balanced forces). A line going up means speeding up, and a line going down means slowing down.</p></details>
+        <div class="q-explain">The gradient of a velocity–time graph is the acceleration. Where the line is <strong>flat</strong> (B and E) the forces are balanced. Where it is <strong>steepest</strong> (C, just after the parachute opens) the unbalanced force is biggest.</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-match" data-qid="5aow4">
+        <p class="q-prompt"><span class="q-num">6.</span>A skydiver is falling at terminal velocity when her parachute opens. Put the explanation of what happens next in order. Two of the sentences are not needed.</p>
+        <div class="match is-order">
+          <p class="match-hint">Drag each sentence onto its place, or tap a sentence and then its place.</p>
+          <div class="match-items">
+            <button type="button" class="match-item is-text" data-key="3" data-label="3">As she slows down, the air resistance on her gets smaller.</button>
+            <button type="button" class="match-item is-text" data-key="no" data-label="Not needed" data-feedback="Her mass and g don't change, so her weight stays the same. The parachute changes the air resistance.">The parachute makes her weight smaller, so she falls more slowly.</button>
+            <button type="button" class="match-item is-text" data-key="1" data-label="1">The parachute has a large area, so the air resistance becomes much bigger than her weight.</button>
+            <button type="button" class="match-item is-text" data-key="4" data-label="4">When the air resistance equals her weight again, the forces are balanced. She falls at a new, lower terminal velocity.</button>
+            <button type="button" class="match-item is-text" data-key="no" data-label="Not needed" data-feedback="She keeps moving downwards the whole time. An upward unbalanced force slows her down; it doesn't make her go up.">The parachute pulls her back up into the sky for a moment.</button>
+            <button type="button" class="match-item is-text" data-key="2" data-label="2">The unbalanced force is upwards, so she slows down.</button>
+          </div>
+          <div class="match-targets">
+            <button type="button" class="match-target" data-key="1">1</button>
+            <button type="button" class="match-target" data-key="2">2</button>
+            <button type="button" class="match-target" data-key="3">3</button>
+            <button type="button" class="match-target" data-key="4">4</button>
+            <button type="button" class="match-target" data-key="no">Not needed</button>
+          </div>
+        </div>
+        <div class="q-explain">The parachute's large area makes the air resistance much bigger than her weight, so she <strong>decelerates</strong>. As she slows, the air resistance falls until it equals her weight again, and she falls at a <strong>lower terminal velocity</strong>, slow enough to land safely.</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-mcq" data-qid="5f2ni">
+        <p class="q-prompt"><span class="q-num">7.</span>An astronaut on the Moon drops a hammer and a feather from the same height at the same time. There is no air on the Moon. What happens?</p>
+        <div class="options">
+          <button type="button" class="option" data-feedback="The hammer has a bigger weight, but it also has a bigger mass to speed up. With no air resistance, the two balance out.">The hammer lands first, because it is heavier</button>
+          <button type="button" class="option" data-feedback="The feather has less mass to speed up, but it also has a smaller weight pulling it down. With no air resistance, the two balance out.">The feather lands first, because it is lighter</button>
+          <button type="button" class="option" data-correct>They land at the same time</button>
+          <button type="button" class="option" data-feedback="The Moon pulls on objects even though it has no air: its gravitational field strength is 1.6 N kg⁻¹.">They float, because there is no gravity where there is no air</button>
+        </div>
+        <div class="q-explain">With no air resistance, the only force on each object is its <strong>weight</strong>: they are in free-fall. a = F/m = W/m = g, which is the same for both, so they have the same acceleration (1.6 m s⁻² on the Moon) and <strong>land together</strong>. An Apollo 15 astronaut did this on the Moon in 1971.</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-mcq" data-qid="56di2">
+        <p class="q-prompt"><span class="q-num">8.</span>A 2.0 kg ball and a 6.0 kg ball are dropped from the same height at the same time. Ignore air resistance. Which statement is right?</p>
+        <div class="options">
+          <button type="button" class="option" data-correct>The 6.0 kg ball has three times the weight but three times the mass, so they have the same acceleration</button>
+          <button type="button" class="option" data-feedback="A bigger weight is needed to accelerate a bigger mass. Work out a = W/m for each ball.">The 6.0 kg ball has three times the weight, so it has three times the acceleration</button>
+          <button type="button" class="option" data-feedback="It is easier to speed up, but it also has a smaller weight pulling it down. Work out a = W/m for each ball.">The 2.0 kg ball has the bigger acceleration, because it is easier to speed up</button>
+          <button type="button" class="option" data-feedback="W = mg. The same g with a different mass gives a different weight.">The balls have the same weight, because they are in the same gravitational field</button>
+        </div>
+        <details class="hint"><summary>Hint</summary><p>Work out each ball's weight with W = mg, then its acceleration with a = F/m.</p></details>
+        <div class="q-explain">W = mg, so the weights are 19.6 N and 58.8 N: three times as big for three times the mass. a = F/m gives 19.6 ÷ 2.0 = 9.8 m s⁻² and 58.8 ÷ 6.0 = 9.8 m s⁻². Every object in <strong>free-fall</strong> near the Earth has the <strong>same acceleration</strong>, so heavier objects don't fall faster.</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-input q-challenge" data-qid="51rxp" data-answer="6.8" data-v-answer="(9.8 * m - R) / m"
+        data-vary="m = 55..95 by 5; R = 120..600 by 40; a = (9.8 * m - R) / m; keep 9.8 * m - R >= 150 && a >= 1.5; keep abs(sf(a, 2) - a) <= 0.005 * a; keep abs(R / m - a) > 0.05 * a && abs((R - m) / m - a) > 0.05 * a">
+        <p class="q-prompt"><span class="q-tag">Challenge</span><span class="q-num">9.</span>A skydiver of mass <span data-v="m">80</span> kg jumps from a plane. At one moment, the air resistance on her is <span data-v="R">240</span> N. Calculate her acceleration at that moment.</p>
+        <div class="answer-row">
+          <label class="answer-label" for="tv-accel">a =</label>
+          <input class="answer" id="tv-accel" type="text" inputmode="decimal" autocomplete="off">
+          <span class="answer-unit">m s⁻²</span>
+          <button type="button" class="tool q-check">Check</button>
+        </div>
+        <p class="mistake" data-value="3" data-v-value="R / m">You've used the air resistance as the unbalanced force. The unbalanced force is her weight take away the air resistance.</p>
+        <p class="mistake" data-value="9.8" data-v-value="9.8">That would be her acceleration with no air resistance. The air resistance acts upwards, so the unbalanced force is smaller than her weight.</p>
+        <p class="mistake" data-value="12.8" data-v-value="(9.8 * m + R) / m">You've added the weight and the air resistance. They act in opposite directions, so take one away from the other.</p>
+        <p class="mistake" data-value="544" data-v-value="9.8 * m - R">That's the unbalanced force, in newtons. Now use F = ma to find her acceleration.</p>
+        <p class="mistake" data-value="2" data-v-value="(R - m) / m">You've taken the mass away from the air resistance. Work out her weight first, with W = mg.</p>
+        <p class="mistake" data-value="0.147" data-v-value="m / (9.8 * m - R)">You've divided the mass by the force. Rearrange F = ma to get a on its own.</p>
+        <details class="hint"><summary>Hint</summary><p>Work out her weight first. Which relationship links weight, mass and gravitational field strength?</p><details class="hint"><summary>Another hint</summary><p>W = mg = <span data-v="m">80</span> × 9.8. The weight acts down and the air resistance acts up, so the unbalanced force is the weight take away the air resistance.</p><details class="hint"><summary>Another hint</summary><p>Then use F = ma, with F the unbalanced force, and divide by the mass to get a on its own.</p></details></details></details>
+        <div class="q-explain">
+          <ul class="working">
+            <li>W = mg</li>
+            <li>W = <span data-v="m">80</span> × 9.8 = <span data-v="9.8 * m|g">784</span> N</li>
+            <li>unbalanced force F = <span data-v="9.8 * m|g">784</span> − <span data-v="R">240</span> = <span data-v="9.8 * m - R|g">544</span> N</li>
+            <li>F = ma</li>
+            <li><span data-v="9.8 * m - R|g">544</span> = <span data-v="m">80</span> × a</li>
+            <li>a = <span data-v="(9.8 * m - R) / m|2sf">6.8</span> m s⁻²</li>
+          </ul>
+        </div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">Free for teachers to use. No logins, no tracking.</div>
+  </footer>
+</body>
+</html>

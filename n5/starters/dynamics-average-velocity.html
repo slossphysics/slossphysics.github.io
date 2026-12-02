@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Average velocity and displacement · N5 · Sloss Physics</title>
+  <meta name="description" content="National 5 Physics starter (Dynamics · Vectors and scalars): distance and displacement on routes with a turn, average speed with d = v̄t against average velocity with s = v̄t, rearranging, and changing km and minutes first.">
+  <link rel="stylesheet" href="../../assets/css/main.css">
+  <link rel="stylesheet" href="../../assets/css/starter.css">
+  <script src="../../assets/js/starter.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../../index.html"><svg viewBox="0 0 34 22" aria-hidden="true"><path d="M2 11Q9.5-3 17 11T32 11" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Sloss<span>Physics</span></a>
+      <nav class="level-nav" aria-label="Levels">
+        <ul>
+          <li><a data-level="bge" href="../../bge/index.html">BGE</a></li>
+          <li><a data-level="n4" href="../../n4/index.html">N4</a></li>
+          <li><a data-level="n5" href="../index.html" aria-current="true">N5</a></li>
+          <li><a data-level="higher" href="../../higher/index.html">Higher</a></li>
+          <li><a data-level="ah" href="../../ah/index.html">AH</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap starter" data-level="n5">
+    <ol class="crumbs">
+      <li><a href="../../index.html">All levels</a></li>
+      <li><a href="../index.html">National 5 Physics</a></li>
+      <li><a href="index.html">Starters</a></li>
+      <li>Dynamics</li>
+    </ol>
+
+    <p class="spec-ref">N5 · Dynamics · Vectors and scalars</p>
+    <h1>Average velocity and displacement</h1>
+    <div class="lisc">
+      <p><strong>LI:</strong> I am learning to tell average speed from average velocity on a route with a turn.</p>
+      <p><strong>SC:</strong> I can find a distance and a displacement · I can use d = v̄t and s = v̄t · I can change km and minutes first.</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="timer" data-timer>
+        <select aria-label="Timer length">
+          <option value="5">5 min</option>
+          <option value="8" selected>8 min</option>
+          <option value="10">10 min</option>
+        </select>
+        <output class="timer-display">8:00</output>
+        <button type="button" class="tool" data-timer-toggle>Start</button>
+      </div>
+      <button type="button" class="tool" data-reset>Reset</button>
+    </div>
+
+      <div class="q q-mcq" data-qid="5nho5">
+        <p class="q-prompt"><span class="q-num">1.</span>A pupil walks 400 m east, then 300 m north. What are the distance she walks and the magnitude of her displacement?</p>
+        <figure class="figure">
+          <svg class="circuit" viewBox="0 0 390 225" role="img" aria-label="An arrow goes 400 m east from the start, then an arrow goes 300 m north to the end. A compass arrow shows north.">
+            <path class="wire" d="M40 195H268" style="stroke-width:3"/>
+            <polygon points="280,195 266,188 266,202" fill="currentColor"/>
+            <path class="wire" d="M280 195V37" style="stroke-width:3"/>
+            <polygon points="280,25 273,39 287,39" fill="currentColor"/>
+            <circle cx="40" cy="195" r="5" fill="currentColor"/>
+            <text x="40" y="218" text-anchor="middle" fill="currentColor" font-size="14">start</text>
+            <text x="292" y="30" fill="currentColor" font-size="14">end</text>
+            <text class="label" x="160" y="218" text-anchor="middle" style="font-size:16px">400 m east</text>
+            <text class="label" x="290" y="115" style="font-size:16px">300 m north</text>
+            <path class="wire" d="M60 100V62"/>
+            <polygon points="60,50 54,64 66,64" fill="currentColor"/>
+            <text class="label" x="60" y="42" text-anchor="middle" style="font-size:15px">N</text>
+          </svg>
+        </figure>
+        <div class="options">
+          <button type="button" class="option" data-correct>Distance 700 m, displacement 500 m</button>
+          <button type="button" class="option" data-feedback="That's the wrong way round. Distance is the whole path she walks.">Distance 500 m, displacement 700 m</button>
+          <button type="button" class="option" data-feedback="700 m is the whole path. Displacement is the straight line from the start to the end.">Distance 700 m, displacement 700 m</button>
+          <button type="button" class="option" data-feedback="Distance is the whole path she walks: add both parts.">Distance 500 m, displacement 500 m</button>
+        </div>
+        <div class="q-explain">Distance = 400 + 300 = <strong>700 m</strong>. Displacement is the straight line from start to end: √(400² + 300²) = <strong>500 m</strong>.</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-mcq" data-qid="5ajgr">
+        <p class="q-prompt"><span class="q-num">2.</span>A pupil walks 400 m east, then 300 m north. Which describes her displacement?</p>
+        <figure class="figure">
+          <svg class="circuit" viewBox="0 0 390 225" role="img" aria-label="An arrow goes 400 m east from the start, then an arrow goes 300 m north to the end. A compass arrow shows north.">
+            <path class="wire" d="M40 195H268" style="stroke-width:3"/>
+            <polygon points="280,195 266,188 266,202" fill="currentColor"/>
+            <path class="wire" d="M280 195V37" style="stroke-width:3"/>
+            <polygon points="280,25 273,39 287,39" fill="currentColor"/>
+            <circle cx="40" cy="195" r="5" fill="currentColor"/>
+            <text x="40" y="218" text-anchor="middle" fill="currentColor" font-size="14">start</text>
+            <text x="292" y="30" fill="currentColor" font-size="14">end</text>
+            <text class="label" x="160" y="218" text-anchor="middle" style="font-size:16px">400 m east</text>
+            <text class="label" x="290" y="115" style="font-size:16px">300 m north</text>
+            <path class="wire" d="M60 100V62"/>
+            <polygon points="60,50 54,64 66,64" fill="currentColor"/>
+            <text class="label" x="60" y="42" text-anchor="middle" style="font-size:15px">N</text>
+          </svg>
+        </figure>
+        <div class="options">
+          <button type="button" class="option" data-feedback="37° is the angle between east and the resultant. A bearing is measured clockwise from north.">500 m on a bearing of 037</button>
+          <button type="button" class="option" data-correct>500 m on a bearing of 053</button>
+          <button type="button" class="option" data-feedback="700 m is the distance. The size of the displacement is the straight line from start to end.">700 m on a bearing of 053</button>
+          <button type="button" class="option" data-feedback="A bearing of 307 points north-west. She walked east and north.">500 m on a bearing of 307</button>
+        </div>
+        <div class="q-explain">The size is √(400² + 300²) = 500 m. The angle between north and the resultant has 400 m opposite and 300 m adjacent: tan θ = 400/300, so θ = 53°. Her displacement is <strong>500 m on a bearing of 053</strong>.</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-match" data-qid="5ztuo">
+        <p class="q-prompt"><span class="q-num">3.</span>Match each quantity to how you work it out.</p>
+        <div class="match">
+          <p class="match-hint">Drag each quantity onto how you work it out, or tap a quantity and then its match.</p>
+          <div class="match-items">
+            <button type="button" class="match-item is-text" data-key="av" data-label="Displacement ÷ time" data-feedback="Average velocity is a vector, so it uses the vector that goes with distance.">Average velocity</button>
+            <button type="button" class="match-item is-text" data-key="d" data-label="Average speed × time" data-feedback="Distance is a scalar, so it goes with the scalar average speed: d = v̄t.">Distance</button>
+            <button type="button" class="match-item is-text" data-key="as" data-label="Total distance ÷ time" data-feedback="Average speed is a scalar, so it uses the whole path travelled.">Average speed</button>
+            <button type="button" class="match-item is-text" data-key="s" data-label="Average velocity × time" data-feedback="Displacement is a vector, so it goes with average velocity: s = v̄t.">Displacement</button>
+          </div>
+          <div class="match-targets">
+            <button type="button" class="match-target" data-key="as">Total distance ÷ time</button>
+            <button type="button" class="match-target" data-key="s">Average velocity × time</button>
+            <button type="button" class="match-target" data-key="av">Displacement ÷ time</button>
+            <button type="button" class="match-target" data-key="d">Average speed × time</button>
+          </div>
+        </div>
+        <div class="q-explain">Scalars go together: <strong>d = v̄t</strong> with distance and average speed. Vectors go together: <strong>s = v̄t</strong> with displacement and average velocity.</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-input" data-qid="5naac" data-answer="1300" data-v-answer="1000 * R"
+        data-vary="who = yacht | ferry | rowing boat | canoe; a = 0.8..3.0 by 0.1; b = 0.30..1.50 by 0.05; R = sqrt(a * a + b * b); keep a > b && abs(sf(R, 2) - R) <= 0.005 * R">
+        <p class="q-prompt"><span class="q-num">4.</span>A <span data-v="who">yacht</span> sails <span data-v="a">1.2</span> km east, then <span data-v="b">0.50</span> km south. Calculate the magnitude of its displacement.</p>
+        <figure class="figure">
+          <svg class="circuit" viewBox="0 0 390 180" role="img" aria-label="An arrow goes 1.2 km east from the start, then an arrow goes 0.50 km south to the end. A compass arrow shows north." data-vt-aria-label="An arrow goes {a} km east from the start, then an arrow goes {b} km south to the end. A compass arrow shows north.">
+            <path class="wire" d="M40 45H248" style="stroke-width:3"/>
+            <polygon points="260,45 246,38 246,52" fill="currentColor"/>
+            <path class="wire" d="M260 45V125" style="stroke-width:3"/>
+            <polygon points="260,137 253,123 267,123" fill="currentColor"/>
+            <circle cx="40" cy="45" r="5" fill="currentColor"/>
+            <text x="40" y="70" text-anchor="middle" fill="currentColor" font-size="14">start</text>
+            <text x="260" y="158" text-anchor="middle" fill="currentColor" font-size="14">end</text>
+            <text class="label" x="150" y="33" text-anchor="middle" style="font-size:16px"><tspan data-v="a">1.2</tspan> km east</text>
+            <text class="label" x="270" y="96" style="font-size:16px"><tspan data-v="b">0.50</tspan> km south</text>
+            <path class="wire" d="M60 170V132"/>
+            <polygon points="60,120 54,134 66,134" fill="currentColor"/>
+            <text class="label" x="60" y="112" text-anchor="middle" style="font-size:15px">N</text>
+          </svg>
+        </figure>
+        <div class="answer-row">
+          <label class="answer-label" for="av-yacht">s =</label>
+          <input class="answer" id="av-yacht" type="text" inputmode="decimal" autocomplete="off">
+          <span class="answer-unit">m</span>
+          <button type="button" class="tool q-check">Check</button>
+        </div>
+        <p class="mistake" data-value="1.3" data-v-value="R">That's in km. The answer box is in metres: kilo means × 10³.</p>
+        <p class="mistake" data-value="1700" data-v-value="1000 * (a + b)">That's the distance: the whole path. Displacement is the straight line from the start to the end, so use Pythagoras.</p>
+        <p class="mistake" data-value="1.7" data-v-value="a + b">That's the distance, in km. Displacement is the straight line from the start to the end, and the answer box is in metres.</p>
+        <p class="mistake" data-value="700" data-v-value="1000 * (a - b)">You've taken one part from the other. The two parts are at right angles, so use Pythagoras.</p>
+        <p class="mistake" data-value="1690000" data-v-value="1000000 * (a * a + b * b)">That's the displacement squared. Take the square root.</p>
+        <details class="hint"><summary>Hint</summary><p>Change km into m first: kilo means × 10³.</p><details class="hint"><summary>Another hint</summary><p>The two parts are at right angles. Use Pythagoras: s² = (<span data-v="a">1.2</span> × 10³)² + (<span data-v="b">0.50</span> × 10³)².</p><details class="hint"><summary>Another hint</summary><p>Add the squares, then take the square root.</p></details></details></details>
+        <div class="q-explain">
+          <ul class="working">
+            <li>s² = (<span data-v="a">1.2</span> × 10³)² + (<span data-v="b">0.50</span> × 10³)²</li>
+            <li>s = <span data-v="1000 * R|2sf">1300</span> m</li>
+          </ul>
+          <p>The distance is <span data-v="1000 * (a + b)|g">1700</span> m, but the <span data-v="who">yacht</span> ends up only <span data-v="1000 * R|2sf">1300</span> m from the start.</p>
+        </div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-input" data-qid="5rv1y" data-answer="1.5" data-v-answer="v"
+        data-vary="a = 300..900 by 50; b = 200..800 by 50; t = 5..15; v = (a + b) / (60 * t); w = sqrt(a * a + b * b) / (60 * t); keep a != b && nice(v, 2) && v >= 0.8 && v <= 2.0 && abs(v - 1) > 0.05 && abs(w - 1 / v) > 0.05 * w">
+        <p class="q-prompt"><span class="q-num">5.</span>A pupil walks <span data-v="a">600</span> m north to a shop, then <span data-v="b">300</span> m east to her friend's house. The walk takes <span data-v="t">10</span> minutes. Calculate her average speed.</p>
+        <figure class="figure">
+          <svg class="circuit" viewBox="0 0 300 240" role="img" aria-label="An arrow goes 600 m north from the start to the shop, then an arrow goes 300 m east to the friend's house. A compass arrow shows north." data-vt-aria-label="An arrow goes {a} m north from the start to the shop, then an arrow goes {b} m east to the friend's house. A compass arrow shows north.">
+            <path class="wire" d="M100 215V62" style="stroke-width:3"/>
+            <polygon points="100,50 93,64 107,64" fill="currentColor"/>
+            <path class="wire" d="M100 50H178" style="stroke-width:3"/>
+            <polygon points="190,50 176,43 176,57" fill="currentColor"/>
+            <circle cx="100" cy="215" r="5" fill="currentColor"/>
+            <text x="100" y="234" text-anchor="middle" fill="currentColor" font-size="14">start</text>
+            <text x="92" y="44" text-anchor="end" fill="currentColor" font-size="14">shop</text>
+            <text x="198" y="55" fill="currentColor" font-size="14">friend's</text>
+            <text x="198" y="72" fill="currentColor" font-size="14">house</text>
+            <text class="label" x="90" y="138" text-anchor="end" style="font-size:16px"><tspan data-v="a">600</tspan> m</text>
+            <text class="label" x="145" y="38" text-anchor="middle" style="font-size:16px"><tspan data-v="b">300</tspan> m</text>
+            <path class="wire" d="M260 190V152"/>
+            <polygon points="260,140 254,154 266,154" fill="currentColor"/>
+            <text class="label" x="260" y="132" text-anchor="middle" style="font-size:15px">N</text>
+          </svg>
+        </figure>
+        <div class="answer-row">
+          <label class="answer-label" for="av-shop">v̄ =</label>
+          <input class="answer" id="av-shop" type="text" inputmode="decimal" autocomplete="off">
+          <span class="answer-unit">m s⁻¹</span>
+          <button type="button" class="tool q-check">Check</button>
+        </div>
+        <p class="mistake" data-value="90" data-v-value="(a + b) / t">Have you changed minutes into seconds? There are 60 s in a minute.</p>
+        <p class="mistake" data-value="1.118" data-v-value="w">You've used the displacement. Average speed uses the total distance walked.</p>
+        <p class="mistake" data-value="0.667" data-v-value="60 * t / (a + b)">You've divided the time by the distance. Put the numbers into d = v̄t first, then get v̄ on its own.</p>
+        <p class="mistake" data-value="540000" data-v-value="(a + b) * 60 * t">You've multiplied. Rearrange d = v̄t to get v̄ on its own.</p>
+        <details class="hint"><summary>Hint</summary><p>Average speed uses the total distance: d = v̄t.</p><details class="hint"><summary>Another hint</summary><p>Total distance = <span data-v="a">600</span> + <span data-v="b">300</span> m. Time = <span data-v="t">10</span> × 60 s.</p><details class="hint"><summary>Another hint</summary><p>Put them into d = v̄t, then divide both sides by the time.</p></details></details></details>
+        <div class="q-explain">
+          <ul class="working">
+            <li>d = v̄t</li>
+            <li><span data-v="a + b|int">900</span> = v̄ × <span data-v="60 * t|int">600</span></li>
+            <li>v̄ = <span data-v="v">1.5</span> m s⁻¹</li>
+          </ul>
+        </div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-input" data-qid="5zh2b" data-answer="5" data-v-answer="v"
+        data-vary="a = 600..1500 by 100; b = 400..1200 by 100; t = 3..8; s = sqrt(a * a + b * b); v = s / (60 * t); keep a != b && abs(sf(v, 2) - v) <= 0.005 * v && v >= 3 && v <= 8 && (a + b) / (60 * t) <= 9">
+        <p class="q-prompt"><span class="q-num">6.</span>A cyclist rides <span data-v="a">1200</span> m south, then <span data-v="b">900</span> m west. This takes <span data-v="t">5</span> minutes. Calculate the magnitude of her average velocity.</p>
+        <figure class="figure">
+          <svg class="circuit" viewBox="0 0 300 200" role="img" aria-label="An arrow goes 1200 m south from the start, then an arrow goes 900 m west to the end. A compass arrow shows north." data-vt-aria-label="An arrow goes {a} m south from the start, then an arrow goes {b} m west to the end. A compass arrow shows north.">
+            <path class="wire" d="M220 30V138" style="stroke-width:3"/>
+            <polygon points="220,150 213,136 227,136" fill="currentColor"/>
+            <path class="wire" d="M220 150H142" style="stroke-width:3"/>
+            <polygon points="130,150 144,143 144,157" fill="currentColor"/>
+            <circle cx="220" cy="30" r="5" fill="currentColor"/>
+            <text x="230" y="35" fill="currentColor" font-size="14">start</text>
+            <text x="122" y="155" text-anchor="end" fill="currentColor" font-size="14">end</text>
+            <text class="label" x="230" y="96" style="font-size:16px"><tspan data-v="a">1200</tspan> m</text>
+            <text class="label" x="175" y="176" text-anchor="middle" style="font-size:16px"><tspan data-v="b">900</tspan> m</text>
+            <path class="wire" d="M50 90V52"/>
+            <polygon points="50,40 44,54 56,54" fill="currentColor"/>
+            <text class="label" x="50" y="32" text-anchor="middle" style="font-size:15px">N</text>
+          </svg>
+        </figure>
+        <div class="answer-row">
+          <label class="answer-label" for="av-cycle">v̄ =</label>
+          <input class="answer" id="av-cycle" type="text" inputmode="decimal" autocomplete="off">
+          <span class="answer-unit">m s⁻¹</span>
+          <button type="button" class="tool q-check">Check</button>
+        </div>
+        <p class="mistake" data-value="7" data-v-value="(a + b) / (60 * t)">That's her average speed: you used the total distance. Average velocity uses the displacement.</p>
+        <p class="mistake" data-value="300" data-v-value="s / t">Have you changed minutes into seconds? There are 60 s in a minute.</p>
+        <p class="mistake" data-value="420" data-v-value="(a + b) / t">Average velocity uses the displacement, not the total distance. And have you changed minutes into seconds?</p>
+        <p class="mistake" data-value="0.2" data-v-value="60 * t / s">You've divided the time by the displacement. Put the numbers into s = v̄t first, then get v̄ on its own.</p>
+        <p class="mistake" data-value="1500" data-v-value="s">That's the size of her displacement, in m. Now use s = v̄t to find the average velocity.</p>
+        <details class="hint"><summary>Hint</summary><p>Average velocity uses the displacement, not the distance: s = v̄t.</p><details class="hint"><summary>Another hint</summary><p>The displacement is the straight line from start to end: s² = <span data-v="a">1200</span>² + <span data-v="b">900</span>². The time is <span data-v="t">5</span> × 60 s.</p><details class="hint"><summary>Another hint</summary><p>Find s, then put it into s = v̄t and divide both sides by the time.</p></details></details></details>
+        <div class="q-explain">
+          <ul class="working">
+            <li>s² = <span data-v="a">1200</span>² + <span data-v="b">900</span>², so s = <span data-v="s|3sf">1500</span> m</li>
+            <li>s = v̄t</li>
+            <li><span data-v="s|3sf">1500</span> = v̄ × <span data-v="60 * t|int">300</span></li>
+            <li>v̄ = <span data-v="v|2sf">5.0</span> m s⁻¹</li>
+          </ul>
+          <p>Her average speed is higher, <span data-v="(a + b) / (60 * t)|2sf">7.0</span> m s⁻¹, because the distance she rides is longer than her displacement.</p>
+        </div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-input" data-qid="5z5sl" data-answer="150" data-v-answer="T"
+        data-vary="v = 8..20; s = 0.8..3.0 by 0.1; T = 1000 * s / v; keep nice(T, 2) && T >= 60 && T <= 400 && abs(T - 245) > 10 && s != 1 && abs(v / s - T / 60) > 0.04 * T / 60">
+        <p class="q-prompt"><span class="q-num">7.</span>A drone flies in a straight line with an average velocity of <span data-v="v">12</span> m s⁻¹ due north. Its displacement is <span data-v="s">1.8</span> km north. Calculate how long the flight takes.</p>
+        <div class="answer-row">
+          <label class="answer-label" for="av-drone">t =</label>
+          <input class="answer" id="av-drone" type="text" inputmode="decimal" autocomplete="off">
+          <span class="answer-unit">s</span>
+          <button type="button" class="tool q-check">Check</button>
+        </div>
+        <p class="mistake" data-value="0.15" data-v-value="s / v">Have you changed km into m? Kilo means × 10³.</p>
+        <p class="mistake" data-value="0.00667" data-v-value="v / (1000 * s)">You've divided the velocity by the displacement. Put the numbers into s = v̄t first, then get t on its own.</p>
+        <p class="mistake" data-value="6.67" data-v-value="v / s">You've divided the velocity by the displacement, and km needs changing into m.</p>
+        <p class="mistake" data-value="21600" data-v-value="1000 * s * v">You've multiplied. Rearrange s = v̄t to get t on its own.</p>
+        <p class="mistake" data-value="21.6" data-v-value="s * v">You've multiplied. Rearrange s = v̄t to get t on its own, and change km into m.</p>
+        <p class="mistake" data-value="2.5" data-v-value="T / 60">That's in minutes. The answer box is in seconds.</p>
+        <details class="hint"><summary>Hint</summary><p>Which relationship links displacement, average velocity and time?</p><details class="hint"><summary>Another hint</summary><p>s = v̄t. Kilo means × 10³, so the displacement is <span data-v="s">1.8</span> × 10³ m.</p><details class="hint"><summary>Another hint</summary><p><span data-v="s">1.8</span> × 10³ = <span data-v="v">12</span> × t. Divide both sides by <span data-v="v">12</span>.</p></details></details></details>
+        <div class="q-explain">
+          <ul class="working">
+            <li>s = v̄t</li>
+            <li><span data-v="s">1.8</span> × 10³ = <span data-v="v">12</span> × t</li>
+            <li>t = <span data-v="T|g">150</span> s</li>
+          </ul>
+        </div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-mcq" data-qid="5pf0d">
+        <p class="q-prompt"><span class="q-num">8.</span>Which of these is true for any journey?</p>
+        <div class="options">
+          <button type="button" class="option" data-feedback="They are only equal for a journey in one straight line with no turning back.">The average speed is always equal to the size of the average velocity.</button>
+          <button type="button" class="option" data-feedback="Having a direction doesn't make a quantity bigger. Compare the displacement with the distance.">The average velocity is always bigger than the average speed, because it has a direction.</button>
+          <button type="button" class="option" data-feedback="The distance travelled isn't zero, so the average speed isn't zero. It is the displacement, and so the average velocity, that is zero.">A journey that ends where it started has an average speed of zero.</button>
+          <button type="button" class="option" data-correct>The size of the average velocity is never bigger than the average speed.</button>
+        </div>
+        <div class="q-explain">The displacement is a straight line from start to end, so it can't be longer than the distance along the path. Over the same time, the size of the average velocity can't be bigger than the average speed.</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-input q-challenge" data-qid="5b85p" data-answer="3.5">
+        <p class="q-prompt"><span class="q-tag">Challenge</span><span class="q-num">9.</span>A runner runs 1.2 km north, then turns and runs due east. The whole run takes 10 minutes. The magnitude of her average velocity is 2.5 m s⁻¹. Calculate her average speed.</p>
+        <figure class="figure">
+          <svg class="circuit" viewBox="0 0 300 235" role="img" aria-label="An arrow goes 1.2 km north from the start, then an arrow of unknown length goes east to the end. A compass arrow shows north.">
+            <path class="wire" d="M100 210V72" style="stroke-width:3"/>
+            <polygon points="100,60 93,74 107,74" fill="currentColor"/>
+            <path class="wire" d="M100 60H178" style="stroke-width:3"/>
+            <polygon points="190,60 176,53 176,67" fill="currentColor"/>
+            <circle cx="100" cy="210" r="5" fill="currentColor"/>
+            <text x="100" y="229" text-anchor="middle" fill="currentColor" font-size="14">start</text>
+            <text x="198" y="65" fill="currentColor" font-size="14">end</text>
+            <text class="label" x="90" y="140" text-anchor="end" style="font-size:16px">1.2 km</text>
+            <text class="label" x="145" y="46" text-anchor="middle" style="font-size:18px">?</text>
+            <path class="wire" d="M260 180V142"/>
+            <polygon points="260,130 254,144 266,144" fill="currentColor"/>
+            <text class="label" x="260" y="122" text-anchor="middle" style="font-size:15px">N</text>
+          </svg>
+        </figure>
+        <div class="answer-row">
+          <label class="answer-label" for="av-run">v̄ =</label>
+          <input class="answer" id="av-run" type="text" inputmode="decimal" autocomplete="off">
+          <span class="answer-unit">m s⁻¹</span>
+          <button type="button" class="tool q-check">Check</button>
+        </div>
+        <p class="mistake" data-value="2.5">That's her average velocity, which is given. Average speed uses the total distance. (If you found the east part as 1500 − 1200, the parts are at right angles: use Pythagoras.)</p>
+        <p class="mistake" data-value="1.5">That's only the east part of the run. Average speed uses the total distance: add the north part.</p>
+        <p class="mistake" data-value="2">That's only the north part of the run. Find the east part as well, and add them.</p>
+        <p class="mistake" data-value="4.5">You've added the displacement to the north part. Use the displacement to find the east part first, with Pythagoras.</p>
+        <p class="mistake" data-value="5.2">The displacement is the longest side of the triangle, so take the squares away to find the east part.</p>
+        <p class="mistake" data-value="210">Have you changed minutes into seconds? There are 60 s in a minute.</p>
+        <details class="hint"><summary>Hint</summary><p>Use s = v̄t to find the size of her displacement first. The time is 10 × 60 s.</p><details class="hint"><summary>Another hint</summary><p>The displacement is the longest side of a right-angled triangle. The north part, 1.2 × 10³ m, is another side. Use Pythagoras to find the east part.</p><details class="hint"><summary>Another hint</summary><p>Add the north and east parts to get the distance, then use d = v̄t.</p></details></details></details>
+        <div class="q-explain">
+          <ul class="working">
+            <li>s = v̄t = 2.5 × 600 = 1500 m</li>
+            <li>east² = 1500² − (1.2 × 10³)², so east = 900 m</li>
+            <li>d = 1200 + 900 = 2100 m</li>
+            <li>d = v̄t</li>
+            <li>2100 = v̄ × 600</li>
+            <li>v̄ = 3.5 m s⁻¹</li>
+          </ul>
+        </div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">Free for teachers to use. No logins, no tracking.</div>
+  </footer>
+</body>
+</html>

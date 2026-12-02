@@ -41,17 +41,47 @@
 
     <section class="hero">
       <h1>Question bank</h1>
-      <p>Every question from the starters. Tick the ones you want, then Try them shows them as one starter and QR code gives pupils the link.</p>
+      <p>Tick the topics you want and choose how many questions: the bank picks a mix. Or choose
+        questions one by one. Try them shows the starter, QR code gives pupils the link.</p>
     </section>
 
     <div class="qb-levels" role="group" aria-label="Level" data-qb-levels></div>
-    <div class="units" data-qb-units></div>
+    <div class="qb-modes" role="group" aria-label="Choose by">
+      <button type="button" class="tool" data-qb-mode="topics" aria-pressed="true">By topic</button>
+      <button type="button" class="tool" data-qb-mode="questions" aria-pressed="false">By question</button>
+    </div>
 
-    <div class="qb-bar" data-qb-bar>
-      <span data-qb-count>None ticked</span>
-      <button type="button" class="tool" data-qb-clear>Clear</button>
-      <button type="button" class="tool" data-qb-share disabled>QR code</button>
-      <a class="tool qb-try" data-qb-try aria-disabled="true">Try them</a>
+    <!-- By topic: tick starters, the bank picks the questions -->
+    <div data-qb-by-topic>
+      <div class="units" data-qb-topics></div>
+      <section class="qb-picked" data-qb-picked hidden aria-live="polite">
+        <div class="qb-picked-head">
+          <h2>Your starter</h2>
+          <button type="button" class="tool" data-qb-repick>Pick again</button>
+        </div>
+        <ol class="qb-picked-list" data-qb-picked-list></ol>
+      </section>
+      <div class="qb-bar">
+        <span data-qb-topic-count>No topics ticked</span>
+        <label class="qb-how-many">Questions
+          <select data-qb-how-many>
+            <option>3</option><option>4</option><option selected>5</option><option>6</option><option>8</option><option>10</option>
+          </select>
+        </label>
+        <button type="button" class="tool" data-qb-topic-share disabled>QR code</button>
+        <a class="tool qb-try" data-qb-topic-try aria-disabled="true">Try them</a>
+      </div>
+    </div>
+
+    <!-- By question: tick each question -->
+    <div data-qb-by-question hidden>
+      <div class="units" data-qb-units></div>
+      <div class="qb-bar" data-qb-bar>
+        <span data-qb-count>None ticked</span>
+        <button type="button" class="tool" data-qb-clear>Clear</button>
+        <button type="button" class="tool" data-qb-share disabled>QR code</button>
+        <a class="tool qb-try" data-qb-try aria-disabled="true">Try them</a>
+      </div>
     </div>
   </main>
 

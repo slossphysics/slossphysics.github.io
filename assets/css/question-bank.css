@@ -43,7 +43,7 @@
   box-shadow: var(--pop);
   font-weight: 700;
 }
-.qb-bar [data-qb-count] { margin-right: auto; }
+.qb-bar [data-qb-count], .qb-bar [data-qb-topic-count] { margin-right: auto; }
 .qb-try { text-decoration: none; background: var(--accent); color: var(--accent-text); }
 .qb-try[aria-disabled="true"] { opacity: 0.45; pointer-events: none; }
 
@@ -90,3 +90,51 @@
 
 /* starter.html hides the spec line and LI for a mix of starters; their own display rules would show them */
 [data-bank-starter] [hidden] { display: none; }
+
+/* By topic / By question, and the topic list */
+.qb-modes { display: flex; flex-wrap: wrap; gap: 10px; margin: -6px 0 8px; }
+.qb-modes .tool[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--ink-text); }
+.qb-topics { list-style: none; margin: 0; padding: 0 22px 16px; }
+.qb-topics li { border-top: 2px solid var(--border); }
+.qb-topic {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 2px 14px;
+  align-items: start;
+  min-height: var(--tap);
+  padding: 12px 4px;
+  cursor: pointer;
+}
+.qb-topic input { width: 24px; height: 24px; margin: 1px 0 0; grid-row: span 2; accent-color: var(--accent); }
+.qb-topic-name { font-weight: 700; font-size: 1.1rem; line-height: 1.3; }
+
+/* The picked questions, shown before opening them */
+.qb-picked {
+  margin: 8px 0 0;
+  padding: 18px 22px;
+  border: var(--edge-w) solid var(--edge);
+  border-radius: var(--radius);
+  background: var(--surface);
+  box-shadow: var(--pop);
+}
+.qb-picked-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 8px; }
+.qb-picked-head h2 { margin: 0; font-size: 1.3rem; }
+.qb-picked-list { margin: 0; padding: 0 0 0 1.6em; }
+.qb-picked-list li { padding: 8px 0; border-top: 2px solid var(--border); }
+.qb-picked-list li:first-child { border-top: 0; }
+.qb-picked-list .qb-prompt, .qb-picked-list .qb-meta { display: block; }
+.qb-how-many { display: inline-flex; align-items: center; gap: 8px; font-weight: 700; }
+.qb-how-many select {
+  min-height: var(--tap);
+  padding: 0 10px;
+  border: 2px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+}
+@media (max-width: 600px) {
+  .qb-bar { flex-wrap: wrap; }
+  .qb-bar > span { flex-basis: 100%; }
+}
+[data-qb-by-topic] .units { padding-bottom: 8px; }

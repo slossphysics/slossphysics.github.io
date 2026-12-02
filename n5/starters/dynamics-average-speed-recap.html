@@ -90,26 +90,28 @@
         <div class="q-feedback" aria-live="polite"></div>
       </div>
 
-      <div class="q q-input" data-qid="57x2h" data-answer="25">
-        <p class="q-prompt"><span class="q-num">3.</span>A car travels 3 km in 2 minutes. What is its average speed?</p>
+      <div class="q q-input" data-qid="57x2h" data-answer="25" data-v-answer="v"
+        data-vary="who, lo, hi = car, 15, 30 | bus, 8, 20 | train, 25, 50 | cyclist, 4, 8 | motorbike, 15, 30;
+          km = 1..9 by 0.5; min = 2..12; v = km * 1000 / (min * 60); keep v >= lo && v <= hi && nice(v, 2)">
+        <p class="q-prompt"><span class="q-num">3.</span>A <span data-v="who">car</span> travels <span data-v="km|g">3</span> km in <span data-v="min">2</span> minutes. What is its average speed?</p>
         <div class="answer-row">
           <label class="answer-label" for="asr-car">v̄ =</label>
           <input class="answer" id="asr-car" type="text" inputmode="decimal" autocomplete="off">
           <span class="answer-unit">m/s</span>
           <button type="button" class="tool q-check">Check</button>
         </div>
-        <p class="mistake" data-value="1.5">That's 3 ÷ 2: the units haven't been changed. Change km into m and minutes into s first.</p>
-        <p class="mistake" data-value="1500">You've changed the km into m, but not the minutes into seconds.</p>
-        <p class="mistake" data-value="0.025">You've changed the minutes into seconds, but not the km into m.</p>
-        <p class="mistake" data-value="0.04">You've divided the wrong way up: time ÷ distance. Average speed is distance ÷ time.</p>
-        <p class="mistake" data-value="360000">You've multiplied. Rearrange d = v̄t to get v̄ on its own.</p>
-        <details class="hint"><summary>Hint</summary><p>Change the units before you use d = v̄t. How many metres in 1 km? How many seconds in 1 minute?</p><details class="hint"><summary>Another hint</summary><p>d = 3 × 10³ m and t = 2 × 60 = 120 s.</p><details class="hint"><summary>Another hint</summary><p>Now put them in: 3 × 10³ = v̄ × 120.</p></details></details></details>
+        <p class="mistake" data-value="1.5" data-v-value="km / min">That's <span data-v="km|g">3</span> ÷ <span data-v="min">2</span>: the units haven't been changed. Change km into m and minutes into s first.</p>
+        <p class="mistake" data-value="1500" data-v-value="km * 1000 / min">You've changed the km into m, but not the minutes into seconds.</p>
+        <p class="mistake" data-value="0.025" data-v-value="km / (min * 60)">You've changed the minutes into seconds, but not the km into m.</p>
+        <p class="mistake" data-value="0.04" data-v-value="min * 60 / (km * 1000)">You've divided the wrong way up: time ÷ distance. Average speed is distance ÷ time.</p>
+        <p class="mistake" data-value="360000" data-v-value="km * 1000 * min * 60">You've multiplied. Rearrange d = v̄t to get v̄ on its own.</p>
+        <details class="hint"><summary>Hint</summary><p>Change the units before you use d = v̄t. How many metres in 1 km? How many seconds in 1 minute?</p><details class="hint"><summary>Another hint</summary><p>d = <span data-v="km|g">3</span> × 10³ m and t = <span data-v="min">2</span> × 60 = <span data-v="min * 60">120</span> s.</p><details class="hint"><summary>Another hint</summary><p>Now put them in: <span data-v="km|g">3</span> × 10³ = v̄ × <span data-v="min * 60">120</span>.</p></details></details></details>
         <div class="q-explain">
-          <p>d = 3 × 10³ m &nbsp;&nbsp; t = 2 × 60 = 120 s</p>
+          <p>d = <span data-v="km|g">3</span> × 10³ m &nbsp;&nbsp; t = <span data-v="min">2</span> × 60 = <span data-v="min * 60">120</span> s</p>
           <ul class="working">
             <li>d = v̄t</li>
-            <li>3 × 10³ = v̄ × 120</li>
-            <li>v̄ = 25 m/s</li>
+            <li><span data-v="km|g">3</span> × 10³ = v̄ × <span data-v="min * 60">120</span></li>
+            <li>v̄ = <span data-v="v">25</span> m/s</li>
           </ul>
         </div>
         <div class="q-feedback" aria-live="polite"></div>

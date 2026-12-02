@@ -55,12 +55,40 @@
     clear() { try { localStorage.removeItem(SAVED); } catch (e) { /* nothing kept */ } },
   };
 
-  // A question's line in a list: its prompt, and the starter it comes from
-  function questionItem(id) {
+  // A question as this room's pupils see it. Questions whose numbers change (vary.js) take them
+  // from the room code and the question's slot, exactly as room-starter.js's page does.
+  function roomQuestion(id, slot, code) {
+    const tpl = document.createElement('template');
+    tpl.innerHTML = SlossBank.markup([id]).html;
+    const q = tpl.content.querySelector('.q');
+    if (q && code && window.SlossVary) SlossVary.apply(q, SlossVary.key('room:' + code, slot, id));
+    return q;
+  }
+  function promptOf(q, f) {
+    const p = q && q.querySelector('.q-prompt');
+    if (!p) return f.q.prompt;
+    const c = p.cloneNode(true);
+    c.querySelectorAll('.q-num, .q-tag').forEach((x) => x.remove());
+    return c.textContent.replace(/\s+/g, ' ').trim();
+  }
+
+  // A question's line in a list: its prompt, and the starter it comes from. Once the room is open
+  // (code given) the prompt has the room's numbers, and a closed Answer box holds the worked answer
+  // to go through on the board.
+  function questionItem(id, slot, code) {
     const f = SlossBank.get(id);
     if (!f) return '<li>Question ' + esc(id) + ' (not in the bank)</li>';
-    return '<li><span class="lr-prompt">' + esc(f.q.prompt) + '</span> <span class="lr-small">' +
-      esc(f.page.title) + (f.q.challenge ? ' · Challenge' : '') + '</span></li>';
+    const q = code ? roomQuestion(id, slot, code) : null;
+    let answer = '';
+    if (q) {
+      const explain = q.querySelector('.q-explain');
+      const unit = q.querySelector('.answer-unit');
+      if (explain) answer = explain.innerHTML;
+      else if (q.dataset.answer) answer = esc(q.dataset.answer + (unit ? ' ' + unit.textContent : ''));
+    }
+    return '<li><span class="lr-prompt">' + esc(promptOf(q, f)) + '</span> <span class="lr-small">' +
+      esc(f.page.title) + (f.q.challenge ? ' · Challenge' : '') + (f.q.vary ? (code ? ' · Numbers for this room' : ' · Numbers change when the room opens') : '') + '</span>' +
+      (answer ? '<details class="lr-answer"><summary>Answer</summary><div>' + answer + '</div></details>' : '') + '</li>';
   }
 
   // ---------- Before the room opens ----------
@@ -77,7 +105,7 @@
     $('[data-lr-no-questions]').hidden = !!ids.length;
     if (ids.length) {
       $('[data-lr-q-count]').textContent = plural(ids.length, 'question', 'questions') + ':';
-      $('[data-lr-qlist]').innerHTML = ids.map(questionItem).join('');
+      $('[data-lr-qlist]').innerHTML = ids.map((id, i) => questionItem(id, i, '')).join('');
     }
     const saved = store.get();
     const back = $('[data-lr-back]');
@@ -119,11 +147,11 @@
     $('[data-lr-code]').textContent = r.code;
     $('[data-lr-qr]').innerHTML = SlossQR.svg(joinLink(r.code));
     $('[data-lr-link]').value = joinLink(r.code);
-    $('[data-lr-qlist-room]').innerHTML = r.q.map(questionItem).join('');
+    $('[data-lr-qlist-room]').innerHTML = r.q.map((id, i) => questionItem(id, i, r.code)).join('');
     $('[data-lr-thead]').innerHTML = '<tr><th scope="col">Pupil</th>' +
       r.q.map((id, i) => {
         const f = SlossBank.get(id);
-        return '<th scope="col" title="' + esc(f ? f.q.prompt : id) + '">Q' + (i + 1) + '</th>';
+        return '<th scope="col" title="' + esc(f ? promptOf(roomQuestion(id, i, r.code), f) : id) + '">Q' + (i + 1) + '</th>';
       }).join('') + '<th scope="col">Right</th></tr>';
     $('[data-lr-rows]').textContent = '';
     $('[data-lr-tfoot]').textContent = '';

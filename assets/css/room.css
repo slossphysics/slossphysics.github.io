@@ -55,6 +55,11 @@
 .lr-qlist { margin: 8px 0 12px; padding-left: 1.6em; }
 .lr-qlist li { margin: 6px 0; }
 .lr-prompt { display: block; }
+/* The worked answer under each question, closed until the teacher opens it on the board */
+.lr-answer { margin: 4px 0 10px; }
+.lr-answer summary { cursor: pointer; font-weight: 700; color: var(--muted); min-height: 44px; display: flex; align-items: center; }
+.lr-answer > div { padding: 8px 12px; border-left: 4px solid var(--border); }
+.lr-answer > div p { margin: 0 0 6px; }
 
 /* How to join: QR code beside the code */
 .lr-join { display: flex; flex-wrap: wrap; gap: 20px; align-items: center; }

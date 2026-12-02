@@ -16,6 +16,19 @@
   // there is a check-up at the end
   const pages = [...new Set(found.map((f) => f.page))];
   const missing = SlossBank.render(box, ids, { sections: pages.length > 1 });
+
+  // Questions whose numbers change (vary.js) get them from a seed: a live room's code, or &s= in the
+  // link. Each question's numbers come from the seed, its place in the link (its slot, which is
+  // how a room keeps results) and its id. No seed: the questions are as written.
+  const room = String(query.room || '').toUpperCase().replace(/[^A-Z]/g, '');
+  const seed = room ? 'room:' + room : String(query.s || '').replace(/[^a-z0-9]/gi, '');
+  if (seed && window.SlossVary) {
+    box.querySelectorAll('.q[data-vary]').forEach((q) => {
+      SlossVary.apply(q, SlossVary.key(seed, ids.indexOf(q.dataset.qid), q.dataset.qid));
+    });
+  }
+  // Sharing this starter keeps its numbers (no seed: as written), so pupils match the board
+  SlossShare.setSeed(room ? '' : query.s);
   if (pages.length === 1) {
     const page = pages[0];
     main.querySelector('h1').textContent = page.title;

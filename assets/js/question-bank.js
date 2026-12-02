@@ -107,6 +107,8 @@
 
   function repick() {
     pick = pickQuestions(Number(howMany.value));
+    // New numbers too, for questions whose numbers change
+    SlossShare.newSeed();
     drawPick();
   }
 
@@ -116,7 +118,7 @@
     pickedList.innerHTML = pick.map((id) => {
       const f = SlossBank.get(id);
       return '<li><span class="qb-prompt">' + esc(f.q.prompt) + '</span>' +
-        '<span class="qb-meta">' + esc(f.page.title) + ' · ' + TYPES[f.q.type] + (f.q.challenge ? ' · Challenge' : '') + '</span></li>';
+        '<span class="qb-meta">' + esc(f.page.title) + ' · ' + TYPES[f.q.type] + (f.q.challenge ? ' · Challenge' : '') + (f.q.vary ? ' · Numbers change' : '') + '</span></li>';
     }).join('');
     setLink(topicTry, pick);
     setLink(topicRoom, pick);
@@ -200,7 +202,7 @@
             p.questions.map((q) => '<li><label class="qb-q' + (q.pageOnly ? ' is-page-only' : '') + '">' +
               '<input type="checkbox" value="' + q.id + '"' + (ticked.has(q.id) ? ' checked' : '') + (q.pageOnly ? ' disabled' : '') + '>' +
               '<span class="qb-prompt">' + esc(q.prompt) + '</span>' +
-              '<span class="qb-meta">' + TYPES[q.type] + (q.challenge ? ' · Challenge' : '') + (q.section ? ' · ' + esc(q.section) : '') +
+              '<span class="qb-meta">' + TYPES[q.type] + (q.challenge ? ' · Challenge' : '') + (q.vary ? ' · Numbers change' : '') + (q.section ? ' · ' + esc(q.section) : '') +
               (q.pageOnly ? ' · Only works on its own starter'
                 : ' · <a href="' + esc(SlossShare.starterHref([q.id])) + '"' + T + '>' + q.id + '</a>') +
               '</span></label></li>').join('') +

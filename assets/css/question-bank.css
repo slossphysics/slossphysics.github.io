@@ -87,3 +87,6 @@
   color: var(--muted);
 }
 .share-note { margin: 10px 0 0; font-size: 0.9rem; color: var(--muted); }
+
+/* starter.html hides the spec line and LI for a mix of starters; their own display rules would show them */
+[data-bank-starter] [hidden] { display: none; }

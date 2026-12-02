@@ -120,12 +120,17 @@
   const topicCheck = document.querySelector('[data-topic-check] .topic-list');
   function updateTopicCheck() {
     if (!topicCheck) return;
+    // Headings with the same name share one row (a starter made from the question bank can come
+    // back to a topic), and a heading with only the Challenge under it gets no row
     const groups = [];
+    let group = null;
     document.querySelectorAll('.q-section, .q').forEach((el) => {
-      if (el.classList.contains('q-section')) groups.push({ name: el.textContent, qs: [] });
-      else if (groups.length && !el.classList.contains('q-challenge')) groups[groups.length - 1].qs.push(el);
+      if (el.classList.contains('q-section')) {
+        group = groups.find((g) => g.name === el.textContent);
+        if (!group) groups.push(group = { name: el.textContent, qs: [] });
+      } else if (group && !el.classList.contains('q-challenge')) group.qs.push(el);
     });
-    topicCheck.innerHTML = groups.map((g) => {
+    topicCheck.innerHTML = groups.filter((g) => g.qs.length).map((g) => {
       const total = g.qs.length;
       const done = g.qs.filter((q) => q.classList.contains('is-solved')).length;
       const first = g.qs.filter((q) => q.classList.contains('is-solved') && !('slipped' in q.dataset)).length;

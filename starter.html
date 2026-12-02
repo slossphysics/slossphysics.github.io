@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Starter · Sloss Physics</title>
+  <meta name="description" content="A starter made from questions in the Sloss Physics question bank.">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/starter.css">
+  <link rel="stylesheet" href="assets/css/question-bank.css">
+  <script src="assets/bank/bge.js" defer></script>
+  <script src="assets/bank/n4.js" defer></script>
+  <script src="assets/bank/n5.js" defer></script>
+  <script src="assets/js/bank.js" defer></script>
+  <script src="assets/js/qr.js" defer></script>
+  <script src="assets/js/share-link.js" defer></script>
+  <script src="assets/js/bank-starter.js" defer></script>
+  <script src="assets/js/circuit-symbols.js" defer></script>
+  <script src="assets/js/starter.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html"><svg viewBox="0 0 34 22" aria-hidden="true"><path d="M2 11Q9.5-3 17 11T32 11" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Sloss<span>Physics</span></a>
+      <nav class="level-nav" aria-label="Levels">
+        <ul>
+          <li><a data-level="bge" href="bge/index.html">BGE</a></li>
+          <li><a data-level="n4" href="n4/index.html">N4</a></li>
+          <li><a data-level="n5" href="n5/index.html">N5</a></li>
+          <li><a data-level="higher" href="higher/index.html">Higher</a></li>
+          <li><a data-level="ah" href="ah/index.html">AH</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- A starter made from bank questions: starter.html?q=5k3fa.5x81b… (see docs/question-bank.md).
+       On the Google copy the address reaches the page as window.SLOSS_QUERY instead. -->
+  <main class="wrap starter" data-bank-starter>
+    <ol class="crumbs">
+      <li><a href="index.html">All levels</a></li>
+      <li>Starter</li>
+    </ol>
+
+    <p class="spec-ref" data-bs-spec hidden></p>
+    <h1>Starter</h1>
+    <div class="lisc" data-bs-li hidden><p></p></div>
+    <p class="qb-missing" data-bs-missing hidden></p>
+
+    <div class="toolbar">
+      <div class="timer" data-timer>
+        <select aria-label="Timer length">
+          <option value="5">5 min</option>
+          <option value="8" selected>8 min</option>
+          <option value="10">10 min</option>
+        </select>
+        <output class="timer-display">8:00</output>
+        <button type="button" class="tool" data-timer-toggle>Start</button>
+      </div>
+      <button type="button" class="tool" data-reset>Reset</button>
+      <button type="button" class="tool" data-bs-share>QR code</button>
+    </div>
+
+    <div data-bs-questions></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">Free for teachers to use. No logins, no tracking.</div>
+  </footer>
+</body>
+</html>

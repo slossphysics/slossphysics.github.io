@@ -13,9 +13,9 @@
   <script src="assets/bank/n4.js" defer></script>
   <script src="assets/bank/n5.js" defer></script>
   <script src="assets/js/bank.js" defer></script>
+  <script src="assets/js/qr.js" defer></script>
+  <script src="assets/js/share-link.js" defer></script>
   <script src="assets/js/question-bank.js" defer></script>
-  <script src="assets/js/circuit-symbols.js" defer></script>
-  <script src="assets/js/starter.js" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -33,8 +33,7 @@
     </div>
   </header>
 
-  <!-- The list of questions, shown when the address has no ?q= -->
-  <main class="wrap qb" data-qb-list hidden>
+  <main class="wrap qb" data-qb-list>
     <ol class="crumbs">
       <li><a href="index.html">All levels</a></li>
       <li>Question bank</li>
@@ -42,7 +41,7 @@
 
     <section class="hero">
       <h1>Question bank</h1>
-      <p>Every question from the starters. Tick the ones you want and press Try them to see them as one starter.</p>
+      <p>Every question from the starters. Tick the ones you want, then Try them shows them as one starter and QR code gives pupils the link.</p>
     </section>
 
     <div class="qb-levels" role="group" aria-label="Level" data-qb-levels></div>
@@ -51,35 +50,9 @@
     <div class="qb-bar" data-qb-bar>
       <span data-qb-count>None ticked</span>
       <button type="button" class="tool" data-qb-clear>Clear</button>
+      <button type="button" class="tool" data-qb-share disabled>QR code</button>
       <a class="tool qb-try" data-qb-try aria-disabled="true">Try them</a>
     </div>
-  </main>
-
-  <!-- A starter made from the bank, shown for ?q=5k3fa.5x81b… -->
-  <main class="wrap starter" data-qb-starter hidden>
-    <ol class="crumbs">
-      <li><a href="index.html">All levels</a></li>
-      <li><a href="question-bank.html">Question bank</a></li>
-      <li>Starter</li>
-    </ol>
-
-    <h1>Starter</h1>
-    <p class="qb-missing" data-qb-missing hidden></p>
-
-    <div class="toolbar">
-      <div class="timer" data-timer>
-        <select aria-label="Timer length">
-          <option value="5">5 min</option>
-          <option value="8" selected>8 min</option>
-          <option value="10">10 min</option>
-        </select>
-        <output class="timer-display">8:00</output>
-        <button type="button" class="tool" data-timer-toggle>Start</button>
-      </div>
-      <button type="button" class="tool" data-reset>Reset</button>
-    </div>
-
-    <div data-qb-questions></div>
   </main>
 
   <footer class="site-footer">

@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Live room · Sloss Physics</title>
+  <meta name="description" content="Run a starter live: pupils join with a made-up name and their answers appear on the teacher's screen.">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/starter.css">
+  <link rel="stylesheet" href="assets/css/room.css">
+  <script src="assets/bank/bge.js" defer></script>
+  <script src="assets/bank/n4.js" defer></script>
+  <script src="assets/bank/n5.js" defer></script>
+  <script src="assets/js/bank.js" defer></script>
+  <script src="assets/js/qr.js" defer></script>
+  <script src="assets/js/share-link.js" defer></script>
+  <script src="assets/js/room.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html"><svg viewBox="0 0 34 22" aria-hidden="true"><path d="M2 11Q9.5-3 17 11T32 11" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Sloss<span>Physics</span></a>
+      <nav class="level-nav" aria-label="Levels">
+        <ul>
+          <li><a data-level="bge" href="bge/index.html">BGE</a></li>
+          <li><a data-level="n4" href="n4/index.html">N4</a></li>
+          <li><a data-level="n5" href="n5/index.html">N5</a></li>
+          <li><a data-level="higher" href="higher/index.html">Higher</a></li>
+          <li><a data-level="ah" href="ah/index.html">AH</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- The teacher's live room (see docs/rooms.md): room.html?q=id.id.id, from Live room on the
+       question bank. Works only on the Google copy (?page=room&q=…), where Rooms.gs answers it.
+       Pupils join at ?page=starter&room=CODE, or type the code here. -->
+  <main class="wrap live-room" data-live-room>
+    <ol class="crumbs">
+      <li><a href="index.html">All levels</a></li>
+      <li><a href="question-bank.html" data-lr-bank>Question bank</a></li>
+      <li>Live room</li>
+    </ol>
+
+    <h1>Live room</h1>
+    <p class="lr-msg" data-lr-msg role="alert" hidden></p>
+
+    <!-- On slossphysics.com: rooms need the Google copy -->
+    <section data-lr-view="off" hidden>
+      <p class="lr-lead">Live rooms only work on the Google copy of the site, which pupils' iPads can reach.
+        <a data-lr-google href="#">Open this room page there</a>.</p>
+    </section>
+
+    <section data-lr-view="start" hidden>
+      <div class="lr-start">
+        <div class="lr-card lr-teacher">
+          <h2>Teacher</h2>
+          <div data-lr-has-questions hidden>
+            <p data-lr-q-count></p>
+            <ol class="lr-qlist" data-lr-qlist></ol>
+            <button type="button" class="tool lr-big" data-lr-open>Open the room</button>
+            <p class="lr-small">Pupils join with a made-up name, no login. Their answers are deleted
+              when you close the room, or 6 hours after it opens.</p>
+          </div>
+          <p data-lr-no-questions hidden>Choose topics or questions on the
+            <a data-lr-bank href="question-bank.html">question bank</a>, then press Live room.</p>
+          <button type="button" class="tool" data-lr-back hidden></button>
+        </div>
+        <form class="lr-card lr-pupil" data-lr-join method="get" target="_top">
+          <h2>Pupil</h2>
+          <input type="hidden" name="page" value="starter">
+          <label for="lr-code">Room code</label>
+          <div class="lr-row">
+            <input id="lr-code" class="lr-code-input" name="room" type="text" autocomplete="off"
+              autocapitalize="characters" spellcheck="false" maxlength="4" required data-lr-code-input>
+            <button type="submit" class="tool">Join</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- The teacher's screen while the room is open -->
+    <section data-lr-view="room" hidden>
+      <div class="lr-card lr-join" data-lr-join-card>
+        <div class="lr-qr" data-lr-qr></div>
+        <div class="lr-join-text">
+          <p class="lr-small">Scan to join, or type the code on the Live room page</p>
+          <p class="lr-code" data-lr-code></p>
+          <div class="lr-row">
+            <input type="text" readonly aria-label="Link to join" data-lr-link>
+            <button type="button" class="tool" data-lr-copy>Copy link</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="lr-card">
+        <div class="lr-head">
+          <h2 data-lr-count>Nobody has joined yet</h2>
+          <div class="lr-tools">
+            <button type="button" class="tool" data-lr-qr-toggle aria-pressed="true">QR code</button>
+            <button type="button" class="tool" data-lr-names aria-pressed="true">Names</button>
+            <button type="button" class="tool" data-lr-close>Close room</button>
+          </div>
+        </div>
+        <div class="lr-grid-wrap">
+          <table class="lr-grid">
+            <thead data-lr-thead></thead>
+            <tbody data-lr-rows></tbody>
+            <tfoot data-lr-tfoot></tfoot>
+          </table>
+        </div>
+        <p class="lr-key"><span class="lr-cell is-first">Right</span> first time
+          <span class="lr-cell is-later">Right</span> after a wrong try
+          <span class="lr-cell is-wrong">Wrong</span> not right yet</p>
+        <p class="lr-small" data-lr-status aria-live="polite"></p>
+      </div>
+
+      <div class="lr-card">
+        <h2>The questions</h2>
+        <ol class="lr-qlist" data-lr-qlist-room></ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">Free for teachers to use. No logins, no tracking.</div>
+  </footer>
+</body>
+</html>

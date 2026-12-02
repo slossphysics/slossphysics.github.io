@@ -40,9 +40,12 @@
     return new Set([...box.querySelectorAll('details[open]')].map((d) => d.dataset.unit));
   }
 
+  // Try them (the starter) or Live room (the teacher's room page on the Google copy)
   function setLink(a, ids) {
+    const room = 'roomLink' in a.dataset;
+    if (room) a.target = SlossShare.roomTarget;
     if (ids.length) {
-      a.href = SlossShare.starterHref(ids);
+      a.href = room ? SlossShare.roomHref(ids) : SlossShare.starterHref(ids);
       a.removeAttribute('aria-disabled');
     } else {
       a.removeAttribute('href');
@@ -59,6 +62,7 @@
   const howMany = main.querySelector('[data-qb-how-many]');
   const topicTry = main.querySelector('[data-qb-topic-try]');
   const topicShare = main.querySelector('[data-qb-topic-share]');
+  const topicRoom = main.querySelector('[data-qb-topic-room]');
   const topics = new Set();   // ticked starter keys
   let pick = [];              // the picked question ids, in starter order
 
@@ -115,6 +119,7 @@
         '<span class="qb-meta">' + esc(f.page.title) + ' · ' + TYPES[f.q.type] + (f.q.challenge ? ' · Challenge' : '') + '</span></li>';
     }).join('');
     setLink(topicTry, pick);
+    setLink(topicRoom, pick);
     topicShare.disabled = !pick.length;
   }
 
@@ -153,6 +158,7 @@
   const count = main.querySelector('[data-qb-count]');
   const tryLink = main.querySelector('[data-qb-try]');
   const shareBtn = main.querySelector('[data-qb-share]');
+  const roomLink = main.querySelector('[data-qb-room]');
   const ticked = new Set();
 
   // The ticked questions in the bank's order (starter by starter), not the order they were ticked
@@ -162,6 +168,7 @@
     count.textContent = ticked.size ? ticked.size + ' ticked' : 'None ticked';
     const order = inOrder();
     setLink(tryLink, order);
+    setLink(roomLink, order);
     shareBtn.disabled = !order.length;
     // A starter's "Tick all" box is ticked when all its questions are, and half-ticked for some
     units.querySelectorAll('[data-qb-all]').forEach((all) => {

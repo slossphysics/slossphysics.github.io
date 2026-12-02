@@ -1,0 +1,101 @@
+/* Live rooms: the teacher's room page (room.html) and the pupil's name line on starter.html */
+
+/* ----- Pupil: starter.html?room=CODE ----- */
+.room-bar {
+  margin: 4px 0 8px;
+  padding: 10px 14px;
+  border: var(--edge-w) solid var(--good);
+  border-radius: var(--radius);
+  background: var(--good-bg);
+  font-size: 1.1rem;
+}
+.room-bar strong { color: var(--good); }
+.room-bar.is-bad { border-color: var(--bad); background: var(--bad-bg); }
+
+/* ----- Teacher: room.html ----- */
+.live-room [hidden] { display: none; }
+.live-room h1 { margin: 16px 0 8px; }
+.lr-lead { font-size: 1.2rem; color: var(--muted); max-width: 40em; }
+.lr-small { color: var(--muted); font-size: 0.95rem; }
+.lr-msg {
+  padding: 12px 16px;
+  border: var(--edge-w) solid var(--bad);
+  border-radius: var(--radius);
+  background: var(--bad-bg);
+  font-weight: 600;
+}
+.lr-msg.is-calm { border-color: var(--good); background: var(--good-bg); }
+
+.lr-card {
+  margin: 16px 0;
+  padding: 20px;
+  border: var(--edge-w) solid var(--edge);
+  border-radius: var(--radius);
+  background: var(--surface);
+  box-shadow: var(--pop);
+}
+.lr-card h2 { margin: 0 0 12px; font-size: 1.3rem; }
+.lr-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.lr-row input {
+  flex: 1 1 10em;
+  min-width: 0;
+  min-height: var(--tap);
+  padding: 6px 12px;
+  border: var(--edge-w) solid var(--edge);
+  border-radius: 12px;
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+}
+.lr-big { font-size: 1.2rem; padding: 12px 24px; margin: 8px 0; }
+
+.lr-start { display: grid; grid-template-columns: 2fr minmax(240px, 1fr); gap: 0 20px; align-items: start; }
+.lr-pupil label { display: block; font-weight: 700; margin-bottom: 6px; }
+.lr-code-input { text-transform: uppercase; letter-spacing: 0.2em; font-weight: 700; font-size: 1.2rem; max-width: 7em; }
+.lr-qlist { margin: 8px 0 12px; padding-left: 1.6em; }
+.lr-qlist li { margin: 6px 0; }
+.lr-prompt { display: block; }
+
+/* How to join: QR code beside the code */
+.lr-join { display: flex; flex-wrap: wrap; gap: 20px; align-items: center; }
+.lr-qr { width: min(42vh, 340px); min-width: 180px; }
+.lr-qr svg { display: block; width: 100%; height: auto; }
+.lr-join-text { flex: 1 1 260px; }
+.lr-join-text .lr-small { margin: 0; }
+.lr-code {
+  margin: 4px 0 12px;
+  font-family: var(--font-head);
+  font-size: clamp(3rem, 9vw, 6rem);
+  font-weight: 800;
+  letter-spacing: 0.15em;
+  line-height: 1;
+}
+.lr-join-text input { font-size: 0.85rem; }
+/* QR code off: just the code, in one line */
+.lr-join.is-small .lr-qr, .lr-join.is-small .lr-row { display: none; }
+.lr-join.is-small .lr-code { font-size: 2.5rem; margin: 4px 0 0; }
+
+.lr-head { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; margin-bottom: 8px; }
+.lr-head h2 { margin: 0; }
+.lr-tools { display: flex; flex-wrap: wrap; gap: 8px; }
+
+/* The grid: a row per pupil, a column per question */
+.lr-grid-wrap { overflow-x: auto; }
+.lr-grid { border-collapse: separate; border-spacing: 3px; font-size: 1rem; min-width: 100%; }
+.lr-grid th, .lr-grid td { padding: 6px 8px; text-align: center; white-space: nowrap; }
+.lr-grid th[scope="row"], .lr-grid thead th:first-child { text-align: left; }
+.lr-grid thead th { color: var(--muted); font-size: 0.9rem; cursor: help; }
+.lr-grid tfoot th, .lr-grid tfoot td { color: var(--muted); font-size: 0.9rem; border-top: 2px solid var(--border); }
+.lr-cell { border-radius: 8px; font-weight: 700; }
+.lr-cell small { font-weight: 400; font-size: 0.8em; }
+.lr-cell.is-first { background: var(--good); color: var(--surface); }
+.lr-cell.is-later { background: var(--good-bg); color: var(--good); }
+.lr-cell.is-wrong { background: var(--bad-bg); color: var(--bad); }
+.lr-cell.is-none { color: var(--muted); font-weight: 400; }
+.lr-total { font-weight: 700; }
+.lr-key { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin: 12px 0 0; color: var(--muted); font-size: 0.9rem; }
+.lr-key .lr-cell { display: inline-block; padding: 2px 8px; }
+
+@media (max-width: 760px) {
+  .lr-start { grid-template-columns: 1fr; }
+}

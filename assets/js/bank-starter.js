@@ -46,7 +46,10 @@
   } else if (!ids.length) {
     const note = main.querySelector('[data-bs-missing]');
     note.hidden = false;
-    note.textContent = 'This link has no questions in it. Check the link or the QR code you used.';
+    // A live room link has only the room code; Code.gs finds no questions if the room has gone
+    note.textContent = query.room
+      ? 'There is no room ' + String(query.room).toUpperCase() + ' open. Check the code with your teacher.'
+      : 'This link has no questions in it. Check the link or the QR code you used.';
   }
 
   const share = main.querySelector('[data-bs-share]');

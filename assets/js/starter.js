@@ -47,6 +47,11 @@
 //                        tools only: starters leave it out, since pupils could tap it.
 //   [data-reset]         button that clears every answer on the page.
 //   [data-timer]         countdown: a <select> of minutes, .timer-display, [data-timer-toggle].
+//
+// Each time a question is marked, its .q gets a "starter:mark" event (it bubbles) with
+// detail { right, answer }: right is true when the question is solved, false for a wrong try,
+// and answer is what the pupil gave, where that means something (the typed number, the option
+// tapped), otherwise "". Live rooms (room-starter.js) send these to the teacher.
 (function () {
   'use strict';
 
@@ -108,14 +113,22 @@
     ], {}, true);
   }
 
-  function solve(q) {
+  function announce(q, right, answer) {
+    q.dispatchEvent(new CustomEvent('starter:mark', { bubbles: true, detail: { right, answer: answer || '' } }));
+  }
+
+  function solve(q, answer) {
     q.classList.add('is-solved');
     q.querySelectorAll('button, input').forEach((b) => { b.disabled = true; });
     updateTopicCheck();
+    announce(q, true, answer);
   }
 
   // A wrong answer: the topic check no longer counts this question as right first time
-  function slip(q) { q.dataset.slipped = ''; }
+  function slip(q, answer) {
+    q.dataset.slipped = '';
+    announce(q, false, answer);
+  }
 
   const topicCheck = document.querySelector('[data-topic-check] .topic-list');
   function updateTopicCheck() {
@@ -160,12 +173,12 @@
             say(q, 'good', 'Correct!', left + ' more to find.');
             return;
           }
-          solve(q);
+          solve(q, btn.textContent.trim());
           say(q, 'good', 'Correct!', explain ? explain.innerHTML : '');
         } else {
           btn.classList.add('is-wrong');
           btn.disabled = true;
-          slip(q);
+          slip(q, btn.textContent.trim());
           say(q, 'bad', 'Not quite.', btn.dataset.feedback || 'Have another go.');
         }
       });
@@ -235,7 +248,7 @@
     // Shared by tapping and dragging: true if the item belongs with the target
     function tryMatch(item, target) {
       if (item.dataset.key !== target.dataset.key) {
-        slip(q);
+        slip(q, item.textContent.trim());
         say(q, 'bad', sorting ? 'Not in that group.' : ordering ? 'Not in that place.' : blanks ? 'Not in that gap.' : 'Not a match.',
           item.dataset.feedback || 'Try again.');
         return false;
@@ -391,7 +404,7 @@
           if (!btn.hasAttribute('data-correct')) {
             btn.classList.add('is-wrong');
             btn.disabled = true;
-            slip(q);
+            slip(q, btn.textContent.trim());
             say(q, 'bad', 'Not quite.', btn.dataset.feedback || 'Have another go.');
             return;
           }
@@ -413,12 +426,12 @@
       }
       if (near(x, answer)) {
         input.classList.add('is-correct');
-        solve(q);
+        solve(q, input.value.trim());
         say(q, 'good', 'Correct!', explain ? explain.innerHTML : '');
         return;
       }
       const mistake = [...q.querySelectorAll('.mistake')].find((p) => near(x, Number(p.dataset.value)));
-      slip(q);
+      slip(q, input.value.trim());
       input.classList.remove('is-wrong');
       void input.offsetWidth; // restart the nudge animation
       input.classList.add('is-wrong');

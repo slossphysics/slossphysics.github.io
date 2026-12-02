@@ -26,6 +26,10 @@
   function starterHref(ids) {
     return onGoogle ? link(ids, 'google') : 'starter.html?q=' + ids.join('.');
   }
+  // The teacher's live room page for these questions. Rooms only work on the Google copy, so
+  // from the website it opens there, in a new tab.
+  function roomHref(ids) { return GOOGLE + '?page=room&q=' + ids.join('.'); }
+  const roomTarget = onGoogle ? '_top' : '_blank';
   // Another page of the site, by its path from the top: "n5/starters/radiation-dose-rate.html"
   function pageHref(path) {
     return onGoogle ? GOOGLE + '?page=' + path.replace(/\.html$/, '').replace(/\//g, '-') : path;
@@ -80,5 +84,5 @@
     if (dialog.showModal) dialog.showModal(); else dialog.setAttribute('open', '');
   }
 
-  window.SlossShare = { open, link, starterHref, pageHref, target, google: GOOGLE };
+  window.SlossShare = { open, link, starterHref, pageHref, roomHref, roomTarget, target, google: GOOGLE };
 })();

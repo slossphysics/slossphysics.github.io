@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fuses and power ratings · N5 · Sloss Physics</title>
+  <meta name="description" content="National 5 Physics starter (Electricity · Electrical power): what a fuse protects and what happens when it blows, the current in mains appliances from P = IV, and choosing a 3 A or 13 A fuse from an appliance's power rating.">
+  <link rel="stylesheet" href="../../assets/css/main.css">
+  <link rel="stylesheet" href="../../assets/css/starter.css">
+  <script src="../../assets/js/starter.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../../index.html"><svg viewBox="0 0 34 22" aria-hidden="true"><path d="M2 11Q9.5-3 17 11T32 11" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Sloss<span>Physics</span></a>
+      <nav class="level-nav" aria-label="Levels">
+        <ul>
+          <li><a data-level="bge" href="../../bge/index.html">BGE</a></li>
+          <li><a data-level="n4" href="../../n4/index.html">N4</a></li>
+          <li><a data-level="n5" href="../index.html" aria-current="true">N5</a></li>
+          <li><a data-level="higher" href="../../higher/index.html">Higher</a></li>
+          <li><a data-level="ah" href="../../ah/index.html">AH</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap starter" data-level="n5">
+    <ol class="crumbs">
+      <li><a href="../../index.html">All levels</a></li>
+      <li><a href="../index.html">National 5 Physics</a></li>
+      <li><a href="index.html">Starters</a></li>
+      <li>Electricity</li>
+    </ol>
+
+    <p class="spec-ref">N5 · Electricity · Electrical power</p>
+    <h1>Fuses and power ratings</h1>
+    <div class="lisc">
+      <p><strong>LI:</strong> I am learning to choose the right fuse for an appliance from its power rating.</p>
+      <p><strong>SC:</strong> I can say what a fuse protects and what happens when it blows · I can use P = IV to find the current in a mains appliance · I can choose a 3 A or 13 A fuse from an appliance's power rating.</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="timer" data-timer>
+        <select aria-label="Timer length">
+          <option value="5">5 min</option>
+          <option value="8" selected>8 min</option>
+          <option value="10">10 min</option>
+        </select>
+        <output class="timer-display">8:00</output>
+        <button type="button" class="tool" data-timer-toggle>Start</button>
+      </div>
+      <button type="button" class="tool" data-reset>Reset</button>
+    </div>
+
+      <div class="q q-mcq" data-qid="51pq8">
+        <p class="q-prompt"><span class="q-num">1.</span>What does the fuse in a plug protect?</p>
+        <div class="options">
+          <button type="button" class="option" data-feedback="A current far smaller than 3 A can give a dangerous shock, and that is too small to blow a fuse.">The person using the appliance, from an electric shock</button>
+          <button type="button" class="option" data-correct>The flex (cable) and the appliance, from too big a current</button>
+          <button type="button" class="option" data-feedback="The mains p.d. stays at 230 V. A fuse reacts to the current in it, not the p.d.">The appliance, from too big a p.d.</button>
+          <button type="button" class="option" data-feedback="A fuse doesn't measure energy. It melts when the current in it is too big.">The mains supply, from appliances using too much energy</button>
+        </div>
+        <div class="q-explain">If a fault makes the current too big, the flex can overheat and start a fire. The fuse melts first and breaks the circuit, which protects the <strong>flex and the appliance</strong>.</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-mcq" data-qid="5powh">
+        <p class="q-prompt"><span class="q-num">2.</span>A fault makes the current in an appliance far too big. What happens in its fuse?</p>
+        <div class="options">
+          <button type="button" class="option" data-feedback="A fuse can't turn the current down. It either lets the current through or stops it.">It turns the current down to a safe value, and the appliance keeps working</button>
+          <button type="button" class="option" data-feedback="A fuse can't store charge. It is a thin wire inside a small case.">It stores the extra charge until the fault is fixed</button>
+          <button type="button" class="option" data-feedback="A fuse works by itself, as soon as the current is bigger than its rating.">Nothing, until someone switches the appliance off</button>
+          <button type="button" class="option" data-correct>The thin wire inside it heats up, melts and breaks the circuit, so the current stops</button>
+        </div>
+        <div class="q-explain">A fuse is a thin wire. Too big a current heats it until it <strong>melts</strong>, which breaks the circuit and stops the current. The fuse has to be replaced once the fault is fixed.</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-input" data-qid="5jnkr" data-answer="0.261" data-v-answer="P / 230"
+        data-vary="what, lo, hi = TV, 40, 150 | laptop, 30, 90 | lamp, 20, 60 | games console, 60, 200; P = lo..hi by 10; keep abs(sf(P / 230, 2) - P / 230) <= 0.005 * P / 230">
+        <p class="q-prompt"><span class="q-num">3.</span>A <span data-v="what">TV</span> has a power rating of <span data-v="P">60</span> W. It is plugged into the 230 V mains. Calculate the current in it.</p>
+        <div class="answer-row">
+          <label class="answer-label" for="fu-tv">I =</label>
+          <input class="answer" id="fu-tv" type="text" inputmode="decimal" autocomplete="off">
+          <span class="answer-unit">A</span>
+          <button type="button" class="tool q-check">Check</button>
+        </div>
+        <p class="mistake" data-value="3.83" data-v-value="230 / P">You've divided the p.d. by the power. It's the other way round: I = P/V.</p>
+        <p class="mistake" data-value="13800" data-v-value="230 * P">You've multiplied. Rearrange P = IV to get I on its own.</p>
+        <details class="hint"><summary>Hint</summary><p>You know the power and the p.d. Which power relationship has I and V in it?</p><details class="hint"><summary>Another hint</summary><p>P = IV. Put in the numbers: <span data-v="P">60</span> = I × 230.</p><details class="hint"><summary>Another hint</summary><p>Divide both sides by 230 to get I on its own.</p></details></details></details>
+        <div class="q-explain">
+          <ul class="working">
+            <li>P = IV</li>
+            <li><span data-v="P">60</span> = I × 230</li>
+            <li>I = <span data-v="P / 230|2sf">0.26</span> A</li>
+          </ul>
+          <p>That is well under 3 A, so a 3 A fuse is right for it.</p>
+        </div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-input" data-qid="53h7a" data-answer="9.57" data-v-answer="P * 1000 / 230"
+        data-vary="what, P = kettle, 2.2 | kettle, 2.0 | toaster, 1.2 | hairdryer, 1.8 | heater, 2.0 | toaster, 0.90 | hairdryer, 1.2; keep abs(sf(P * 1000 / 230, 2) - P * 1000 / 230) <= 0.005 * P * 1000 / 230">
+        <p class="q-prompt"><span class="q-num">4.</span>A <span data-v="what">kettle</span> has a power rating of <span data-v="P">2.2</span> kW. It is plugged into the 230 V mains. Calculate the current in it.</p>
+        <div class="answer-row">
+          <label class="answer-label" for="fu-kettle">I =</label>
+          <input class="answer" id="fu-kettle" type="text" inputmode="decimal" autocomplete="off">
+          <span class="answer-unit">A</span>
+          <button type="button" class="tool q-check">Check</button>
+        </div>
+        <p class="mistake" data-value="0.00957" data-v-value="P / 230">Have you changed kW into W? Kilo means × 10³.</p>
+        <p class="mistake" data-value="0.105" data-v-value="230 / (P * 1000)">You've divided the p.d. by the power. It's the other way round: I = P/V.</p>
+        <p class="mistake" data-value="104.5" data-v-value="230 / P">You've divided the p.d. by the power. It's the other way round, and kW needs changing into W.</p>
+        <p class="mistake" data-value="506000" data-v-value="P * 1000 * 230">You've multiplied. Rearrange P = IV to get I on its own.</p>
+        <p class="mistake" data-value="506" data-v-value="P * 230">You've multiplied. Rearrange P = IV to get I on its own, and change kW into W.</p>
+        <details class="hint"><summary>Hint</summary><p>You know the power and the p.d. Which power relationship has I and V in it?</p><details class="hint"><summary>Another hint</summary><p>P = IV. Kilo means × 10³, so <span data-v="P">2.2</span> × 10³ = I × 230.</p><details class="hint"><summary>Another hint</summary><p>Divide both sides by 230 to get I on its own.</p></details></details></details>
+        <div class="q-explain">
+          <ul class="working">
+            <li>P = IV</li>
+            <li><span data-v="P">2.2</span> × 10³ = I × 230</li>
+            <li>I = <span data-v="P * 1000 / 230|2sf">9.6</span> A</li>
+          </ul>
+          <p>That is more than 3 A, so a 3 A fuse would blow. It needs a 13 A fuse.</p>
+        </div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-match" data-qid="5aq0y">
+        <p class="q-prompt"><span class="q-num">5.</span>Sort these mains appliances by the fuse their plug needs.</p>
+        <div class="match is-sort">
+          <p class="match-hint">Drag each appliance into a group, or tap an appliance and then its group.</p>
+          <div class="match-items">
+            <button type="button" class="match-item is-text" data-key="13" data-label="13 A fuse" data-feedback="Change kW into W first: 0.80 kW is 800 W. Compare that with 720 W.">A 0.80 kW microwave</button>
+            <button type="button" class="match-item is-text" data-key="3" data-label="3 A fuse" data-feedback="5.0 W is a tiny power. Its current is only about 0.02 A.">A 5.0 W phone charger</button>
+            <button type="button" class="match-item is-text" data-key="3" data-label="3 A fuse" data-feedback="600 W sounds a lot, but compare it with 720 W.">A 600 W food mixer</button>
+            <button type="button" class="match-item is-text" data-key="13" data-label="13 A fuse" data-feedback="2.2 kW is 2200 W, far more than 720 W.">A 2.2 kW kettle</button>
+            <button type="button" class="match-item is-text" data-key="3" data-label="3 A fuse" data-feedback="150 W is well under 720 W.">A 150 W games console</button>
+            <button type="button" class="match-item is-text" data-key="13" data-label="13 A fuse" data-feedback="1.8 kW is 1800 W. Compare that with 720 W.">A 1.8 kW hairdryer</button>
+          </div>
+          <div class="match-targets">
+            <button type="button" class="match-target" data-key="3">3 A fuse</button>
+            <button type="button" class="match-target" data-key="13">13 A fuse</button>
+          </div>
+        </div>
+        <details class="hint"><summary>Hint</summary><p>Change every power into watts first. Appliances rated up to 720 W need a 3 A fuse.</p></details>
+        <div class="q-explain">Appliances rated <strong>up to 720 W</strong> need a <strong>3 A fuse</strong>, and those rated <strong>over 720 W</strong> need a <strong>13 A fuse</strong>. On the 230 V mains, 720 W gives a current of about 3 A.</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-mcq" data-qid="5z9sa">
+        <p class="q-prompt"><span class="q-num">6.</span>A 1.2 kW toaster is plugged into the 230 V mains. By mistake, its plug has a 3 A fuse. What happens when the toaster is switched on?</p>
+        <div class="options">
+          <button type="button" class="option" data-correct>The fuse blows straight away, so the toaster doesn't work</button>
+          <button type="button" class="option" data-feedback="Work out the toaster's current with I = P/V and compare it with 3 A.">The toaster works as normal</button>
+          <button type="button" class="option" data-feedback="A fuse can't turn the current down. It either lets the current through or melts.">The toaster works, but at a lower power</button>
+          <button type="button" class="option" data-feedback="The fuse melts long before the flex gets that hot. The danger is a fuse that is too big, not too small.">The flex overheats and could catch fire</button>
+        </div>
+        <div class="q-explain">I = P/V = 1200 ÷ 230 = 5.2 A. That is more than 3 A, so the fuse <strong>melts straight away</strong> and the toaster stops. It is rated over 720 W, so it needs a 13 A fuse.</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-mcq" data-qid="5y1qb">
+        <p class="q-prompt"><span class="q-num">7.</span>A 40 W table lamp is plugged into the 230 V mains. Its plug has a 13 A fuse instead of a 3 A fuse. Why is this a problem?</p>
+        <div class="options">
+          <button type="button" class="option" data-feedback="The lamp only takes the current it needs, about 0.17 A. A fuse doesn't push current through.">The lamp will be brighter, because more current can flow</button>
+          <button type="button" class="option" data-feedback="The lamp's current is far less than 13 A, so the fuse won't blow.">The fuse will blow as soon as the lamp is switched on</button>
+          <button type="button" class="option" data-correct>If a fault makes the current too big, the fuse may not blow, and the thin flex could overheat</button>
+          <button type="button" class="option" data-feedback="A fuse doesn't protect the user from a shock, whatever its rating. It protects the flex and the appliance.">The lamp will give the user an electric shock</button>
+        </div>
+        <div class="q-explain">A lamp has a thin flex. A fault current of, say, 10 A could overheat it and start a fire, but a 13 A fuse wouldn't melt. A <strong>3 A fuse</strong> would melt and protect the flex.</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-input q-challenge" data-qid="5xbbi" data-answer="2990">
+        <p class="q-prompt"><span class="q-tag">Challenge</span><span class="q-num">8.</span>The plug of an extension lead has a 13 A fuse. Several appliances are plugged into the lead at once, on the 230 V mains. Calculate the biggest total power they can have without the fuse blowing.</p>
+        <div class="answer-row">
+          <label class="answer-label" for="fu-lead">P =</label>
+          <input class="answer" id="fu-lead" type="text" inputmode="decimal" autocomplete="off">
+          <span class="answer-unit">W</span>
+          <button type="button" class="tool q-check">Check</button>
+        </div>
+        <p class="mistake" data-value="17.7">You've divided the p.d. by the current. P = IV: multiply them.</p>
+        <p class="mistake" data-value="0.0565">You've divided the current by the p.d. P = IV: multiply them.</p>
+        <p class="mistake" data-value="243">You've added. P = IV: multiply the current by the p.d.</p>
+        <p class="mistake" data-value="38870">You've squared the current. With the current and the p.d., use P = IV.</p>
+        <details class="hint"><summary>Hint</summary><p>The biggest current the lead can carry before its fuse blows is 13 A.</p><details class="hint"><summary>Another hint</summary><p>Which power relationship has I and V in it?</p><details class="hint"><summary>Another hint</summary><p>P = IV, with I = 13 A and V = 230 V.</p></details></details></details>
+        <div class="q-explain">
+          <ul class="working">
+            <li>P = IV</li>
+            <li>P = 13 × 230</li>
+            <li>P = 3.0 × 10³ W</li>
+          </ul>
+          <p>A 2.2 kW kettle and a 1.2 kW toaster together come to 3.4 kW, so using both on one lead would blow the fuse.</p>
+        </div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">Free for teachers to use. No logins, no tracking.</div>
+  </footer>
+</body>
+</html>

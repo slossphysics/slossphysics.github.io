@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Total resistance · N5 · Sloss Physics</title>
+  <meta name="description" content="National 5 Physics starter (Electricity · Practical electrical and electronic circuits): total resistance in series, R_T = R_1 + R_2 + …, in parallel, 1/R_T = 1/R_1 + 1/R_2 + …, and in combination circuits, and what adding another resistor in series or in parallel does to the total.">
+  <link rel="stylesheet" href="../../assets/css/main.css">
+  <link rel="stylesheet" href="../../assets/css/starter.css">
+  <script src="../../assets/js/circuit-symbols.js" defer></script>
+  <script src="../../assets/js/starter.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../../index.html"><svg viewBox="0 0 34 22" aria-hidden="true"><path d="M2 11Q9.5-3 17 11T32 11" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Sloss<span>Physics</span></a>
+      <nav class="level-nav" aria-label="Levels">
+        <ul>
+          <li><a data-level="bge" href="../../bge/index.html">BGE</a></li>
+          <li><a data-level="n4" href="../../n4/index.html">N4</a></li>
+          <li><a data-level="n5" href="../index.html" aria-current="true">N5</a></li>
+          <li><a data-level="higher" href="../../higher/index.html">Higher</a></li>
+          <li><a data-level="ah" href="../../ah/index.html">AH</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap starter" data-level="n5">
+    <ol class="crumbs">
+      <li><a href="../../index.html">All levels</a></li>
+      <li><a href="../index.html">National 5 Physics</a></li>
+      <li><a href="index.html">Starters</a></li>
+      <li>Electricity</li>
+    </ol>
+
+    <p class="spec-ref">N5 · Electricity · Practical electrical and electronic circuits</p>
+    <h1>Total resistance</h1>
+    <div class="lisc">
+      <p><strong>LI:</strong> I am learning to find the total resistance of resistors in series, in parallel and in combination circuits.</p>
+      <p><strong>SC:</strong> I can use R<sub>T</sub> = R<sub>1</sub> + R<sub>2</sub> + … · I can use 1/R<sub>T</sub> = 1/R<sub>1</sub> + 1/R<sub>2</sub> + … and remember to take the reciprocal · I can find the total resistance of a combination circuit · I can say what adding a resistor in series or in parallel does to the total.</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="timer" data-timer>
+        <select aria-label="Timer length">
+          <option value="5">5 min</option>
+          <option value="8" selected>8 min</option>
+          <option value="10">10 min</option>
+        </select>
+        <output class="timer-display">8:00</output>
+        <button type="button" class="tool" data-timer-toggle>Start</button>
+      </div>
+      <button type="button" class="tool" data-reset>Reset</button>
+    </div>
+
+      <div class="q q-mcq" data-qid="51t7n">
+        <p class="q-prompt"><span class="q-num">1.</span>Which relationship gives the total resistance of two resistors in parallel?</p>
+        <div class="options">
+          <button type="button" class="option" data-feedback="That's the relationship for resistors in series."><span class="eq">R<sub>T</sub> = R<sub>1</sub> + R<sub>2</sub></span></button>
+          <button type="button" class="option" data-correct><span class="eq"><span class="frac"><span>1</span><span>R<sub>T</sub></span></span> = <span class="frac"><span>1</span><span>R<sub>1</sub></span></span> + <span class="frac"><span>1</span><span>R<sub>2</sub></span></span></span></button>
+          <button type="button" class="option" data-feedback="Nearly. Adding 1/R<sub>1</sub> and 1/R<sub>2</sub> gives 1/R<sub>T</sub>, not R<sub>T</sub>, so the left-hand side needs to be one over R<sub>T</sub> too."><span class="eq">R<sub>T</sub> = <span class="frac"><span>1</span><span>R<sub>1</sub></span></span> + <span class="frac"><span>1</span><span>R<sub>2</sub></span></span></span></button>
+          <button type="button" class="option" data-feedback="Each resistor gets its own one-over. Don't add the resistances together first."><span class="eq"><span class="frac"><span>1</span><span>R<sub>T</sub></span></span> = <span class="frac"><span>1</span><span>R<sub>1</sub> + R<sub>2</sub></span></span></span></button>
+        </div>
+        <div class="q-explain">For resistors in parallel, <strong>1/R<sub>T</sub> = 1/R<sub>1</sub> + 1/R<sub>2</sub> + …</strong> Adding the one-overs gives 1/R<sub>T</sub>, so the last step is always to take the reciprocal (1 ÷ the answer).</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-input" data-qid="5myia" data-answer="2300" data-v-answer="1000 * Rk + Ra + Rb"
+        data-vary="Rk = 1.0..4.5 by 0.5; Ra = 120 | 220 | 330 | 470 | 680; Rb = 120 | 220 | 330 | 470 | 680; keep Ra != Rb && nice(1000 * Rk + Ra + Rb, 2)">
+        <p class="q-prompt"><span class="q-num">2.</span>A <span data-v="Rk">1.5</span> kΩ resistor, a <span data-v="Ra">470</span> Ω resistor and a <span data-v="Rb">330</span> Ω resistor are connected in series. Calculate their total resistance.</p>
+        <figure class="figure">
+          <svg class="circuit" viewBox="0 0 380 185" role="img" aria-label="A 1.5 kilohm, a 470 ohm and a 330 ohm resistor in series with a battery." data-vt-aria-label="A {Rk} kilohm, a {Ra} ohm and a {Rb} ohm resistor in series with a battery.">
+            <path class="wire" d="M30 50H60M120 50H160M220 50H260M320 50H350V160H220M160 160H30V50"/>
+            <use href="#sym-resistor" x="60" y="30" width="60" height="40"/>
+            <use href="#sym-resistor" x="160" y="30" width="60" height="40"/>
+            <use href="#sym-resistor" x="260" y="30" width="60" height="40"/>
+            <use href="#sym-battery" x="160" y="140" width="60" height="40"/>
+            <text class="label" x="90" y="22" text-anchor="middle" style="font-size:16px"><tspan data-v="Rk">1.5</tspan> kΩ</text>
+            <text class="label" x="190" y="22" text-anchor="middle" style="font-size:16px"><tspan data-v="Ra">470</tspan> Ω</text>
+            <text class="label" x="290" y="22" text-anchor="middle" style="font-size:16px"><tspan data-v="Rb">330</tspan> Ω</text>
+          </svg>
+        </figure>
+        <div class="answer-row">
+          <label class="answer-label" for="tr-series">R<sub>T</sub> =</label>
+          <input class="answer" id="tr-series" type="text" inputmode="decimal" autocomplete="off">
+          <span class="answer-unit">Ω</span>
+          <button type="button" class="tool q-check">Check</button>
+        </div>
+        <p class="mistake" data-value="801.5" data-v-value="Rk + Ra + Rb">Have you changed kΩ into Ω? Kilo means × 10³.</p>
+        <p class="mistake" data-value="171.7" data-v-value="1 / (1 / (1000 * Rk) + 1 / Ra + 1 / Rb)">You've used the relationship for resistors in parallel. These are in series.</p>
+        <details class="hint"><summary>Hint</summary><p>In series, the total resistance is R<sub>T</sub> = R<sub>1</sub> + R<sub>2</sub> + R<sub>3</sub>.</p><details class="hint"><summary>Another hint</summary><p>Kilo means × 10³, so <span data-v="Rk">1.5</span> kΩ is <span data-v="Rk">1.5</span> × 10³ Ω. Change it before you add.</p></details></details>
+        <div class="q-explain">
+          <ul class="working">
+            <li>R<sub>T</sub> = R<sub>1</sub> + R<sub>2</sub> + R<sub>3</sub></li>
+            <li>R<sub>T</sub> = <span data-v="Rk">1.5</span> × 10³ + <span data-v="Ra">470</span> + <span data-v="Rb">330</span></li>
+            <li>R<sub>T</sub> = <span data-v="1000 * Rk + Ra + Rb">2300</span> Ω</li>
+          </ul>
+        </div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-input" data-qid="5tbhc" data-answer="8" data-v-answer="R1 * R2 / (R1 + R2)"
+        data-vary="R1 = 10..100 by 5; R2 = 5..60 by 5; keep R1 > R2 && nice(R1 * R2 / (R1 + R2), 2) && R1 * R2 / (R1 + R2) >= 3">
+        <p class="q-prompt"><span class="q-num">3.</span>A <span data-v="R1">40</span> Ω resistor and a <span data-v="R2">10</span> Ω resistor are connected in parallel. Calculate their total resistance.</p>
+        <figure class="figure">
+          <svg class="circuit" viewBox="0 0 360 200" role="img" aria-label="A 40 ohm resistor and a 10 ohm resistor in parallel with a battery." data-vt-aria-label="A {R1} ohm resistor and a {R2} ohm resistor in parallel with a battery.">
+            <path class="wire" d="M60 170V40H150M210 40H300V170H210M150 170H60M60 110H150M210 110H300"/>
+            <use href="#sym-resistor" x="150" y="20" width="60" height="40"/>
+            <use href="#sym-resistor" x="150" y="90" width="60" height="40"/>
+            <use href="#sym-battery" x="150" y="150" width="60" height="40"/>
+            <circle class="dot" cx="60" cy="110" r="5"/>
+            <circle class="dot" cx="300" cy="110" r="5"/>
+            <text class="label" x="180" y="16" text-anchor="middle" style="font-size:16px"><tspan data-v="R1">40</tspan> Ω</text>
+            <text class="label" x="180" y="88" text-anchor="middle" style="font-size:16px"><tspan data-v="R2">10</tspan> Ω</text>
+          </svg>
+        </figure>
+        <div class="answer-row">
+          <label class="answer-label" for="tr-pair">R<sub>T</sub> =</label>
+          <input class="answer" id="tr-pair" type="text" inputmode="decimal" autocomplete="off">
+          <span class="answer-unit">Ω</span>
+          <button type="button" class="tool q-check">Check</button>
+        </div>
+        <p class="mistake" data-value="0.125" data-v-value="1 / R1 + 1 / R2">That's 1/R<sub>T</sub>, not R<sub>T</sub>. Take the reciprocal for the last step.</p>
+        <p class="mistake" data-value="50" data-v-value="R1 + R2">You've added the resistances, as for resistors in series. These are in parallel.</p>
+        <p class="mistake" data-value="0.02" data-v-value="1 / (R1 + R2)">You've added the resistances first. Each resistor gets its own one-over: 1/R<sub>1</sub> + 1/R<sub>2</sub>.</p>
+        <details class="hint"><summary>Hint</summary><p>In parallel, 1/R<sub>T</sub> = 1/R<sub>1</sub> + 1/R<sub>2</sub>.</p><details class="hint"><summary>Another hint</summary><p>1/R<sub>T</sub> = 1/<span data-v="R1">40</span> + 1/<span data-v="R2">10</span> = <span data-v="1 / R1 + 1 / R2|3sf">0.125</span></p><details class="hint"><summary>Another hint</summary><p>That number is 1/R<sub>T</sub>. Work out 1 ÷ it to find R<sub>T</sub>.</p></details></details></details>
+        <div class="q-explain">
+          <ul class="working">
+            <li><span class="frac"><span>1</span><span>R<sub>T</sub></span></span> = <span class="frac"><span>1</span><span>R<sub>1</sub></span></span> + <span class="frac"><span>1</span><span>R<sub>2</sub></span></span></li>
+            <li><span class="frac"><span>1</span><span>R<sub>T</sub></span></span> = <span class="frac"><span>1</span><span data-v="R1">40</span></span> + <span class="frac"><span>1</span><span data-v="R2">10</span></span></li>
+            <li>R<sub>T</sub> = <span data-v="R1 * R2 / (R1 + R2)|2sf">8.0</span> Ω</li>
+          </ul>
+        </div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-input" data-qid="5k15u" data-answer="10" data-v-answer="1 / (1 / R1 + 1 / R2 + 1 / R3)"
+        data-vary="R1 = 10..120 by 10; R2 = 10..120 by 10; R3 = 10..120 by 10; keep R1 != R2 && R2 != R3 && R1 != R3 && nice(1 / (1 / R1 + 1 / R2 + 1 / R3), 2)">
+        <p class="q-prompt"><span class="q-num">4.</span>Three resistors, <span data-v="R1">30</span> Ω, <span data-v="R2">60</span> Ω and <span data-v="R3">20</span> Ω, are connected in parallel. Calculate their total resistance.</p>
+        <figure class="figure">
+          <svg class="circuit" viewBox="0 0 360 265" role="img" aria-label="A 30 ohm, a 60 ohm and a 20 ohm resistor in parallel with a battery, each on its own branch." data-vt-aria-label="A {R1} ohm, a {R2} ohm and a {R3} ohm resistor in parallel with a battery, each on its own branch.">
+            <path class="wire" d="M60 240V40H150M210 40H300V240H210M150 240H60M60 110H150M210 110H300M60 180H150M210 180H300"/>
+            <use href="#sym-resistor" x="150" y="20" width="60" height="40"/>
+            <use href="#sym-resistor" x="150" y="90" width="60" height="40"/>
+            <use href="#sym-resistor" x="150" y="160" width="60" height="40"/>
+            <use href="#sym-battery" x="150" y="220" width="60" height="40"/>
+            <circle class="dot" cx="60" cy="110" r="5"/>
+            <circle class="dot" cx="300" cy="110" r="5"/>
+            <circle class="dot" cx="60" cy="180" r="5"/>
+            <circle class="dot" cx="300" cy="180" r="5"/>
+            <text class="label" x="180" y="16" text-anchor="middle" style="font-size:16px"><tspan data-v="R1">30</tspan> Ω</text>
+            <text class="label" x="180" y="88" text-anchor="middle" style="font-size:16px"><tspan data-v="R2">60</tspan> Ω</text>
+            <text class="label" x="180" y="158" text-anchor="middle" style="font-size:16px"><tspan data-v="R3">20</tspan> Ω</text>
+          </svg>
+        </figure>
+        <div class="answer-row">
+          <label class="answer-label" for="tr-three">R<sub>T</sub> =</label>
+          <input class="answer" id="tr-three" type="text" inputmode="decimal" autocomplete="off">
+          <span class="answer-unit">Ω</span>
+          <button type="button" class="tool q-check">Check</button>
+        </div>
+        <p class="mistake" data-value="0.1" data-v-value="1 / R1 + 1 / R2 + 1 / R3">That's 1/R<sub>T</sub>, not R<sub>T</sub>. Take the reciprocal for the last step.</p>
+        <p class="mistake" data-value="110" data-v-value="R1 + R2 + R3">You've added the resistances, as for resistors in series. These are in parallel.</p>
+        <p class="mistake" data-value="0.00909" data-v-value="1 / (R1 + R2 + R3)">You've added the resistances first. Each resistor gets its own one-over.</p>
+        <details class="hint"><summary>Hint</summary><p>In parallel, 1/R<sub>T</sub> = 1/R<sub>1</sub> + 1/R<sub>2</sub> + 1/R<sub>3</sub>.</p><details class="hint"><summary>Another hint</summary><p>1/R<sub>T</sub> = 1/<span data-v="R1">30</span> + 1/<span data-v="R2">60</span> + 1/<span data-v="R3">20</span> = <span data-v="1 / R1 + 1 / R2 + 1 / R3|3sf">0.100</span></p><details class="hint"><summary>Another hint</summary><p>That number is 1/R<sub>T</sub>. Work out 1 ÷ it to find R<sub>T</sub>.</p></details></details></details>
+        <div class="q-explain">
+          <ul class="working">
+            <li><span class="frac"><span>1</span><span>R<sub>T</sub></span></span> = <span class="frac"><span>1</span><span>R<sub>1</sub></span></span> + <span class="frac"><span>1</span><span>R<sub>2</sub></span></span> + <span class="frac"><span>1</span><span>R<sub>3</sub></span></span></li>
+            <li><span class="frac"><span>1</span><span>R<sub>T</sub></span></span> = <span class="frac"><span>1</span><span data-v="R1">30</span></span> + <span class="frac"><span>1</span><span data-v="R2">60</span></span> + <span class="frac"><span>1</span><span data-v="R3">20</span></span></li>
+            <li>R<sub>T</sub> = <span data-v="1 / (1 / R1 + 1 / R2 + 1 / R3)|2sf">10</span> Ω</li>
+          </ul>
+        </div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-mcq" data-qid="5t5wn">
+        <p class="q-prompt"><span class="q-num">5.</span>A 4.0 Ω resistor and a 100 Ω resistor are connected in parallel. What can you say about their total resistance?</p>
+        <figure class="figure">
+          <svg class="circuit" viewBox="0 0 360 200" role="img" aria-label="A 4.0 ohm resistor and a 100 ohm resistor in parallel with a battery.">
+            <path class="wire" d="M60 170V40H150M210 40H300V170H210M150 170H60M60 110H150M210 110H300"/>
+            <use href="#sym-resistor" x="150" y="20" width="60" height="40"/>
+            <use href="#sym-resistor" x="150" y="90" width="60" height="40"/>
+            <use href="#sym-battery" x="150" y="150" width="60" height="40"/>
+            <circle class="dot" cx="60" cy="110" r="5"/>
+            <circle class="dot" cx="300" cy="110" r="5"/>
+            <text class="label" x="180" y="16" text-anchor="middle" style="font-size:16px">4.0 Ω</text>
+            <text class="label" x="180" y="88" text-anchor="middle" style="font-size:16px">100 Ω</text>
+          </svg>
+        </figure>
+        <div class="options">
+          <button type="button" class="option" data-correct>It is less than 4.0 Ω</button>
+          <button type="button" class="option" data-feedback="The 100 Ω branch is an extra path for the current. Another path makes it easier for current to flow, so the total can't be more than 4.0 Ω.">It is between 4.0 Ω and 100 Ω</button>
+          <button type="button" class="option" data-feedback="That's the average of the two. Resistors in parallel don't average out: use 1/R<sub>T</sub> = 1/R<sub>1</sub> + 1/R<sub>2</sub>.">It is 52 Ω</button>
+          <button type="button" class="option" data-feedback="That's what you'd get in series. In parallel, adding a branch gives the current another path.">It is 104 Ω</button>
+        </div>
+        <details class="hint"><summary>Hint</summary><p>Does adding a second branch make it easier or harder for current to flow from the battery?</p></details>
+        <div class="q-explain">Every branch in parallel is another path for the current, so the total resistance is <strong>less than the smallest resistor</strong>. Here 1/R<sub>T</sub> = 1/4.0 + 1/100 = 0.26, so R<sub>T</sub> = 3.8 Ω.</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-match" data-qid="54y1i">
+        <p class="q-prompt"><span class="q-num">6.</span>Sort each change by what it does to the total resistance of the circuit.</p>
+        <div class="match is-sort">
+          <p class="match-hint">Drag each change into a group, or tap a change and then its group.</p>
+          <div class="match-items">
+            <button type="button" class="match-item is-text" data-key="down" data-label="Total resistance decreases" data-feedback="Any resistor added in parallel gives the current another path, however big its resistance is.">Connect a 1000 Ω resistor in parallel with a 10 Ω resistor</button>
+            <button type="button" class="match-item is-text" data-key="up" data-label="Total resistance increases" data-feedback="In series the resistances add, so one more resistor makes the total bigger.">Add another resistor in series</button>
+            <button type="button" class="match-item is-text" data-key="same" data-label="Total resistance stays the same" data-feedback="R<sub>T</sub> = R<sub>1</sub> + R<sub>2</sub>. Does the order you add two numbers in change the answer?">Swap round two resistors that are in series</button>
+            <button type="button" class="match-item is-text" data-key="down" data-label="Total resistance decreases" data-feedback="A new branch is another path for the current, so the total resistance goes down.">Add another resistor in parallel</button>
+            <button type="button" class="match-item is-text" data-key="up" data-label="Total resistance increases" data-feedback="With one branch fewer, the current has one path fewer, so the total resistance goes up.">Take away one of two resistors that are in parallel</button>
+            <button type="button" class="match-item is-text" data-key="down" data-label="Total resistance decreases" data-feedback="In series the resistances add, so one fewer resistor makes the total smaller.">Take away one of three resistors that are in series</button>
+          </div>
+          <div class="match-targets">
+            <button type="button" class="match-target" data-key="up">Total resistance increases</button>
+            <button type="button" class="match-target" data-key="down">Total resistance decreases</button>
+            <button type="button" class="match-target" data-key="same">Total resistance stays the same</button>
+          </div>
+        </div>
+        <details class="hint"><summary>Hint</summary><p>In series, resistances add up. In parallel, each new branch is another path for the current.</p></details>
+        <div class="q-explain">Adding a resistor in <strong>series</strong> makes the total resistance <strong>bigger</strong>. Adding a resistor in <strong>parallel</strong> makes the total <strong>smaller</strong>, whatever its resistance, because the current has another path.</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-input" data-qid="5ds3a" data-answer="9" data-v-answer="R1 + R2 * R3 / (R2 + R3)"
+        data-vary="R1 = 2.0 | 3.0 | 4.0 | 5.0 | 6.0 | 8.0 | 10 | 15 | 20; R2, R3 = 6.0, 12 | 4.0, 12 | 10, 15 | 20, 30 | 3.0, 6.0 | 10, 40 | 12, 24; keep abs(R1 - R2 * R3 / (R2 + R3)) > 0.5">
+        <p class="q-prompt"><span class="q-num">7.</span>In this circuit, R<sub>1</sub> = <span data-v="R1">5.0</span> Ω, R<sub>2</sub> = <span data-v="R2">6.0</span> Ω and R<sub>3</sub> = <span data-v="R3">12</span> Ω. Calculate the total resistance of the circuit.</p>
+        <figure class="figure">
+          <svg class="circuit" viewBox="0 0 360 225" role="img" aria-label="Resistor R1, 5.0 ohms, in series with a parallel pair: R2, 6.0 ohms, and R3, 12 ohms, connected to a battery." data-vt-aria-label="Resistor R1, {R1} ohms, in series with a parallel pair: R2, {R2} ohms, and R3, {R3} ohms, connected to a battery.">
+            <path class="wire" d="M160 200H30V50H60M120 50H200M260 50H320V200H220M170 50V120H200M260 120H320"/>
+            <use href="#sym-resistor" x="60" y="30" width="60" height="40"/>
+            <use href="#sym-resistor" x="200" y="30" width="60" height="40"/>
+            <use href="#sym-resistor" x="200" y="100" width="60" height="40"/>
+            <use href="#sym-battery" x="160" y="180" width="60" height="40"/>
+            <circle class="dot" cx="170" cy="50" r="5"/>
+            <circle class="dot" cx="320" cy="120" r="5"/>
+            <text class="label" x="90" y="24" text-anchor="middle" style="font-size:16px">R₁ = <tspan data-v="R1">5.0</tspan> Ω</text>
+            <text class="label" x="230" y="24" text-anchor="middle" style="font-size:16px">R₂ = <tspan data-v="R2">6.0</tspan> Ω</text>
+            <text class="label" x="230" y="160" text-anchor="middle" style="font-size:16px">R₃ = <tspan data-v="R3">12</tspan> Ω</text>
+          </svg>
+        </figure>
+        <div class="answer-row">
+          <label class="answer-label" for="tr-combo">R<sub>T</sub> =</label>
+          <input class="answer" id="tr-combo" type="text" inputmode="decimal" autocomplete="off">
+          <span class="answer-unit">Ω</span>
+          <button type="button" class="tool q-check">Check</button>
+        </div>
+        <p class="mistake" data-value="23" data-v-value="R1 + R2 + R3">You've added all three, as if they were all in series. R<sub>2</sub> and R<sub>3</sub> are in parallel.</p>
+        <p class="mistake" data-value="4" data-v-value="R2 * R3 / (R2 + R3)">That's the resistance of the parallel pair. Now add R<sub>1</sub>, which is in series with it.</p>
+        <p class="mistake" data-value="5.25" data-v-value="R1 + 1 / R2 + 1 / R3">You've added 1/R<sub>T</sub> for the parallel pair. Take its reciprocal before you add R<sub>1</sub>.</p>
+        <p class="mistake" data-value="2.22" data-v-value="1 / (1 / R1 + 1 / R2 + 1 / R3)">You've treated all three as if they were in parallel. R<sub>1</sub> is in series with the parallel pair.</p>
+        <details class="hint"><summary>Hint</summary><p>Find the resistance of the parallel pair, R<sub>2</sub> and R<sub>3</sub>, first.</p><details class="hint"><summary>Another hint</summary><p>For the pair, 1/R<sub>P</sub> = 1/<span data-v="R2">6.0</span> + 1/<span data-v="R3">12</span>. Take the reciprocal to get R<sub>P</sub>.</p><details class="hint"><summary>Another hint</summary><p>The pair is in series with R<sub>1</sub>, so add R<sub>1</sub> to it.</p></details></details></details>
+        <div class="q-explain">
+          <ul class="working">
+            <li><span class="frac"><span>1</span><span>R<sub>P</sub></span></span> = <span class="frac"><span>1</span><span>R<sub>2</sub></span></span> + <span class="frac"><span>1</span><span>R<sub>3</sub></span></span> = <span class="frac"><span>1</span><span data-v="R2">6.0</span></span> + <span class="frac"><span>1</span><span data-v="R3">12</span></span></li>
+            <li>R<sub>P</sub> = <span data-v="R2 * R3 / (R2 + R3)|2sf">4.0</span> Ω</li>
+            <li>R<sub>T</sub> = R<sub>1</sub> + R<sub>P</sub> = <span data-v="R1">5.0</span> + <span data-v="R2 * R3 / (R2 + R3)|2sf">4.0</span></li>
+            <li>R<sub>T</sub> = <span data-v="R1 + R2 * R3 / (R2 + R3)|2sf">9.0</span> Ω</li>
+          </ul>
+          <p>R<sub>P</sub> is the resistance of the parallel pair.</p>
+        </div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-input q-challenge" data-qid="57qyx" data-answer="6">
+        <p class="q-prompt"><span class="q-tag">Challenge</span><span class="q-num">8.</span>A 12 Ω resistor is connected in parallel with a second resistor, R. The total resistance of the pair is 4.0 Ω. Calculate the resistance of R.</p>
+        <figure class="figure">
+          <svg class="circuit" viewBox="0 0 360 200" role="img" aria-label="A 12 ohm resistor and an unknown resistor R in parallel with a battery.">
+            <path class="wire" d="M60 170V40H150M210 40H300V170H210M150 170H60M60 110H150M210 110H300"/>
+            <use href="#sym-resistor" x="150" y="20" width="60" height="40"/>
+            <use href="#sym-resistor" x="150" y="90" width="60" height="40"/>
+            <use href="#sym-battery" x="150" y="150" width="60" height="40"/>
+            <circle class="dot" cx="60" cy="110" r="5"/>
+            <circle class="dot" cx="300" cy="110" r="5"/>
+            <text class="label" x="180" y="16" text-anchor="middle" style="font-size:16px">12 Ω</text>
+            <text class="label" x="180" y="88" text-anchor="middle" style="font-size:16px">R = ?</text>
+          </svg>
+        </figure>
+        <div class="answer-row">
+          <label class="answer-label" for="tr-missing">R =</label>
+          <input class="answer" id="tr-missing" type="text" inputmode="decimal" autocomplete="off">
+          <span class="answer-unit">Ω</span>
+          <button type="button" class="tool q-check">Check</button>
+        </div>
+        <p class="mistake" data-value="8">You've taken 4.0 away from 12, as if the resistors were in series. Use 1/R<sub>T</sub> = 1/R<sub>1</sub> + 1/R<sub>2</sub>.</p>
+        <p class="mistake" data-value="16">You've added 12 and 4.0. The total in parallel is less than either resistor, so use 1/R<sub>T</sub> = 1/R<sub>1</sub> + 1/R<sub>2</sub>.</p>
+        <p class="mistake" data-value="0.167">That's 1/R, not R. Take the reciprocal for the last step.</p>
+        <p class="mistake" data-value="3">You've added 1/4.0 and 1/12. The 4.0 Ω is the total, so 1/R is what is left when you take 1/12 away from 1/4.0.</p>
+        <details class="hint"><summary>Hint</summary><p>Put the numbers you know into 1/R<sub>T</sub> = 1/R<sub>1</sub> + 1/R<sub>2</sub>. R<sub>T</sub> is 4.0 Ω.</p><details class="hint"><summary>Another hint</summary><p>1/4.0 = 1/12 + 1/R. Take 1/12 away from both sides.</p><details class="hint"><summary>Another hint</summary><p>That gives 1/R. Work out 1 ÷ it to find R.</p></details></details></details>
+        <div class="q-explain">
+          <ul class="working">
+            <li><span class="frac"><span>1</span><span>R<sub>T</sub></span></span> = <span class="frac"><span>1</span><span>R<sub>1</sub></span></span> + <span class="frac"><span>1</span><span>R<sub>2</sub></span></span></li>
+            <li><span class="frac"><span>1</span><span>4.0</span></span> = <span class="frac"><span>1</span><span>12</span></span> + <span class="frac"><span>1</span><span>R</span></span></li>
+            <li><span class="frac"><span>1</span><span>R</span></span> = 0.250 − 0.0833 = 0.167</li>
+            <li>R = 6.0 Ω</li>
+          </ul>
+          <p>Check: 1/12 + 1/6.0 = 3/12 = 1/4.0, so the total is 4.0 Ω.</p>
+        </div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">Free for teachers to use. No logins, no tracking.</div>
+  </footer>
+</body>
+</html>

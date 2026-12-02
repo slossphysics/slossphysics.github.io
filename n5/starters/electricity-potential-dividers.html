@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Potential dividers · N5 · Sloss Physics</title>
+  <meta name="description" content="National 5 Physics starter (Electricity · Ohm's law): how a potential divider shares the supply p.d., V₂ = (R₂/(R₁ + R₂))Vₛ, V₁/V₂ = R₁/R₂, and what happens to each p.d. when one resistor changes.">
+  <link rel="stylesheet" href="../../assets/css/main.css">
+  <link rel="stylesheet" href="../../assets/css/starter.css">
+  <script src="../../assets/js/circuit-symbols.js" defer></script>
+  <script src="../../assets/js/starter.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../../index.html"><svg viewBox="0 0 34 22" aria-hidden="true"><path d="M2 11Q9.5-3 17 11T32 11" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Sloss<span>Physics</span></a>
+      <nav class="level-nav" aria-label="Levels">
+        <ul>
+          <li><a data-level="bge" href="../../bge/index.html">BGE</a></li>
+          <li><a data-level="n4" href="../../n4/index.html">N4</a></li>
+          <li><a data-level="n5" href="../index.html" aria-current="true">N5</a></li>
+          <li><a data-level="higher" href="../../higher/index.html">Higher</a></li>
+          <li><a data-level="ah" href="../../ah/index.html">AH</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap starter" data-level="n5">
+    <ol class="crumbs">
+      <li><a href="../../index.html">All levels</a></li>
+      <li><a href="../index.html">National 5 Physics</a></li>
+      <li><a href="index.html">Starters</a></li>
+      <li>Electricity</li>
+    </ol>
+
+    <p class="spec-ref">N5 · Electricity · Ohm's law</p>
+    <h1>Potential dividers</h1>
+    <div class="lisc">
+      <p><strong>LI:</strong> I am learning how a potential divider shares the supply p.d. between two resistors.</p>
+      <p><strong>SC:</strong> I can use V<sub>1</sub> + V<sub>2</sub> = V<sub>S</sub> · I can use V<sub>2</sub> = (R<sub>2</sub>/(R<sub>1</sub> + R<sub>2</sub>))V<sub>S</sub> · I can use V<sub>1</sub>/V<sub>2</sub> = R<sub>1</sub>/R<sub>2</sub> · I can say what happens to each p.d. when one resistor changes.</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="timer" data-timer>
+        <select aria-label="Timer length">
+          <option value="5">5 min</option>
+          <option value="8" selected>8 min</option>
+          <option value="10">10 min</option>
+        </select>
+        <output class="timer-display">8:00</output>
+        <button type="button" class="tool" data-timer-toggle>Start</button>
+      </div>
+      <button type="button" class="tool" data-reset>Reset</button>
+    </div>
+
+      <div class="q q-input" data-qid="5swhr" data-answer="5.5" data-v-answer="Vs - V1"
+        data-vary="Vs = 6.0 | 9.0 | 12; V1 = 1.5..10.5 by 0.5; keep V1 <= Vs - 1 && V1 != Vs / 2">
+        <p class="q-prompt"><span class="q-num">1.</span>Two resistors, R<sub>1</sub> and R<sub>2</sub>, are connected in series to a <span data-v="Vs">9.0</span> V supply. The p.d. across R<sub>1</sub> is <span data-v="V1">3.5</span> V. Calculate the p.d. across R<sub>2</sub>.</p>
+        <figure class="figure">
+          <svg class="circuit" viewBox="0 0 340 195" role="img" aria-label="Resistors R1 and R2 in series with a 9.0 volt supply." data-vt-aria-label="Resistors R1 and R2 in series with a {Vs} volt supply.">
+            <path class="wire" d="M30 50H60M120 50H200M260 50H310V150H200M140 150H30V50"/>
+            <use href="#sym-resistor" x="60" y="30" width="60" height="40"/>
+            <use href="#sym-resistor" x="200" y="30" width="60" height="40"/>
+            <use href="#sym-battery" x="140" y="130" width="60" height="40"/>
+            <text class="label" x="90" y="20" text-anchor="middle" style="font-size:16px">R₁</text>
+            <text class="label" x="230" y="20" text-anchor="middle" style="font-size:16px">R₂</text>
+            <text class="label" x="170" y="190" text-anchor="middle" style="font-size:16px"><tspan data-v="Vs">9.0</tspan> V</text>
+          </svg>
+        </figure>
+        <div class="answer-row">
+          <label class="answer-label" for="pd-share">V<sub>2</sub> =</label>
+          <input class="answer" id="pd-share" type="text" inputmode="decimal" autocomplete="off">
+          <span class="answer-unit">V</span>
+          <button type="button" class="tool q-check">Check</button>
+        </div>
+        <p class="mistake" data-value="12.5" data-v-value="Vs + V1">You've added. The supply p.d. is shared between R<sub>1</sub> and R<sub>2</sub>, so the two p.d.s add up to the supply p.d.</p>
+        <p class="mistake" data-value="3.5" data-v-value="V1">That's the p.d. across R<sub>1</sub>. The rest of the supply p.d. is across R<sub>2</sub>.</p>
+        <p class="mistake" data-value="9" data-v-value="Vs">That's the supply p.d. It is shared between the two resistors.</p>
+        <details class="hint"><summary>Hint</summary><p>In series, the supply p.d. is shared between the resistors.</p><details class="hint"><summary>Another hint</summary><p>V<sub>1</sub> + V<sub>2</sub> = V<sub>S</sub>, so <span data-v="V1">3.5</span> + V<sub>2</sub> = <span data-v="Vs">9.0</span>.</p></details></details>
+        <div class="q-explain">
+          <ul class="working">
+            <li>V<sub>S</sub> = V<sub>1</sub> + V<sub>2</sub></li>
+            <li><span data-v="Vs">9.0</span> = <span data-v="V1">3.5</span> + V<sub>2</sub></li>
+            <li>V<sub>2</sub> = <span data-v="Vs - V1|1dp">5.5</span> V</li>
+          </ul>
+        </div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-mcq" data-qid="5oqos">
+        <p class="q-prompt"><span class="q-num">2.</span>A 2.0 kΩ resistor and a 6.0 kΩ resistor are connected in series to an 8.0 V supply. Which statement is correct?</p>
+        <figure class="figure">
+          <svg class="circuit" viewBox="0 0 340 195" role="img" aria-label="A 2.0 kilohm resistor and a 6.0 kilohm resistor in series with an 8.0 volt supply.">
+            <path class="wire" d="M30 50H60M120 50H200M260 50H310V150H200M140 150H30V50"/>
+            <use href="#sym-resistor" x="60" y="30" width="60" height="40"/>
+            <use href="#sym-resistor" x="200" y="30" width="60" height="40"/>
+            <use href="#sym-battery" x="140" y="130" width="60" height="40"/>
+            <text class="label" x="90" y="20" text-anchor="middle" style="font-size:16px">2.0 kΩ</text>
+            <text class="label" x="230" y="20" text-anchor="middle" style="font-size:16px">6.0 kΩ</text>
+            <text class="label" x="170" y="190" text-anchor="middle" style="font-size:16px">8.0 V</text>
+          </svg>
+        </figure>
+        <div class="options">
+          <button type="button" class="option" data-feedback="In series, the supply p.d. is shared between the resistors. The two shares add up to 8.0 V.">Both resistors have 8.0 V across them</button>
+          <button type="button" class="option" data-feedback="The current is the same in both, but V = IR: the bigger resistance needs a bigger p.d.">Both resistors have the same p.d., because the current is the same</button>
+          <button type="button" class="option" data-feedback="The bigger the resistance, the bigger its share of the supply p.d.">The 2.0 kΩ resistor has the bigger p.d.</button>
+          <button type="button" class="option" data-correct>The 6.0 kΩ resistor has the bigger p.d.</button>
+        </div>
+        <div class="q-explain">In a potential divider the bigger resistor gets the bigger share of the supply p.d. V<sub>1</sub>/V<sub>2</sub> = R<sub>1</sub>/R<sub>2</sub> = 2.0/6.0, so the 6.0 kΩ resistor has three times the p.d.: <strong>6.0 V</strong>, with 2.0 V across the 2.0 kΩ resistor.</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-input" data-qid="5vd4a" data-answer="4" data-v-answer="Vs * R2 / (R1 + R2)"
+        data-vary="Vs = 6.0 | 9.0 | 12; R1 = 1.0..8.0 by 0.5; R2 = 1.0..8.0 by 0.5; keep R1 != R2 && nice(Vs * R2 / (R1 + R2), 2) && Vs * R2 / (R1 + R2) >= 1">
+        <p class="q-prompt"><span class="q-num">3.</span>In this potential divider, R<sub>1</sub> is <span data-v="R1">4.0</span> kΩ, R<sub>2</sub> is <span data-v="R2">2.0</span> kΩ and the supply p.d. is <span data-v="Vs">12</span> V. Calculate the p.d. across R<sub>2</sub>.</p>
+        <figure class="figure">
+          <svg class="circuit" viewBox="0 0 340 195" role="img" aria-label="R1, 4.0 kilohms, and R2, 2.0 kilohms, in series with a 12 volt supply." data-vt-aria-label="R1, {R1} kilohms, and R2, {R2} kilohms, in series with a {Vs} volt supply.">
+            <path class="wire" d="M30 50H60M120 50H200M260 50H310V150H200M140 150H30V50"/>
+            <use href="#sym-resistor" x="60" y="30" width="60" height="40"/>
+            <use href="#sym-resistor" x="200" y="30" width="60" height="40"/>
+            <use href="#sym-battery" x="140" y="130" width="60" height="40"/>
+            <text class="label" x="90" y="20" text-anchor="middle" style="font-size:16px">R₁ = <tspan data-v="R1">4.0</tspan> kΩ</text>
+            <text class="label" x="230" y="20" text-anchor="middle" style="font-size:16px">R₂ = <tspan data-v="R2">2.0</tspan> kΩ</text>
+            <text class="label" x="170" y="190" text-anchor="middle" style="font-size:16px"><tspan data-v="Vs">12</tspan> V</text>
+          </svg>
+        </figure>
+        <div class="answer-row">
+          <label class="answer-label" for="pd-v2">V<sub>2</sub> =</label>
+          <input class="answer" id="pd-v2" type="text" inputmode="decimal" autocomplete="off">
+          <span class="answer-unit">V</span>
+          <button type="button" class="tool q-check">Check</button>
+        </div>
+        <p class="mistake" data-value="8" data-v-value="Vs * R1 / (R1 + R2)">That's V<sub>1</sub>, the p.d. across R<sub>1</sub>. Put R<sub>2</sub> on the top of the fraction.</p>
+        <p class="mistake" data-value="6" data-v-value="Vs * R2 / R1">You've divided R<sub>2</sub> by R<sub>1</sub>. Divide it by the total resistance, R<sub>1</sub> + R<sub>2</sub>.</p>
+        <p class="mistake" data-value="36" data-v-value="Vs * (R1 + R2) / R2">The p.d. across one resistor can't be more than the supply p.d. Your fraction is upside down: R<sub>2</sub> goes on top.</p>
+        <p class="mistake" data-value="0.333" data-v-value="R2 / (R1 + R2)">That's the fraction of the supply p.d. across R<sub>2</sub>. Now multiply it by the supply p.d.</p>
+        <details class="hint"><summary>Hint</summary><p>Use the potential divider relationship: V<sub>2</sub> = (R<sub>2</sub>/(R<sub>1</sub> + R<sub>2</sub>))V<sub>S</sub>.</p><details class="hint"><summary>Another hint</summary><p>Kilo means × 10³. The total resistance is R<sub>1</sub> + R<sub>2</sub> = <span data-v="R1 + R2|1dp">6.0</span> × 10³ Ω.</p><details class="hint"><summary>Another hint</summary><p>Divide R<sub>2</sub> by the total resistance, then multiply by <span data-v="Vs">12</span> V.</p></details></details></details>
+        <div class="q-explain">
+          <ul class="working">
+            <li>V<sub>2</sub> = <span class="frac"><span>R<sub>2</sub></span><span>R<sub>1</sub> + R<sub>2</sub></span></span> V<sub>S</sub></li>
+            <li>V<sub>2</sub> = <span class="frac"><span><span data-v="R2">2.0</span> × 10³</span><span><span data-v="R1">4.0</span> × 10³ + <span data-v="R2">2.0</span> × 10³</span></span> × <span data-v="Vs">12</span></li>
+            <li>V<sub>2</sub> = <span data-v="Vs * R2 / (R1 + R2)">4.0</span> V</li>
+          </ul>
+        </div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-input" data-qid="5s92x" data-answer="3000" data-v-answer="1000 * R1 * V2 / V1"
+        data-vary="R1 = 1.0..5.0 by 0.5; V1 = 1.5..6.0 by 0.5; V2 = 1.5..9.0 by 0.5; keep V1 != V2 && nice(R1 * V2 / V1, 2) && V1 + V2 <= 12">
+        <p class="q-prompt"><span class="q-num">4.</span>In this potential divider, R<sub>1</sub> is <span data-v="R1">1.5</span> kΩ. The p.d. across R<sub>1</sub> is <span data-v="V1">4.0</span> V and the p.d. across R<sub>2</sub> is <span data-v="V2">8.0</span> V. Calculate the resistance of R<sub>2</sub>.</p>
+        <figure class="figure">
+          <svg class="circuit" viewBox="0 0 340 195" role="img" aria-label="R1, 1.5 kilohms, with 4.0 volts across it, in series with R2, which has 8.0 volts across it." data-vt-aria-label="R1, {R1} kilohms, with {V1} volts across it, in series with R2, which has {V2} volts across it.">
+            <path class="wire" d="M30 50H60M120 50H200M260 50H310V150H200M140 150H30V50"/>
+            <use href="#sym-resistor" x="60" y="30" width="60" height="40"/>
+            <use href="#sym-resistor" x="200" y="30" width="60" height="40"/>
+            <use href="#sym-battery" x="140" y="130" width="60" height="40"/>
+            <text class="label" x="90" y="20" text-anchor="middle" style="font-size:16px">R₁ = <tspan data-v="R1">1.5</tspan> kΩ</text>
+            <text class="label" x="230" y="20" text-anchor="middle" style="font-size:16px">R₂ = ?</text>
+            <text class="label" x="90" y="92" text-anchor="middle" style="font-size:16px">V₁ = <tspan data-v="V1">4.0</tspan> V</text>
+            <text class="label" x="230" y="92" text-anchor="middle" style="font-size:16px">V₂ = <tspan data-v="V2">8.0</tspan> V</text>
+          </svg>
+        </figure>
+        <div class="answer-row">
+          <label class="answer-label" for="pd-r2">R<sub>2</sub> =</label>
+          <input class="answer" id="pd-r2" type="text" inputmode="decimal" autocomplete="off">
+          <span class="answer-unit">Ω</span>
+          <button type="button" class="tool q-check">Check</button>
+        </div>
+        <p class="mistake" data-value="3" data-v-value="R1 * V2 / V1">Have you changed kΩ into Ω? Kilo means × 10³.</p>
+        <p class="mistake" data-value="0.003" data-v-value="R1 * V2 / V1 / 1000">You've used × 10⁻³, which is milli. Kilo means × 10³.</p>
+        <p class="mistake" data-value="750" data-v-value="1000 * R1 * V1 / V2">Your fraction is upside down. The bigger p.d. is across the bigger resistor.</p>
+        <p class="mistake" data-value="0.75" data-v-value="R1 * V1 / V2">Your fraction is upside down: the bigger p.d. is across the bigger resistor. Change kΩ into Ω too.</p>
+        <details class="hint"><summary>Hint</summary><p>Use V<sub>1</sub>/V<sub>2</sub> = R<sub>1</sub>/R<sub>2</sub>. Kilo means × 10³.</p><details class="hint"><summary>Another hint</summary><p>Put in the numbers: <span data-v="V1">4.0</span>/<span data-v="V2">8.0</span> = <span data-v="R1">1.5</span> × 10³/R<sub>2</sub>.</p><details class="hint"><summary>Another hint</summary><p>Rearrange to get R<sub>2</sub> on its own: R<sub>2</sub> = R<sub>1</sub> × V<sub>2</sub> ÷ V<sub>1</sub>.</p></details></details></details>
+        <div class="q-explain">
+          <ul class="working">
+            <li><span class="frac"><span>V<sub>1</sub></span><span>V<sub>2</sub></span></span> = <span class="frac"><span>R<sub>1</sub></span><span>R<sub>2</sub></span></span></li>
+            <li><span class="frac"><span data-v="V1">4.0</span><span data-v="V2">8.0</span></span> = <span class="frac"><span><span data-v="R1">1.5</span> × 10³</span><span>R<sub>2</sub></span></span></li>
+            <li>R<sub>2</sub> = <span data-v="1000 * R1 * V2 / V1">3000</span> Ω</li>
+          </ul>
+        </div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-match" data-qid="5swt0">
+        <p class="q-prompt"><span class="q-num">5.</span>In this potential divider, R<sub>2</sub> is a variable resistor. Its resistance is increased. The supply p.d. stays the same. Sort each quantity by what happens to it.</p>
+        <figure class="figure">
+          <svg class="circuit" viewBox="0 0 340 195" role="img" aria-label="A fixed resistor R1 in series with a variable resistor R2 and a 6.0 volt supply.">
+            <path class="wire" d="M30 50H60M120 50H200M260 50H310V150H200M140 150H30V50"/>
+            <use href="#sym-resistor" x="60" y="30" width="60" height="40"/>
+            <use href="#sym-variable-resistor" x="200" y="30" width="60" height="40"/>
+            <use href="#sym-battery" x="140" y="130" width="60" height="40"/>
+            <text class="label" x="90" y="20" text-anchor="middle" style="font-size:16px">R₁</text>
+            <text class="label" x="230" y="20" text-anchor="middle" style="font-size:16px">R₂</text>
+            <text class="label" x="170" y="190" text-anchor="middle" style="font-size:16px">6.0 V</text>
+          </svg>
+        </figure>
+        <div class="match is-sort">
+          <p class="match-hint">Drag each quantity into a group, or tap a quantity and then its group.</p>
+          <div class="match-items">
+            <button type="button" class="match-item is-text" data-key="same" data-label="Stays the same" data-feedback="The two p.d.s always add up to the supply p.d., and that hasn't changed.">V<sub>1</sub> + V<sub>2</sub></button>
+            <button type="button" class="match-item is-text" data-key="up" data-label="Increases" data-feedback="R₂ is now a bigger part of the total resistance, so it gets a bigger share of the supply p.d.">V<sub>2</sub>, the p.d. across R<sub>2</sub></button>
+            <button type="button" class="match-item is-text" data-key="down" data-label="Decreases" data-feedback="The total resistance R₁ + R₂ is bigger, and I = V/R.">The current in the circuit</button>
+            <button type="button" class="match-item is-text" data-key="down" data-label="Decreases" data-feedback="R₁ is now a smaller part of the total resistance, so it gets a smaller share of the supply p.d.">V<sub>1</sub>, the p.d. across R<sub>1</sub></button>
+          </div>
+          <div class="match-targets">
+            <button type="button" class="match-target" data-key="up">Increases</button>
+            <button type="button" class="match-target" data-key="down">Decreases</button>
+            <button type="button" class="match-target" data-key="same">Stays the same</button>
+          </div>
+        </div>
+        <details class="hint"><summary>Hint</summary><p>The bigger resistor gets the bigger share of the supply p.d. Which resistor's share grows?</p></details>
+        <div class="q-explain">R<sub>2</sub> gets a bigger share of the supply p.d., so V<sub>2</sub> <strong>increases</strong> and V<sub>1</sub> <strong>decreases</strong>. They still add up to the 6.0 V supply. The total resistance is bigger, so the current <strong>decreases</strong>.</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-mcq" data-qid="5swt3">
+        <p class="q-prompt"><span class="q-num">6.</span>Which change would make the p.d. across R<sub>2</sub> bigger?</p>
+        <figure class="figure">
+          <svg class="circuit" viewBox="0 0 340 195" role="img" aria-label="Resistors R1 and R2 in series with a 9.0 volt supply.">
+            <path class="wire" d="M30 50H60M120 50H200M260 50H310V150H200M140 150H30V50"/>
+            <use href="#sym-resistor" x="60" y="30" width="60" height="40"/>
+            <use href="#sym-resistor" x="200" y="30" width="60" height="40"/>
+            <use href="#sym-battery" x="140" y="130" width="60" height="40"/>
+            <text class="label" x="90" y="20" text-anchor="middle" style="font-size:16px">R₁</text>
+            <text class="label" x="230" y="20" text-anchor="middle" style="font-size:16px">R₂</text>
+            <text class="label" x="170" y="190" text-anchor="middle" style="font-size:16px">9.0 V</text>
+          </svg>
+        </figure>
+        <div class="options">
+          <button type="button" class="option" data-feedback="A bigger R₁ takes a bigger share of the supply p.d., which leaves less for R₂.">Use a bigger resistance for R<sub>1</sub></button>
+          <button type="button" class="option" data-correct>Use a bigger resistance for R<sub>2</sub></button>
+          <button type="button" class="option" data-feedback="A smaller R₂ gets a smaller share of the supply p.d.">Use a smaller resistance for R<sub>2</sub></button>
+          <button type="button" class="option" data-feedback="The shares depend on R₁/R₂. Doubling both keeps that the same, so V₂ doesn't change.">Double both R<sub>1</sub> and R<sub>2</sub></button>
+        </div>
+        <div class="q-explain">V<sub>1</sub>/V<sub>2</sub> = R<sub>1</sub>/R<sub>2</sub>: the bigger resistor gets the bigger share. Making R<sub>2</sub> bigger gives it a bigger share of the 9.0 V, so <strong>V<sub>2</sub> increases</strong>.</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-input q-challenge" data-qid="5olsg" data-answer="4000">
+        <p class="q-prompt"><span class="q-tag">Challenge</span><span class="q-num">7.</span>A potential divider is made from a 9.0 V battery and two resistors. R<sub>1</sub> is 2.0 kΩ. The p.d. across R<sub>2</sub> must be 6.0 V. Calculate the resistance R<sub>2</sub> must have.</p>
+        <figure class="figure">
+          <svg class="circuit" viewBox="0 0 340 195" role="img" aria-label="R1, 2.0 kilohms, in series with R2 and a 9.0 volt battery. The p.d. across R2 is 6.0 volts.">
+            <path class="wire" d="M30 50H60M120 50H200M260 50H310V150H200M140 150H30V50"/>
+            <use href="#sym-resistor" x="60" y="30" width="60" height="40"/>
+            <use href="#sym-resistor" x="200" y="30" width="60" height="40"/>
+            <use href="#sym-battery" x="140" y="130" width="60" height="40"/>
+            <text class="label" x="90" y="20" text-anchor="middle" style="font-size:16px">R₁ = 2.0 kΩ</text>
+            <text class="label" x="230" y="20" text-anchor="middle" style="font-size:16px">R₂ = ?</text>
+            <text class="label" x="230" y="92" text-anchor="middle" style="font-size:16px">V₂ = 6.0 V</text>
+            <text class="label" x="170" y="190" text-anchor="middle" style="font-size:16px">9.0 V</text>
+          </svg>
+        </figure>
+        <div class="answer-row">
+          <label class="answer-label" for="pd-design">R<sub>2</sub> =</label>
+          <input class="answer" id="pd-design" type="text" inputmode="decimal" autocomplete="off">
+          <span class="answer-unit">Ω</span>
+          <button type="button" class="tool q-check">Check</button>
+        </div>
+        <p class="mistake" data-value="4">Have you changed kΩ into Ω? Kilo means × 10³.</p>
+        <p class="mistake" data-value="1333">You've used the supply p.d. where V<sub>1</sub> goes. Work out the p.d. across R<sub>1</sub> first.</p>
+        <p class="mistake" data-value="1000">Your fraction is upside down. R<sub>2</sub> needs the bigger share of the p.d., so it must be the bigger resistor.</p>
+        <p class="mistake" data-value="6000">That's the total resistance, R<sub>1</sub> + R<sub>2</sub>. Take R<sub>1</sub> away.</p>
+        <details class="hint"><summary>Hint</summary><p>Find V<sub>1</sub> first: the two p.d.s add up to the supply p.d.</p><details class="hint"><summary>Another hint</summary><p>V<sub>1</sub> = 9.0 − 6.0 = 3.0 V. Now use V<sub>1</sub>/V<sub>2</sub> = R<sub>1</sub>/R<sub>2</sub>.</p><details class="hint"><summary>Another hint</summary><p>3.0/6.0 = 2.0 × 10³/R<sub>2</sub>. Rearrange to get R<sub>2</sub> on its own.</p></details></details></details>
+        <div class="q-explain">
+          <ul class="working">
+            <li>V<sub>1</sub> = 9.0 − 6.0 = 3.0 V</li>
+            <li><span class="frac"><span>V<sub>1</sub></span><span>V<sub>2</sub></span></span> = <span class="frac"><span>R<sub>1</sub></span><span>R<sub>2</sub></span></span></li>
+            <li><span class="frac"><span>3.0</span><span>6.0</span></span> = <span class="frac"><span>2.0 × 10³</span><span>R<sub>2</sub></span></span></li>
+            <li>R<sub>2</sub> = 4000 Ω</li>
+          </ul>
+          <p>R<sub>2</sub> needs twice the p.d. of R<sub>1</sub>, so it needs twice the resistance: 4.0 kΩ.</p>
+        </div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">Free for teachers to use. No logins, no tracking.</div>
+  </footer>
+</body>
+</html>

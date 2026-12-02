@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Power, energy and time: P = E/t · N5 · Sloss Physics</title>
+  <meta name="description" content="National 5 Physics starter (Electricity · Electrical power): power as the energy transferred each second, P = E/t calculations with rearranging, kW, kJ and MJ as powers of ten, and minutes and hours changed into seconds, on everyday mains appliances.">
+  <link rel="stylesheet" href="../../assets/css/main.css">
+  <link rel="stylesheet" href="../../assets/css/starter.css">
+  <script src="../../assets/js/starter.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../../index.html"><svg viewBox="0 0 34 22" aria-hidden="true"><path d="M2 11Q9.5-3 17 11T32 11" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Sloss<span>Physics</span></a>
+      <nav class="level-nav" aria-label="Levels">
+        <ul>
+          <li><a data-level="bge" href="../../bge/index.html">BGE</a></li>
+          <li><a data-level="n4" href="../../n4/index.html">N4</a></li>
+          <li><a data-level="n5" href="../index.html" aria-current="true">N5</a></li>
+          <li><a data-level="higher" href="../../higher/index.html">Higher</a></li>
+          <li><a data-level="ah" href="../../ah/index.html">AH</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap starter" data-level="n5">
+    <ol class="crumbs">
+      <li><a href="../../index.html">All levels</a></li>
+      <li><a href="../index.html">National 5 Physics</a></li>
+      <li><a href="index.html">Starters</a></li>
+      <li>Electricity</li>
+    </ol>
+
+    <p class="spec-ref">N5 · Electricity · Electrical power</p>
+    <h1>Power, energy and time: P = E/t</h1>
+    <div class="lisc">
+      <p><strong>LI:</strong> I am learning what electrical power means and how to use P = E/t.</p>
+      <p><strong>SC:</strong> I can say what a power rating in watts means · I can rearrange P = E/t · I can change kW, kJ and MJ into powers of ten · I can change minutes and hours into seconds.</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="timer" data-timer>
+        <select aria-label="Timer length">
+          <option value="5">5 min</option>
+          <option value="8" selected>8 min</option>
+          <option value="10">10 min</option>
+        </select>
+        <output class="timer-display">8:00</output>
+        <button type="button" class="tool" data-timer-toggle>Start</button>
+      </div>
+      <button type="button" class="tool" data-reset>Reset</button>
+    </div>
+
+      <div class="q q-match" data-qid="5agbj">
+        <p class="q-prompt"><span class="q-num">1.</span>Match each quantity to its symbol and unit.</p>
+        <div class="match">
+          <p class="match-hint">Drag each quantity onto its symbol and unit, or tap a quantity and then its symbol and unit.</p>
+          <div class="match-items">
+            <button type="button" class="match-item is-text" data-key="e" data-label="E, measured in joules (J)" data-feedback="Energy has the symbol E. Its unit is named after James Joule.">Energy</button>
+            <button type="button" class="match-item is-text" data-key="t" data-label="t, measured in seconds (s)" data-feedback="Time has the symbol t. In P = E/t it must be in seconds.">Time</button>
+            <button type="button" class="match-item is-text" data-key="p" data-label="P, measured in watts (W)" data-feedback="Power has the symbol P. Its unit is named after James Watt.">Power</button>
+          </div>
+          <div class="match-targets">
+            <button type="button" class="match-target" data-key="p">P, measured in watts (W)</button>
+            <button type="button" class="match-target" data-key="e">E, measured in joules (J)</button>
+            <button type="button" class="match-target" data-key="t">t, measured in seconds (s)</button>
+          </div>
+        </div>
+        <div class="q-explain">Power P is in <strong>watts (W)</strong>, energy E is in <strong>joules (J)</strong> and time t is in <strong>seconds (s)</strong>. They are linked by P = E/t.</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-mcq" data-qid="5ym9x">
+        <p class="q-prompt"><span class="q-num">2.</span>A lamp has a power rating of 60 W. What does this mean?</p>
+        <div class="options">
+          <button type="button" class="option" data-feedback="Power isn't the total energy. The total depends on how long the lamp is switched on.">It transfers 60 J of energy in total</button>
+          <button type="button" class="option" data-feedback="Power is the energy transferred each second, not each hour.">It transfers 60 J of energy each hour</button>
+          <button type="button" class="option" data-correct>It transfers 60 J of energy each second</button>
+          <button type="button" class="option" data-feedback="The charge passing each second is the current, measured in amperes. Power is about energy.">It has 60 C of charge passing through it each second</button>
+        </div>
+        <div class="q-explain">Power is the <strong>electrical energy transferred each second</strong>. 1 W is 1 J/s, so a 60 W lamp transfers 60 J every second.</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-input" data-qid="5is5x" data-answer="432000" data-v-answer="P * h * 3600"
+        data-vary="what, lo, hi = TV, 40, 150 | games console, 60, 200 | laptop, 30, 90 | desk fan, 20, 60; P = lo..hi by 10; h = 1.5 | 2.0 | 2.5 | 3.0 | 4.0; keep P * h * 3600 >= 100000 && P * h * 3600 < 1000000 && abs(sf(P * h * 3600, 2) - P * h * 3600) <= 0.005 * P * h * 3600">
+        <p class="q-prompt"><span class="q-num">3.</span>The power of a <span data-v="what">TV</span> is <span data-v="P">60</span> W. It is switched on for <span data-v="h">2.0</span> hours. Calculate the energy it transfers. Type powers of ten like this: 2.5x10-4.</p>
+        <div class="answer-row">
+          <label class="answer-label" for="pe-tv">E =</label>
+          <input class="answer" id="pe-tv" type="text" inputmode="decimal" autocomplete="off">
+          <span class="answer-unit">J</span>
+          <button type="button" class="tool q-check">Check</button>
+        </div>
+        <p class="mistake" data-value="120" data-v-value="P * h">Have you changed hours into seconds? The time must be in seconds.</p>
+        <p class="mistake" data-value="7200" data-v-value="P * h * 60">You've changed the hours into minutes. The time must be in seconds: there are 3600 s in an hour.</p>
+        <p class="mistake" data-value="0.00833" data-v-value="P / (h * 3600)">You've divided the power by the time. Rearrange P = E/t to get E on its own.</p>
+        <details class="hint"><summary>Hint</summary><p>Which relationship links power, energy and time?</p><details class="hint"><summary>Another hint</summary><p>P = E/t. The time must be in seconds: <span data-v="h">2.0</span> × 3600 = <span data-v="h * 3600|g">7200</span> s.</p><details class="hint"><summary>Another hint</summary><p>Rearrange to E = Pt, then put in the numbers and multiply.</p></details></details></details>
+        <div class="q-explain">
+          <ul class="working">
+            <li>P = <span class="frac"><span>E</span><span>t</span></span></li>
+            <li><span data-v="P">60</span> = <span class="frac"><span>E</span><span><span data-v="h * 3600|g">7200</span></span></span></li>
+            <li>E = <span data-v="P * h * 3600 / 100000|2sf">4.3</span> × 10⁵ J</li>
+          </ul>
+        </div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-input" data-qid="5odhv" data-answer="240000" data-v-answer="P * 1000 * min * 60"
+        data-vary="what, P = microwave, 0.80 | microwave, 0.90 | toaster, 1.2 | hairdryer, 1.8 | heater, 2.0 | toaster, 0.90; min = 2.0 | 2.5 | 3.0 | 4.0 | 5.0 | 6.0; keep P * 1000 * min * 60 >= 100000 && P * 1000 * min * 60 < 1000000 && nice(P * 1000 * min * 60, 2)">
+        <p class="q-prompt"><span class="q-num">4.</span>The power of a <span data-v="what">microwave</span> is <span data-v="P">0.80</span> kW. It is switched on for <span data-v="min">5.0</span> minutes. Calculate the energy it transfers. Type powers of ten like this: 2.5x10-4.</p>
+        <div class="answer-row">
+          <label class="answer-label" for="pe-micro">E =</label>
+          <input class="answer" id="pe-micro" type="text" inputmode="decimal" autocomplete="off">
+          <span class="answer-unit">J</span>
+          <button type="button" class="tool q-check">Check</button>
+        </div>
+        <p class="mistake" data-value="4" data-v-value="P * min">Have you changed kW into W and minutes into seconds?</p>
+        <p class="mistake" data-value="4000" data-v-value="P * 1000 * min">Have you changed minutes into seconds? There are 60 s in a minute.</p>
+        <p class="mistake" data-value="240" data-v-value="P * min * 60">Have you changed kW into W? Kilo means × 10³.</p>
+        <p class="mistake" data-value="2.67" data-v-value="P * 1000 / (min * 60)">You've divided the power by the time. Rearrange P = E/t to get E on its own.</p>
+        <details class="hint"><summary>Hint</summary><p>Which relationship links power, energy and time?</p><details class="hint"><summary>Another hint</summary><p>P = E/t. Kilo means × 10³, so the power is <span data-v="P">0.80</span> × 10³ W. The time is <span data-v="min">5.0</span> × 60 = <span data-v="min * 60|g">300</span> s.</p><details class="hint"><summary>Another hint</summary><p>Rearrange to E = Pt, then put in the numbers and multiply.</p></details></details></details>
+        <div class="q-explain">
+          <ul class="working">
+            <li>P = <span class="frac"><span>E</span><span>t</span></span></li>
+            <li><span data-v="P">0.80</span> × 10³ = <span class="frac"><span>E</span><span><span data-v="min * 60|g">300</span></span></span></li>
+            <li>E = <span data-v="P * 1000 * min * 60 / 100000|2sf">2.4</span> × 10⁵ J</li>
+          </ul>
+        </div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-input" data-qid="5pbjf" data-answer="2200" data-v-answer="P"
+        data-vary="what, P = kettle, 2200 | kettle, 3000 | heater, 2000 | heater, 1500 | hairdryer, 1800 | toaster, 1200; min = 1.5 | 2.0 | 2.5 | 3.0 | 4.0 | 5.0; keep nice(P * min * 60 / 1000000, 2) && P * min * 60 >= 100000">
+        <p class="q-prompt"><span class="q-num">5.</span>A <span data-v="what">kettle</span> transfers <span data-v="P * min * 60 / 1000000|2sf">0.33</span> MJ of energy in <span data-v="min">2.5</span> minutes. Calculate the power of the <span data-v="what">kettle</span>.</p>
+        <div class="answer-row">
+          <label class="answer-label" for="pe-kettle">P =</label>
+          <input class="answer" id="pe-kettle" type="text" inputmode="decimal" autocomplete="off">
+          <span class="answer-unit">W</span>
+          <button type="button" class="tool q-check">Check</button>
+        </div>
+        <p class="mistake" data-value="0.0022" data-v-value="P / 1000000">Have you changed MJ into J? Mega means × 10⁶.</p>
+        <p class="mistake" data-value="2.2" data-v-value="P / 1000">You've used × 10³, which is kilo. Mega means × 10⁶.</p>
+        <p class="mistake" data-value="132000" data-v-value="P * 60">Have you changed minutes into seconds? There are 60 s in a minute.</p>
+        <p class="mistake" data-value="0.132" data-v-value="P * 60 / 1000000">Have you changed MJ into J and minutes into seconds?</p>
+        <p class="mistake" data-value="0.000455" data-v-value="1 / P">You've divided the time by the energy. It's the other way round: P = E/t.</p>
+        <p class="mistake" data-value="49500000" data-v-value="P * (min * 60) * (min * 60)">You've multiplied the energy by the time. Power is energy ÷ time.</p>
+        <details class="hint"><summary>Hint</summary><p>Which relationship links power, energy and time?</p><details class="hint"><summary>Another hint</summary><p>P = E/t. Mega means × 10⁶, so the energy is <span data-v="P * min * 60 / 1000000|2sf">0.33</span> × 10⁶ J.</p><details class="hint"><summary>Another hint</summary><p>The time is <span data-v="min">2.5</span> × 60 = <span data-v="min * 60|g">150</span> s. Divide the energy by the time.</p></details></details></details>
+        <div class="q-explain">
+          <ul class="working">
+            <li>P = <span class="frac"><span>E</span><span>t</span></span></li>
+            <li>P = <span class="frac"><span><span data-v="P * min * 60 / 1000000|2sf">0.33</span> × 10⁶</span><span><span data-v="min * 60|g">150</span></span></span></li>
+            <li>P = <span data-v="P">2200</span> W</li>
+          </ul>
+        </div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-input" data-qid="5m8ek" data-answer="3600" data-v-answer="E * 1000 / P"
+        data-vary="what, P = phone charger, 5.0 | phone charger, 10 | tablet charger, 12 | laptop charger, 45; E = 6.0 | 9.0 | 12 | 18 | 24 | 36; keep E != P && nice(E * 1000 / P, 2) && E * 1000 / P >= 600 && E * 1000 / P <= 10800">
+        <p class="q-prompt"><span class="q-num">6.</span>The power of a <span data-v="what">phone charger</span> is <span data-v="P">5.0</span> W. Calculate how long it takes to transfer <span data-v="E">18</span> kJ of energy.</p>
+        <div class="answer-row">
+          <label class="answer-label" for="pe-charger">t =</label>
+          <input class="answer" id="pe-charger" type="text" inputmode="decimal" autocomplete="off">
+          <span class="answer-unit">s</span>
+          <button type="button" class="tool q-check">Check</button>
+        </div>
+        <p class="mistake" data-value="3.6" data-v-value="E / P">Have you changed kJ into J? Kilo means × 10³.</p>
+        <p class="mistake" data-value="0.000278" data-v-value="P / (E * 1000)">You've divided the power by the energy. Rearrange P = E/t to get t on its own.</p>
+        <p class="mistake" data-value="0.278" data-v-value="P / E">You've divided the power by the energy. Rearrange P = E/t to get t on its own, and change kJ into J.</p>
+        <p class="mistake" data-value="90000" data-v-value="E * 1000 * P">You've multiplied. Rearrange P = E/t to get t on its own.</p>
+        <p class="mistake" data-value="90" data-v-value="E * P">You've multiplied. Rearrange P = E/t to get t on its own, and change kJ into J.</p>
+        <details class="hint"><summary>Hint</summary><p>Which relationship links power, energy and time?</p><details class="hint"><summary>Another hint</summary><p>P = E/t. Kilo means × 10³, so the energy is <span data-v="E">18</span> × 10³ J.</p><details class="hint"><summary>Another hint</summary><p>Put in the numbers: <span data-v="P">5.0</span> = <span data-v="E">18</span> × 10³ ÷ t. Rearrange to t = E/P.</p></details></details></details>
+        <div class="q-explain">
+          <ul class="working">
+            <li>P = <span class="frac"><span>E</span><span>t</span></span></li>
+            <li><span data-v="P">5.0</span> = <span class="frac"><span><span data-v="E">18</span> × 10³</span><span>t</span></span></li>
+            <li>t = <span data-v="E * 1000 / P|2sf">3600</span> s</li>
+          </ul>
+        </div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-match" data-qid="5358q">
+        <p class="q-prompt"><span class="q-num">7.</span>Put these in order of the energy they transfer, least energy first.</p>
+        <div class="match is-order">
+          <p class="match-hint">Drag each appliance onto its place, or tap an appliance and then its place.</p>
+          <div class="match-items">
+            <button type="button" class="match-item is-text" data-key="3" data-label="3" data-feedback="The kettle has the biggest power, but it is only on for 180 s. Work out E = Pt for each one.">A 2.2 kW kettle on for 3.0 minutes</button>
+            <button type="button" class="match-item is-text" data-key="1" data-label="1" data-feedback="Work out E = Pt for each one, with the power in watts and the time in seconds.">A 5.0 W phone charger on for 1.0 hour</button>
+            <button type="button" class="match-item is-text" data-key="4" data-label="4" data-feedback="The TV's power is small, but 2.0 hours is 7200 s. Work out E = Pt.">A 60 W TV on for 2.0 hours</button>
+            <button type="button" class="match-item is-text" data-key="2" data-label="2" data-feedback="1.0 kW is 1000 W and 1.0 minute is 60 s. Work out E = Pt.">A 1.0 kW microwave on for 1.0 minute</button>
+          </div>
+          <div class="match-targets">
+            <button type="button" class="match-target" data-key="1">1</button>
+            <button type="button" class="match-target" data-key="2">2</button>
+            <button type="button" class="match-target" data-key="3">3</button>
+            <button type="button" class="match-target" data-key="4">4</button>
+          </div>
+        </div>
+        <details class="hint"><summary>Hint</summary><p>Work out E = Pt for each one, with the power in watts and the time in seconds.</p></details>
+        <div class="q-explain">E = Pt gives: phone charger 18 000 J, microwave 60 000 J, kettle 396 000 J, TV 432 000 J. A small power for a long time can transfer more energy than a big power for a short time.</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-input q-challenge" data-qid="5zirp" data-answer="150">
+        <p class="q-prompt"><span class="q-tag">Challenge</span><span class="q-num">8.</span>A 2.0 kW kettle takes 3.0 minutes to boil some water. A 2.4 kW kettle is used to give the same water the same amount of energy. Calculate the time the 2.4 kW kettle takes.</p>
+        <div class="answer-row">
+          <label class="answer-label" for="pe-new">t =</label>
+          <input class="answer" id="pe-new" type="text" inputmode="decimal" autocomplete="off">
+          <span class="answer-unit">s</span>
+          <button type="button" class="tool q-check">Check</button>
+        </div>
+        <p class="mistake" data-value="360000">That's the energy, in joules. Now use it with the power of the 2.4 kW kettle to find the time.</p>
+        <p class="mistake" data-value="180">That's the time for the 2.0 kW kettle. A kettle with a bigger power transfers the energy faster.</p>
+        <p class="mistake" data-value="216">Your time has gone up. A kettle with a bigger power transfers the same energy in less time.</p>
+        <p class="mistake" data-value="2.5">That's in minutes. The answer box is in seconds.</p>
+        <p class="mistake" data-value="150000">Have you changed 2.4 kW into W? Kilo means × 10³.</p>
+        <p class="mistake" data-value="0.15">Have you changed 2.0 kW into W when you found the energy? Kilo means × 10³.</p>
+        <details class="hint"><summary>Hint</summary><p>Both kettles give the water the same energy. Use the first kettle to find that energy.</p><details class="hint"><summary>Another hint</summary><p>P = E/t, so 2.0 × 10³ = E ÷ 180. Find E.</p><details class="hint"><summary>Another hint</summary><p>Now use P = E/t again, with 2.4 × 10³ W and the same energy, to find t.</p></details></details></details>
+        <div class="q-explain">
+          <ul class="working">
+            <li>P = <span class="frac"><span>E</span><span>t</span></span></li>
+            <li>2.0 × 10³ = <span class="frac"><span>E</span><span>180</span></span>, so E = 3.6 × 10⁵ J</li>
+            <li>P = <span class="frac"><span>E</span><span>t</span></span></li>
+            <li>2.4 × 10³ = <span class="frac"><span>3.6 × 10⁵</span><span>t</span></span></li>
+            <li>t = 150 s</li>
+          </ul>
+          <p>The bigger power transfers the same energy in less time: 150 s instead of 180 s.</p>
+        </div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">Free for teachers to use. No logins, no tracking.</div>
+  </footer>
+</body>
+</html>

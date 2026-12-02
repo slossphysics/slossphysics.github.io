@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>V–I graphs and resistance · N5 · Sloss Physics</title>
+  <meta name="description" content="National 5 Physics starter (Electricity · Ohm's law): resistance from the gradient of a V–I graph, ohmic conductors and the filament lamp, resistance and temperature, and the experiment to verify Ohm's law.">
+  <link rel="stylesheet" href="../../assets/css/main.css">
+  <link rel="stylesheet" href="../../assets/css/starter.css">
+  <script src="../../assets/js/circuit-symbols.js" defer></script>
+  <script src="../../assets/js/starter.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../../index.html"><svg viewBox="0 0 34 22" aria-hidden="true"><path d="M2 11Q9.5-3 17 11T32 11" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Sloss<span>Physics</span></a>
+      <nav class="level-nav" aria-label="Levels">
+        <ul>
+          <li><a data-level="bge" href="../../bge/index.html">BGE</a></li>
+          <li><a data-level="n4" href="../../n4/index.html">N4</a></li>
+          <li><a data-level="n5" href="../index.html" aria-current="true">N5</a></li>
+          <li><a data-level="higher" href="../../higher/index.html">Higher</a></li>
+          <li><a data-level="ah" href="../../ah/index.html">AH</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap starter" data-level="n5">
+    <ol class="crumbs">
+      <li><a href="../../index.html">All levels</a></li>
+      <li><a href="../index.html">National 5 Physics</a></li>
+      <li><a href="index.html">Starters</a></li>
+      <li>Electricity</li>
+    </ol>
+
+    <p class="spec-ref">N5 · Electricity · Ohm's law</p>
+    <h1>V–I graphs and resistance</h1>
+    <div class="lisc">
+      <p><strong>LI:</strong> I am learning to use V–I graphs to find resistance and to describe the experiment to verify Ohm's law.</p>
+      <p><strong>SC:</strong> I can describe the experiment to verify Ohm's law · I can find a resistance from the gradient of a V–I graph · I can explain why a filament lamp's graph curves · I can say how temperature affects the resistance of a conductor.</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="timer" data-timer>
+        <select aria-label="Timer length">
+          <option value="5">5 min</option>
+          <option value="8" selected>8 min</option>
+          <option value="10">10 min</option>
+        </select>
+        <output class="timer-display">8:00</output>
+        <button type="button" class="tool" data-timer-toggle>Start</button>
+      </div>
+      <button type="button" class="tool" data-reset>Reset</button>
+    </div>
+
+      <div class="q q-mcq" data-qid="5lyqh">
+        <p class="q-prompt"><span class="q-num">1.</span>This circuit is used to verify Ohm's law for resistor R. What are meters X and Y?</p>
+        <figure class="figure">
+          <svg class="circuit" viewBox="0 0 320 230" role="img" aria-label="A battery, meter X, resistor R and a variable resistor all in one loop, in series. Meter Y is connected across resistor R, in parallel with it.">
+            <path class="wire" d="M30 90V40H70M130 40H180M240 40H290V200H200M140 200H30V150M165 40V110H180M240 110H255V40"/>
+            <use href="#sym-battery" x="0" y="100" width="60" height="40" transform="rotate(90 30 120)"/>
+            <use href="#sym-ring" x="70" y="20" width="60" height="40"/>
+            <use href="#sym-resistor" x="180" y="20" width="60" height="40"/>
+            <use href="#sym-ring" x="180" y="90" width="60" height="40"/>
+            <use href="#sym-variable-resistor" x="140" y="180" width="60" height="40"/>
+            <circle class="dot" cx="165" cy="40" r="5"/>
+            <circle class="dot" cx="255" cy="40" r="5"/>
+            <text class="label" x="100" y="46" text-anchor="middle" style="font-size:16px">X</text>
+            <text class="label" x="210" y="116" text-anchor="middle" style="font-size:16px">Y</text>
+            <text class="label" x="210" y="18" text-anchor="middle" style="font-size:16px">R</text>
+          </svg>
+        </figure>
+        <div class="options">
+          <button type="button" class="option" data-feedback="A voltmeter goes across a component, in parallel with it. Which meter is connected across R?">X is a voltmeter and Y is an ammeter</button>
+          <button type="button" class="option" data-feedback="An ammeter goes in the loop, in series. Is Y in the loop, or across R?">X and Y are both ammeters</button>
+          <button type="button" class="option" data-feedback="A voltmeter goes across a component. Is X across R, or in the loop with it?">X and Y are both voltmeters</button>
+          <button type="button" class="option" data-correct>X is an ammeter and Y is a voltmeter</button>
+        </div>
+        <div class="q-explain">X is in series with R, so it measures the <strong>current</strong> in R: it is an ammeter. Y is connected across R, in parallel, so it measures the <strong>p.d.</strong> across R: it is a voltmeter.</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-match" data-qid="59990">
+        <p class="q-prompt"><span class="q-num">2.</span>Put the method for the experiment to verify Ohm's law in order. Two of the sentences are not needed.</p>
+        <div class="match is-order">
+          <p class="match-hint">Drag each sentence onto its place, or tap a sentence and then its place.</p>
+          <div class="match-items">
+            <button type="button" class="match-item is-text" data-key="2" data-label="2">Read the voltmeter and the ammeter, and write both readings in a table.</button>
+            <button type="button" class="match-item is-text" data-key="no" data-label="Not needed" data-feedback="A voltmeter goes across the resistor, in parallel, to measure the p.d. across it.">Connect the voltmeter in series with the resistor.</button>
+            <button type="button" class="match-item is-text" data-key="4" data-label="4">Plot a graph of p.d. against current and draw the line of best fit.</button>
+            <button type="button" class="match-item is-text" data-key="1" data-label="1">Set up the resistor in series with an ammeter and a variable resistor, with a voltmeter across the resistor.</button>
+            <button type="button" class="match-item is-text" data-key="no" data-label="Not needed" data-feedback="Heating the resistor changes its resistance. It must stay at the same temperature.">Leave the current switched on between readings so the resistor warms up.</button>
+            <button type="button" class="match-item is-text" data-key="3" data-label="3">Change the setting of the variable resistor and take a new pair of readings. Repeat to get at least five pairs.</button>
+          </div>
+          <div class="match-targets">
+            <button type="button" class="match-target" data-key="1">1</button>
+            <button type="button" class="match-target" data-key="2">2</button>
+            <button type="button" class="match-target" data-key="3">3</button>
+            <button type="button" class="match-target" data-key="4">4</button>
+            <button type="button" class="match-target" data-key="no">Not needed</button>
+          </div>
+        </div>
+        <div class="q-explain">A straight line through the origin shows that the p.d. is directly proportional to the current, so Ohm's law is verified. The gradient of the line is the resistance.</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-mcq" data-qid="50sn1">
+        <p class="q-prompt"><span class="q-num">3.</span>In the experiment to verify Ohm's law, what must be kept the same?</p>
+        <div class="options">
+          <button type="button" class="option" data-feedback="The current is one of the two things you measure. It changes each time you move the variable resistor.">The current in the resistor</button>
+          <button type="button" class="option" data-feedback="The p.d. changes each time you move the variable resistor, and you measure it each time.">The p.d. across the resistor</button>
+          <button type="button" class="option" data-correct>The temperature of the resistor</button>
+          <button type="button" class="option" data-feedback="You change this to get a new pair of readings each time.">The setting of the variable resistor</button>
+        </div>
+        <div class="q-explain">The resistance of a conductor changes with its <strong>temperature</strong>. Keeping the resistor at the same temperature keeps its resistance the same, so you can see whether V is directly proportional to I.</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-mcq" data-qid="5xmt2">
+        <p class="q-prompt"><span class="q-num">4.</span>A pupil plots this V–I graph for a resistor. What does the straight line through the origin show?</p>
+        <figure class="figure">
+          <svg class="circuit" viewBox="0 0 300 220" role="img" aria-label="Graph of potential difference against current. A straight line starts at the origin and slopes upwards.">
+            <path class="wire" d="M50 15V180H285"/>
+            <path class="wire" d="M50 180L265 35" style="stroke-width:4"/>
+            <text class="label" x="42" y="196" text-anchor="end" style="font-size:14px">0</text>
+            <text class="label" x="167" y="208" text-anchor="middle" style="font-size:15px">current (A)</text>
+            <text class="label" transform="rotate(-90)" x="-97" y="22" text-anchor="middle" style="font-size:15px">potential difference (V)</text>
+          </svg>
+        </figure>
+        <div class="options">
+          <button type="button" class="option" data-correct>The resistance stays the same, so V is directly proportional to I</button>
+          <button type="button" class="option" data-feedback="If the resistance increased, the line would curve and get steeper. This line is straight.">The resistance increases as the current increases</button>
+          <button type="button" class="option" data-feedback="Current is not used up in a resistor. The graph shows how the p.d. and the current are linked.">The current is used up in the resistor</button>
+          <button type="button" class="option" data-feedback="A resistor that heats up changes its resistance, and the line would curve. A straight line means the resistance stays the same.">The resistor gets hotter as the current increases</button>
+        </div>
+        <div class="q-explain">On a straight line through the origin, V ÷ I is the same at every point, so the <strong>resistance is constant</strong>. A conductor like this obeys Ohm's law: it is an ohmic conductor.</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-input" data-qid="5ph5k" data-answer="40" data-v-answer="1000 * v / i"
+        data-vary="v = 1..4; i = 10..80 by 10; keep nice(1000 * v / i, 2) && 1000 * v / i >= 10 && 1000 * v / i <= 400">
+        <p class="q-prompt"><span class="q-num">5.</span>The V–I graph shows a pupil's results for a resistor. Use the gradient of the line of best fit to calculate the resistance of the resistor.</p>
+        <figure class="figure">
+          <svg class="circuit" viewBox="0 0 345 285" role="img" aria-label="V–I graph for a resistor. Potential difference in volts from 0 to 10, current in milliamps from 0 to 250. Five plotted points lie close to a straight line of best fit that passes through the origin and through 250 mA, 10 V." data-vt-aria-label="V–I graph for a resistor. Potential difference in volts from 0 to {5 * v|g}, current in milliamps from 0 to {5 * i|g}. Five plotted points lie close to a straight line of best fit that passes through the origin and through {5 * i|g} mA, {5 * v|g} V.">
+            <path d="M87 30V230M141 30V230M195 30V230M249 30V230M303 30V230M60 210H330M60 170H330M60 130H330M60 90H330M60 50H330" fill="none" stroke="currentColor" stroke-opacity="0.1" stroke-width="1"/>
+            <path d="M114 30V230M168 30V230M222 30V230M276 30V230M330 30V230M60 190H330M60 150H330M60 110H330M60 70H330M60 30H330" fill="none" stroke="currentColor" stroke-opacity="0.25" stroke-width="1"/>
+            <path class="wire" d="M60 22V230H338"/>
+            <g fill="currentColor" font-size="13" text-anchor="middle"><text x="60" y="250">0</text><text x="114" y="250" data-v="i">50</text><text x="168" y="250" data-v="2 * i|g">100</text><text x="222" y="250" data-v="3 * i|g">150</text><text x="276" y="250" data-v="4 * i|g">200</text><text x="330" y="250" data-v="5 * i|g">250</text></g>
+            <g fill="currentColor" font-size="13" text-anchor="end"><text x="52" y="235">0</text><text x="52" y="195" data-v="v">2</text><text x="52" y="155" data-v="2 * v|g">4</text><text x="52" y="115" data-v="3 * v|g">6</text><text x="52" y="75" data-v="4 * v|g">8</text><text x="52" y="35" data-v="5 * v|g">10</text></g>
+            <text class="label" x="195" y="276" text-anchor="middle" style="font-size:15px">current (mA)</text>
+            <text class="label" transform="rotate(-90)" x="-130" y="16" text-anchor="middle" style="font-size:15px">potential difference (V)</text>
+            <path class="wire" d="M60 230L330 30" style="stroke-width:3"/>
+            <path class="wire" d="M82 208L92 218M82 218L92 208M136 162L146 172M136 172L146 162M190 127L200 137M190 137L200 127M244 82L254 92M244 92L254 82M298 47L308 57M298 57L308 47" style="stroke-width:2"/>
+          </svg>
+        </figure>
+        <div class="answer-row">
+          <label class="answer-label" for="og-gradient">R =</label>
+          <input class="answer" id="og-gradient" type="text" inputmode="decimal" autocomplete="off">
+          <span class="answer-unit">Ω</span>
+          <button type="button" class="tool q-check">Check</button>
+        </div>
+        <p class="mistake" data-value="0.04" data-v-value="v / i">Have you changed mA into A? The current axis is in milliamps, and milli means × 10⁻³.</p>
+        <p class="mistake" data-value="25" data-v-value="i / v">You've divided the current by the p.d. The gradient of a V–I graph is the p.d. divided by the current.</p>
+        <p class="mistake" data-value="0.025" data-v-value="i / (1000 * v)">You've divided the current by the p.d. The gradient of a V–I graph is the p.d. divided by the current.</p>
+        <details class="hint"><summary>Hint</summary><p>The gradient of a V–I graph is the resistance. Pick a point on the line of best fit, far from the origin, where it crosses grid lines.</p><details class="hint"><summary>Another hint</summary><p>The line passes through <span data-v="5 * i|g">250</span> mA and <span data-v="5 * v|g">10</span> V. Change mA into A: <span data-v="5 * i|g">250</span> × 10⁻³ A.</p><details class="hint"><summary>Another hint</summary><p>The line starts at the origin, so the gradient is the p.d. divided by the current at that point.</p></details></details></details>
+        <div class="q-explain">
+          <ul class="working">
+            <li>R = gradient = <span class="frac"><span>change in V</span><span>change in I</span></span></li>
+            <li>R = <span class="frac"><span data-v="5 * v|g">10</span><span><span data-v="5 * i|g">250</span> × 10⁻³</span></span></li>
+            <li>R = <span data-v="1000 * v / i|g">40</span> Ω</li>
+          </ul>
+        </div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-mcq" data-qid="5sejd">
+        <p class="q-prompt"><span class="q-num">6.</span>This V–I graph is for a filament lamp. What happens to the resistance of the lamp as the current increases?</p>
+        <figure class="figure">
+          <svg class="circuit" viewBox="0 0 345 285" role="img" aria-label="V–I graph for a filament lamp. Potential difference in volts from 0 to 10, current in amperes from 0 to 0.50. A curve starts at the origin and gets steeper as the current increases, passing through 0.20 A, 2.0 V and 0.40 A, 6.0 V.">
+            <path d="M87 30V230M141 30V230M195 30V230M249 30V230M303 30V230M60 210H330M60 170H330M60 130H330M60 90H330M60 50H330" fill="none" stroke="currentColor" stroke-opacity="0.1" stroke-width="1"/>
+            <path d="M114 30V230M168 30V230M222 30V230M276 30V230M330 30V230M60 190H330M60 150H330M60 110H330M60 70H330M60 30H330" fill="none" stroke="currentColor" stroke-opacity="0.25" stroke-width="1"/>
+            <path class="wire" d="M60 22V230H338"/>
+            <g fill="currentColor" font-size="13" text-anchor="middle"><text x="60" y="250">0</text><text x="114" y="250">0.10</text><text x="168" y="250">0.20</text><text x="222" y="250">0.30</text><text x="276" y="250">0.40</text><text x="330" y="250">0.50</text></g>
+            <g fill="currentColor" font-size="13" text-anchor="end"><text x="52" y="235">0</text><text x="52" y="195">2</text><text x="52" y="155">4</text><text x="52" y="115">6</text><text x="52" y="75">8</text><text x="52" y="35">10</text></g>
+            <text class="label" x="195" y="276" text-anchor="middle" style="font-size:15px">current (A)</text>
+            <text class="label" transform="rotate(-90)" x="-130" y="16" text-anchor="middle" style="font-size:15px">potential difference (V)</text>
+            <path class="wire" d="M60 230L73.5 225.8L87 221.6L100.5 217.1L114 212.5L127.5 207.5L141 202.2L154.5 196.4L168 190L181.5 183L195 175.3L208.5 166.8L222 157.5L235.5 147.2L249 135.9L262.5 123.6L276 110L289.5 95.2L303 79.1L316.5 61.5L330 42.5" style="stroke-width:3"/>
+          </svg>
+        </figure>
+        <div class="options">
+          <button type="button" class="option" data-feedback="Heating does change the resistance, but the other way. For a metal, hotter means more resistance.">It decreases, because the filament gets hotter</button>
+          <button type="button" class="option" data-correct>It increases, because the filament gets hotter</button>
+          <button type="button" class="option" data-feedback="Starting at the origin isn't enough: the line must be straight too. Work out V ÷ I at two points on the curve.">It stays the same, because the graph starts at the origin</button>
+          <button type="button" class="option" data-feedback="Current is not used up. Think about what a bigger current does to the temperature of the filament.">It increases, because the current is used up in the filament</button>
+        </div>
+        <details class="hint"><summary>Hint</summary><p>Work out V ÷ I at 0.20 A and at 0.40 A. Is it the same?</p></details>
+        <div class="q-explain">V ÷ I is 10 Ω at 0.20 A but 15 Ω at 0.40 A, so the <strong>resistance increases</strong>. A bigger current heats the filament, and the resistance of a metal conductor increases as its temperature rises. A filament lamp is not an ohmic conductor.</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-mcq" data-qid="59k6j">
+        <p class="q-prompt"><span class="q-num">7.</span>A fan heater is switched on. Its metal heating element gets hotter over the first minute, and the mains p.d. stays at 230 V. What happens to the current in the element as it heats up?</p>
+        <div class="options">
+          <button type="button" class="option" data-feedback="A hotter metal has more resistance, not less. With the same p.d., what does more resistance do to the current?">It increases</button>
+          <button type="button" class="option" data-correct>It decreases</button>
+          <button type="button" class="option" data-feedback="The p.d. stays the same, but the resistance doesn't. A metal's resistance changes as it heats up.">It stays the same</button>
+        </div>
+        <div class="q-explain">The resistance of a metal conductor <strong>increases</strong> as its temperature rises. I = V/R, so with the same 230 V and a bigger resistance, the current <strong>decreases</strong>.</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-input q-challenge" data-qid="5rvmy" data-answer="15">
+        <p class="q-prompt"><span class="q-tag">Challenge</span><span class="q-num">8.</span>This V–I graph is for a filament lamp. Use the graph to calculate the resistance of the lamp when the current in it is 0.40 A.</p>
+        <figure class="figure">
+          <svg class="circuit" viewBox="0 0 345 285" role="img" aria-label="V–I graph for a filament lamp. Potential difference in volts from 0 to 10, current in amperes from 0 to 0.50. A curve starts at the origin and gets steeper as the current increases, passing through 0.20 A, 2.0 V and 0.40 A, 6.0 V.">
+            <path d="M87 30V230M141 30V230M195 30V230M249 30V230M303 30V230M60 210H330M60 170H330M60 130H330M60 90H330M60 50H330" fill="none" stroke="currentColor" stroke-opacity="0.1" stroke-width="1"/>
+            <path d="M114 30V230M168 30V230M222 30V230M276 30V230M330 30V230M60 190H330M60 150H330M60 110H330M60 70H330M60 30H330" fill="none" stroke="currentColor" stroke-opacity="0.25" stroke-width="1"/>
+            <path class="wire" d="M60 22V230H338"/>
+            <g fill="currentColor" font-size="13" text-anchor="middle"><text x="60" y="250">0</text><text x="114" y="250">0.10</text><text x="168" y="250">0.20</text><text x="222" y="250">0.30</text><text x="276" y="250">0.40</text><text x="330" y="250">0.50</text></g>
+            <g fill="currentColor" font-size="13" text-anchor="end"><text x="52" y="235">0</text><text x="52" y="195">2</text><text x="52" y="155">4</text><text x="52" y="115">6</text><text x="52" y="75">8</text><text x="52" y="35">10</text></g>
+            <text class="label" x="195" y="276" text-anchor="middle" style="font-size:15px">current (A)</text>
+            <text class="label" transform="rotate(-90)" x="-130" y="16" text-anchor="middle" style="font-size:15px">potential difference (V)</text>
+            <path class="wire" d="M60 230L73.5 225.8L87 221.6L100.5 217.1L114 212.5L127.5 207.5L141 202.2L154.5 196.4L168 190L181.5 183L195 175.3L208.5 166.8L222 157.5L235.5 147.2L249 135.9L262.5 123.6L276 110L289.5 95.2L303 79.1L316.5 61.5L330 42.5" style="stroke-width:3"/>
+          </svg>
+        </figure>
+        <div class="answer-row">
+          <label class="answer-label" for="og-lamp">R =</label>
+          <input class="answer" id="og-lamp" type="text" inputmode="decimal" autocomplete="off">
+          <span class="answer-unit">Ω</span>
+          <button type="button" class="tool q-check">Check</button>
+        </div>
+        <p class="mistake" data-value="6">That's the p.d. across the lamp at 0.40 A. Now use it to find the resistance.</p>
+        <p class="mistake" data-value="10">That's the resistance at 0.20 A. Read the p.d. at 0.40 A.</p>
+        <p class="mistake" data-value="20">You've found the gradient between two points on the curve. For a lamp, use the p.d. and the current at that one point.</p>
+        <p class="mistake" data-value="0.0667">You've divided the current by the p.d. It's the other way round: R = V/I.</p>
+        <p class="mistake" data-value="2.4">You've multiplied. Rearrange V = IR to get R on its own.</p>
+        <details class="hint"><summary>Hint</summary><p>Find 0.40 A on the current axis, go up to the curve, then across to read the p.d.</p><details class="hint"><summary>Another hint</summary><p>At 0.40 A the p.d. across the lamp is 6.0 V. Use V = IR at that one point.</p><details class="hint"><summary>Another hint</summary><p>6.0 = 0.40 × R. Divide both sides by 0.40.</p></details></details></details>
+        <div class="q-explain">
+          <ul class="working">
+            <li>V = IR</li>
+            <li>6.0 = 0.40 × R</li>
+            <li>R = 15 Ω</li>
+          </ul>
+          <p>The graph curves, so the gradient changes. At 0.20 A the resistance is only 10 Ω: it rises as the filament heats up.</p>
+        </div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">Free for teachers to use. No logins, no tracking.</div>
+  </footer>
+</body>
+</html>

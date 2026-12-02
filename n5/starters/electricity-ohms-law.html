@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ohm's law: V = IR · N5 · Sloss Physics</title>
+  <meta name="description" content="National 5 Physics starter (Electricity · Ohm's law): what V, I and R are and their units, V = IR calculations with rearranging and prefixes, and how the current changes when V or R changes.">
+  <link rel="stylesheet" href="../../assets/css/main.css">
+  <link rel="stylesheet" href="../../assets/css/starter.css">
+  <script src="../../assets/js/starter.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../../index.html"><svg viewBox="0 0 34 22" aria-hidden="true"><path d="M2 11Q9.5-3 17 11T32 11" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Sloss<span>Physics</span></a>
+      <nav class="level-nav" aria-label="Levels">
+        <ul>
+          <li><a data-level="bge" href="../../bge/index.html">BGE</a></li>
+          <li><a data-level="n4" href="../../n4/index.html">N4</a></li>
+          <li><a data-level="n5" href="../index.html" aria-current="true">N5</a></li>
+          <li><a data-level="higher" href="../../higher/index.html">Higher</a></li>
+          <li><a data-level="ah" href="../../ah/index.html">AH</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap starter" data-level="n5">
+    <ol class="crumbs">
+      <li><a href="../../index.html">All levels</a></li>
+      <li><a href="../index.html">National 5 Physics</a></li>
+      <li><a href="index.html">Starters</a></li>
+      <li>Electricity</li>
+    </ol>
+
+    <p class="spec-ref">N5 · Electricity · Ohm's law</p>
+    <h1>Ohm's law: V = IR</h1>
+    <div class="lisc">
+      <p><strong>LI:</strong> I am learning to use V = IR to find a potential difference, a current or a resistance.</p>
+      <p><strong>SC:</strong> I can give the symbol and unit for V, I and R · I can rearrange V = IR · I can change mA and kΩ into powers of ten · I can say how the current changes when V or R changes.</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="timer" data-timer>
+        <select aria-label="Timer length">
+          <option value="5">5 min</option>
+          <option value="8" selected>8 min</option>
+          <option value="10">10 min</option>
+        </select>
+        <output class="timer-display">8:00</output>
+        <button type="button" class="tool" data-timer-toggle>Start</button>
+      </div>
+      <button type="button" class="tool" data-reset>Reset</button>
+    </div>
+
+      <div class="q q-match" data-qid="5y5l3">
+        <p class="q-prompt"><span class="q-num">1.</span>Match each quantity to its symbol and unit.</p>
+        <div class="match">
+          <p class="match-hint">Drag each quantity onto its symbol and unit, or tap a quantity and then its symbol and unit.</p>
+          <div class="match-items">
+            <button type="button" class="match-item is-text" data-key="r" data-label="R, measured in ohms (Ω)" data-feedback="Resistance has the symbol R. Its unit is named after Georg Ohm.">Resistance</button>
+            <button type="button" class="match-item is-text" data-key="v" data-label="V, measured in volts (V)" data-feedback="Potential difference is the voltage, so its symbol is V.">Potential difference (voltage)</button>
+            <button type="button" class="match-item is-text" data-key="i" data-label="I, measured in amperes (A)" data-feedback="Current has the symbol I, from the French word intensité.">Current</button>
+          </div>
+          <div class="match-targets">
+            <button type="button" class="match-target" data-key="i">I, measured in amperes (A)</button>
+            <button type="button" class="match-target" data-key="r">R, measured in ohms (Ω)</button>
+            <button type="button" class="match-target" data-key="v">V, measured in volts (V)</button>
+          </div>
+        </div>
+        <div class="q-explain">Potential difference V is in <strong>volts (V)</strong>, current I is in <strong>amperes (A)</strong> and resistance R is in <strong>ohms (Ω)</strong>. They are linked by V = IR.</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-mcq" data-qid="5bx16">
+        <p class="q-prompt"><span class="q-num">2.</span>Which of these is V = IR rearranged to find the current?</p>
+        <div class="options">
+          <button type="button" class="option" data-feedback="That multiplies V and R. To get I on its own, undo the × R."><span class="eq">I = VR</span></button>
+          <button type="button" class="option" data-feedback="That one is upside down. A bigger p.d. gives a bigger current, so V goes on top."><span class="eq">I = <span class="frac"><span>R</span><span>V</span></span></span></button>
+          <button type="button" class="option" data-correct><span class="eq">I = <span class="frac"><span>V</span><span>R</span></span></span></button>
+          <button type="button" class="option" data-feedback="In V = IR, I and R are multiplied. You undo a multiply by dividing, not by taking away."><span class="eq">I = V − R</span></button>
+        </div>
+        <div class="q-explain">Divide both sides of V = IR by R to get <strong>I = V/R</strong>. In the same way, dividing by I gives R = V/I.</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-input" data-qid="5e9bq" data-answer="6" data-v-answer="I * R"
+        data-vary="where = a doorbell | a toy car | a bike light | a burglar alarm; I = 0.10..0.60 by 0.05; R = 10..48 by 2; keep nice(I * R, 2) && I * R >= 1.5 && I * R <= 12">
+        <p class="q-prompt"><span class="q-num">3.</span>The current in a resistor in <span data-v="where">a doorbell</span> is <span data-v="I">0.25</span> A. The resistance of the resistor is <span data-v="R">24</span> Ω. Calculate the potential difference across the resistor.</p>
+        <div class="answer-row">
+          <label class="answer-label" for="ol-volts">V =</label>
+          <input class="answer" id="ol-volts" type="text" inputmode="decimal" autocomplete="off">
+          <span class="answer-unit">V</span>
+          <button type="button" class="tool q-check">Check</button>
+        </div>
+        <p class="mistake" data-value="0.0104" data-v-value="I / R">You've divided the current by the resistance. V = IR: multiply them.</p>
+        <p class="mistake" data-value="96" data-v-value="R / I">You've divided the resistance by the current. V = IR: multiply them.</p>
+        <details class="hint"><summary>Hint</summary><p>Which relationship links potential difference, current and resistance?</p><details class="hint"><summary>Another hint</summary><p>V = IR. The current is <span data-v="I">0.25</span> A and the resistance is <span data-v="R">24</span> Ω.</p><details class="hint"><summary>Another hint</summary><p>V is already on its own, so put the numbers in and multiply.</p></details></details></details>
+        <div class="q-explain">
+          <ul class="working">
+            <li>V = IR</li>
+            <li>V = <span data-v="I">0.25</span> × <span data-v="R">24</span></li>
+            <li>V = <span data-v="I * R">6.0</span> V</li>
+          </ul>
+        </div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-input" data-qid="5nden" data-answer="25" data-v-answer="230 / I"
+        data-vary="what, lo, hi = kettle, 8.0, 13 | toaster, 3.5, 7.0 | hairdryer, 4.0, 8.0 | fan heater, 6.0, 11; I = lo..hi by 0.1; keep abs(sf(230 / I, 2) - 230 / I) <= 0.005 * 230 / I">
+        <p class="q-prompt"><span class="q-num">4.</span>A <span data-v="what">kettle</span> is plugged into the 230 V mains. The current in its heating element is <span data-v="I">9.2</span> A. Calculate the resistance of the heating element.</p>
+        <div class="answer-row">
+          <label class="answer-label" for="ol-kettle">R =</label>
+          <input class="answer" id="ol-kettle" type="text" inputmode="decimal" autocomplete="off">
+          <span class="answer-unit">Ω</span>
+          <button type="button" class="tool q-check">Check</button>
+        </div>
+        <p class="mistake" data-value="2116" data-v-value="230 * I">You've multiplied. Rearrange V = IR to get R on its own.</p>
+        <p class="mistake" data-value="0.04" data-v-value="I / 230">You've divided the current by the p.d. It's the other way round: R = V/I.</p>
+        <details class="hint"><summary>Hint</summary><p>Which relationship links potential difference, current and resistance?</p><details class="hint"><summary>Another hint</summary><p>V = IR. Put in the numbers: 230 = <span data-v="I">9.2</span> × R.</p><details class="hint"><summary>Another hint</summary><p>To get R on its own, divide both sides by <span data-v="I">9.2</span>.</p></details></details></details>
+        <div class="q-explain">
+          <ul class="working">
+            <li>V = IR</li>
+            <li>230 = <span data-v="I">9.2</span> × R</li>
+            <li>R = <span data-v="230 / I|2sf">25</span> Ω</li>
+          </ul>
+        </div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-input" data-qid="5rxk3" data-answer="0.004" data-v-answer="V / (R * 1000)"
+        data-vary="device = smoke alarm | toy robot | bike light | doorbell; V = 1.5 | 3.0 | 4.5 | 6.0 | 9.0; R = 1.5..5.0 by 0.5; keep nice(V / R, 2) && V != R && V / R >= 1">
+        <p class="q-prompt"><span class="q-num">5.</span>A resistor in a <span data-v="device">smoke alarm</span> has a resistance of <span data-v="R">1.5</span> kΩ. The potential difference across it is <span data-v="V">6.0</span> V. Calculate the current in the resistor. Type powers of ten like this: 2.5x10-4.</p>
+        <div class="answer-row">
+          <label class="answer-label" for="ol-milli">I =</label>
+          <input class="answer" id="ol-milli" type="text" inputmode="decimal" autocomplete="off">
+          <span class="answer-unit">A</span>
+          <button type="button" class="tool q-check">Check</button>
+        </div>
+        <p class="mistake" data-value="4" data-v-value="V / R">Have you changed kΩ into Ω? Kilo means × 10³.</p>
+        <p class="mistake" data-value="4000" data-v-value="V / (R / 1000)">You've used × 10⁻³, which is milli. Kilo means × 10³.</p>
+        <p class="mistake" data-value="9000" data-v-value="V * R * 1000">You've multiplied. Rearrange V = IR to get I on its own.</p>
+        <p class="mistake" data-value="9" data-v-value="V * R">You've multiplied. Rearrange V = IR to get I on its own, and change kΩ into Ω.</p>
+        <p class="mistake" data-value="250" data-v-value="R * 1000 / V">You've divided the resistance by the p.d. It's the other way round: I = V/R.</p>
+        <p class="mistake" data-value="0.25" data-v-value="R / V">You've divided the resistance by the p.d. It's the other way round, and kΩ needs changing into Ω.</p>
+        <details class="hint"><summary>Hint</summary><p>Which relationship links potential difference, current and resistance?</p><details class="hint"><summary>Another hint</summary><p>V = IR. Kilo means × 10³, so the resistance is <span data-v="R">1.5</span> × 10³ Ω.</p><details class="hint"><summary>Another hint</summary><p>Put in the numbers, then divide both sides by <span data-v="R">1.5</span> × 10³ to get I on its own.</p></details></details></details>
+        <div class="q-explain">
+          <ul class="working">
+            <li>V = IR</li>
+            <li><span data-v="V">6.0</span> = I × <span data-v="R">1.5</span> × 10³</li>
+            <li>I = <span data-v="V / R">4.0</span> × 10⁻³ A</li>
+          </ul>
+        </div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-input" data-qid="5pp47" data-answer="150" data-v-answer="1000 * V / I"
+        data-vary="device = games controller | night light | smoke alarm | model railway; V = 1.5 | 3.0 | 4.5 | 6.0 | 9.0 | 12; I = 10..90 by 5; keep nice(1000 * V / I, 2) && 1000 * V / I >= 20 && 1000 * V / I <= 1000">
+        <p class="q-prompt"><span class="q-num">6.</span>The current in a resistor in a <span data-v="device">games controller</span> is <span data-v="I">30</span> mA when the potential difference across it is <span data-v="V">4.5</span> V. Calculate the resistance of the resistor.</p>
+        <div class="answer-row">
+          <label class="answer-label" for="ol-res">R =</label>
+          <input class="answer" id="ol-res" type="text" inputmode="decimal" autocomplete="off">
+          <span class="answer-unit">Ω</span>
+          <button type="button" class="tool q-check">Check</button>
+        </div>
+        <p class="mistake" data-value="0.15" data-v-value="V / I">Have you changed mA into A? Milli means × 10⁻³.</p>
+        <p class="mistake" data-value="0.135" data-v-value="V * I / 1000">You've multiplied. Rearrange V = IR to get R on its own.</p>
+        <p class="mistake" data-value="135" data-v-value="V * I">You've multiplied. Rearrange V = IR to get R on its own, and change mA into A.</p>
+        <p class="mistake" data-value="0.00667" data-v-value="I / 1000 / V">You've divided the current by the p.d. It's the other way round: R = V/I.</p>
+        <p class="mistake" data-value="6.67" data-v-value="I / V">You've divided the current by the p.d. It's the other way round, and mA needs changing into A.</p>
+        <details class="hint"><summary>Hint</summary><p>Which relationship links potential difference, current and resistance?</p><details class="hint"><summary>Another hint</summary><p>V = IR. Milli means × 10⁻³, so the current is <span data-v="I">30</span> × 10⁻³ A.</p><details class="hint"><summary>Another hint</summary><p>Put in the numbers, then divide both sides by <span data-v="I">30</span> × 10⁻³ to get R on its own.</p></details></details></details>
+        <div class="q-explain">
+          <ul class="working">
+            <li>V = IR</li>
+            <li><span data-v="V">4.5</span> = <span data-v="I">30</span> × 10⁻³ × R</li>
+            <li>R = <span data-v="1000 * V / I">150</span> Ω</li>
+          </ul>
+        </div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-match" data-qid="5abm3">
+        <p class="q-prompt"><span class="q-num">7.</span>A resistor is connected to a supply. Sort each change by what it does to the current in the resistor.</p>
+        <div class="match is-sort">
+          <p class="match-hint">Drag each change into a group, or tap a change and then its group.</p>
+          <div class="match-items">
+            <button type="button" class="match-item is-text" data-key="down" data-label="Current decreases" data-feedback="I = V/R. A bigger number on the bottom of the fraction makes the answer smaller.">A resistor with a bigger resistance is used, with the same p.d.</button>
+            <button type="button" class="match-item is-text" data-key="same" data-label="Current stays the same" data-feedback="I = V/R. If the top and the bottom are both doubled, what happens to the fraction?">The p.d. and the resistance are both doubled</button>
+            <button type="button" class="match-item is-text" data-key="up" data-label="Current increases" data-feedback="I = V/R. A bigger p.d. pushes more current through the same resistance.">The p.d. across the resistor is increased</button>
+            <button type="button" class="match-item is-text" data-key="down" data-label="Current decreases" data-feedback="I = V/R. With the same resistance, a smaller p.d. gives a smaller current.">The p.d. across the resistor is halved</button>
+            <button type="button" class="match-item is-text" data-key="up" data-label="Current increases" data-feedback="I = V/R. A smaller number on the bottom of the fraction makes the answer bigger.">A resistor with a smaller resistance is used, with the same p.d.</button>
+          </div>
+          <div class="match-targets">
+            <button type="button" class="match-target" data-key="up">Current increases</button>
+            <button type="button" class="match-target" data-key="down">Current decreases</button>
+            <button type="button" class="match-target" data-key="same">Current stays the same</button>
+          </div>
+        </div>
+        <details class="hint"><summary>Hint</summary><p>Write I = V/R. V is on the top and R is on the bottom.</p></details>
+        <div class="q-explain">I = V/R. More p.d. or less resistance gives <strong>more current</strong>. Less p.d. or more resistance gives <strong>less current</strong>. Doubling both leaves V/R, and so the current, the same.</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-input q-challenge" data-qid="517wy" data-answer="0.45">
+        <p class="q-prompt"><span class="q-tag">Challenge</span><span class="q-num">8.</span>The potential difference across a resistor is 6.0 V and the current in it is 0.30 A. The p.d. is increased to 9.0 V. The resistance of the resistor stays the same. Calculate the new current in the resistor.</p>
+        <div class="answer-row">
+          <label class="answer-label" for="ol-new">I =</label>
+          <input class="answer" id="ol-new" type="text" inputmode="decimal" autocomplete="off">
+          <span class="answer-unit">A</span>
+          <button type="button" class="tool q-check">Check</button>
+        </div>
+        <p class="mistake" data-value="20">That's the resistance of the resistor, in ohms. Now use it with the new p.d. to find the new current.</p>
+        <p class="mistake" data-value="0.3">That's the current before the change. A bigger p.d. across the same resistance changes the current.</p>
+        <p class="mistake" data-value="0.2">Your current has gone down. A bigger p.d. across the same resistance gives a bigger current.</p>
+        <p class="mistake" data-value="30">You've divided the new p.d. by the old current. Use the first readings to find the resistance first.</p>
+        <p class="mistake" data-value="2.7">You've multiplied the new p.d. by the old current. Use the first readings to find the resistance first.</p>
+        <details class="hint"><summary>Hint</summary><p>The resistance doesn't change. Use the first pair of readings to find it.</p><details class="hint"><summary>Another hint</summary><p>V = IR, so 6.0 = 0.30 × R. Find R.</p><details class="hint"><summary>Another hint</summary><p>Now use V = IR again, with the new p.d. and the same resistance, to find I.</p></details></details></details>
+        <div class="q-explain">
+          <ul class="working">
+            <li>V = IR</li>
+            <li>6.0 = 0.30 × R, so R = 20 Ω</li>
+            <li>V = IR</li>
+            <li>9.0 = I × 20</li>
+            <li>I = 0.45 A</li>
+          </ul>
+          <p>The p.d. went up by half as much again, so the current did too: from 0.30 A to 0.45 A.</p>
+        </div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">Free for teachers to use. No logins, no tracking.</div>
+  </footer>
+</body>
+</html>

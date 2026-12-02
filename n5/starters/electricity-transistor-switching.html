@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Transistor switching circuits · N5 · Sloss Physics</title>
+  <meta name="description" content="National 5 Physics starter (Electricity · Practical electrical and electronic circuits): the symbols of an npn transistor and an n-channel enhancement mode MOSFET, and how a potential divider with an LDR or thermistor switches a transistor on and off.">
+  <link rel="stylesheet" href="../../assets/css/main.css">
+  <link rel="stylesheet" href="../../assets/css/starter.css">
+  <script src="../../assets/js/circuit-symbols.js" defer></script>
+  <script src="../../assets/js/starter.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../../index.html"><svg viewBox="0 0 34 22" aria-hidden="true"><path d="M2 11Q9.5-3 17 11T32 11" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Sloss<span>Physics</span></a>
+      <nav class="level-nav" aria-label="Levels">
+        <ul>
+          <li><a data-level="bge" href="../../bge/index.html">BGE</a></li>
+          <li><a data-level="n4" href="../../n4/index.html">N4</a></li>
+          <li><a data-level="n5" href="../index.html" aria-current="true">N5</a></li>
+          <li><a data-level="higher" href="../../higher/index.html">Higher</a></li>
+          <li><a data-level="ah" href="../../ah/index.html">AH</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap starter" data-level="n5">
+    <ol class="crumbs">
+      <li><a href="../../index.html">All levels</a></li>
+      <li><a href="../index.html">National 5 Physics</a></li>
+      <li><a href="index.html">Starters</a></li>
+      <li>Electricity</li>
+    </ol>
+
+    <p class="spec-ref">N5 · Electricity · Practical electrical and electronic circuits</p>
+    <h1>Transistor switching circuits</h1>
+    <div class="lisc">
+      <p><strong>LI:</strong> I am learning how a transistor switches an output on and off in a switching circuit.</p>
+      <p><strong>SC:</strong> I can recognise the symbols for an npn transistor and a MOSFET · I can explain how a potential divider with an LDR or a thermistor switches a transistor on · I can say what the variable resistor is for.</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="timer" data-timer>
+        <select aria-label="Timer length">
+          <option value="5">5 min</option>
+          <option value="8">8 min</option>
+          <option value="10" selected>10 min</option>
+        </select>
+        <output class="timer-display">10:00</output>
+        <button type="button" class="tool" data-timer-toggle>Start</button>
+      </div>
+      <button type="button" class="tool" data-reset>Reset</button>
+    </div>
+
+      <div class="q q-match" data-qid="5ppwy">
+        <p class="q-prompt"><span class="q-num">1.</span>Match each symbol to its name.</p>
+        <div class="match">
+          <p class="match-hint">Drag each symbol onto its name, or tap a symbol and then its name.</p>
+          <div class="match-items">
+            <button type="button" class="match-item" data-key="mosfet" data-label="MOSFET" aria-label="Symbol 1" data-feedback="This one has a broken line of three short pieces, with the arrow pointing in. That is the MOSFET.">
+              <svg viewBox="0 0 60 60" aria-hidden="true"><use href="#sym-mosfet"/></svg>
+            </button>
+            <button type="button" class="match-item" data-key="vr" data-label="Variable resistor" aria-label="Symbol 2" data-feedback="An arrow through a resistor means you can change its resistance by hand.">
+              <svg viewBox="0 0 60 40" aria-hidden="true"><use href="#sym-variable-resistor"/></svg>
+            </button>
+            <button type="button" class="match-item" data-key="relay" data-label="Relay" aria-label="Symbol 3">
+              <svg viewBox="-12 -2 86 64" aria-hidden="true"><use href="#sym-relay-open" x="0" y="-15" width="60" height="90" transform="rotate(90 30 30)"/></svg>
+            </button>
+            <button type="button" class="match-item" data-key="npn" data-label="npn transistor" aria-label="Symbol 4" data-feedback="This one has two slanted legs, with the arrow on one pointing out. That is the npn transistor.">
+              <svg viewBox="0 0 60 60" aria-hidden="true"><use href="#sym-transistor-npn"/></svg>
+            </button>
+            <button type="button" class="match-item" data-key="thermistor" data-label="Thermistor" aria-label="Symbol 5" data-feedback="The line through this resistor has a short flat foot: it is a thermistor.">
+              <svg viewBox="0 0 60 40" aria-hidden="true"><use href="#sym-thermistor"/></svg>
+            </button>
+            <button type="button" class="match-item" data-key="ldr" data-label="LDR" aria-label="Symbol 6">
+              <svg viewBox="0 0 60 40" aria-hidden="true"><use href="#sym-ldr"/></svg>
+            </button>
+          </div>
+          <div class="match-targets">
+            <button type="button" class="match-target" data-key="npn">npn transistor</button>
+            <button type="button" class="match-target" data-key="ldr">LDR</button>
+            <button type="button" class="match-target" data-key="thermistor">Thermistor</button>
+            <button type="button" class="match-target" data-key="relay">Relay</button>
+            <button type="button" class="match-target" data-key="mosfet">MOSFET</button>
+            <button type="button" class="match-target" data-key="vr">Variable resistor</button>
+          </div>
+        </div>
+        <details class="hint"><summary>Hint</summary><p>Both transistors have three connections and a circle. Look at the arrow: on a slanted leg, or on a broken straight line?</p></details>
+        <div class="q-explain">The <strong>npn transistor</strong> has slanted legs with an arrow pointing out on the emitter. The <strong>MOSFET</strong> (n-channel enhancement mode) has a broken channel with the arrow pointing in. A <strong>variable resistor</strong> has an arrow through it; a <strong>thermistor</strong> has a line with a flat foot.</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-mcq" data-qid="5yrdw">
+        <p class="q-prompt"><span class="q-num">2.</span>An npn transistor is used as an electronic switch. When does it switch on?</p>
+        <figure class="figure">
+          <svg class="circuit" viewBox="40 0 240 120" style="max-width:300px" role="img" aria-label="An npn transistor symbol with its base on the left, collector at the top and emitter at the bottom.">
+            <use href="#sym-transistor-npn" x="110" y="15" width="90" height="90"/>
+            <text class="label" x="102" y="66" text-anchor="end" style="font-size:16px">base</text>
+            <text class="label" x="182" y="22" style="font-size:16px">collector</text>
+            <text class="label" x="182" y="110" style="font-size:16px">emitter</text>
+          </svg>
+        </figure>
+        <div class="options">
+          <button type="button" class="option" data-feedback="An LDR responds to light. A transistor responds to the voltage at its base.">When light shines on it</button>
+          <button type="button" class="option" data-feedback="The lamp only has a current once the transistor is on. The transistor controls the lamp, not the other way round.">When a current flows in the lamp it controls</button>
+          <button type="button" class="option" data-correct>When the voltage between its base and emitter reaches about 0.7 V</button>
+          <button type="button" class="option" data-feedback="With 0 V at the base the transistor is off. The voltage at the base has to rise to switch it on.">When the voltage at its base falls to 0 V</button>
+        </div>
+        <div class="q-explain">When the base–emitter voltage reaches <strong>about 0.7 V</strong>, the npn transistor switches <strong>on</strong> and current flows from collector to emitter, through the output device. Below that it is <strong>off</strong>, like an open switch.</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-mcq" data-qid="5id7z">
+        <p class="q-prompt"><span class="q-num">3.</span>This frost alarm lights the LED when it gets cold. It gets colder. What happens to the thermistor?</p>
+        <figure class="figure">
+          <svg class="circuit" viewBox="0 0 345 255" role="img" aria-label="A battery with a variable resistor on top and a thermistor below it, making a potential divider. The point between them goes to the base of an npn transistor. A resistor and an LED connect the positive rail to the collector, and the emitter goes to the negative rail.">
+            <path class="wire" d="M30 105V25H160M220 25H270V35M270 95V105M30 165V245H270V165M110 25V45M110 105V165M110 225V245M110 135H230"/>
+            <use href="#sym-battery" x="0" y="115" width="60" height="40" transform="rotate(90 30 135)"/>
+            <use href="#sym-variable-resistor" x="80" y="55" width="60" height="40" transform="rotate(90 110 75)"/>
+            <use href="#sym-thermistor" x="80" y="175" width="60" height="40" transform="rotate(90 110 195)"/>
+            <use href="#sym-resistor" x="160" y="5" width="60" height="40"/>
+            <use href="#sym-led" x="240" y="45" width="60" height="40" transform="rotate(90 270 65)"/>
+            <use href="#sym-transistor-npn" x="230" y="105" width="60" height="60"/>
+            <circle class="dot" cx="110" cy="25" r="5"/>
+            <circle class="dot" cx="110" cy="135" r="5"/>
+            <circle class="dot" cx="110" cy="245" r="5"/>
+            <text class="label" x="134" y="72" style="font-size:16px"><tspan x="134">variable</tspan><tspan x="134" dy="18">resistor</tspan></text>
+            <text class="label" x="134" y="200" style="font-size:16px">thermistor</text>
+            <text class="label" x="292" y="58" style="font-size:16px">LED</text>
+          </svg>
+        </figure>
+        <div class="options">
+          <button type="button" class="option" data-correct>Its resistance increases, so the p.d. across it increases</button>
+          <button type="button" class="option" data-feedback="Its resistance does increase. In a potential divider, does a bigger resistance get a bigger or a smaller share of the supply p.d.?">Its resistance increases, so the p.d. across it decreases</button>
+          <button type="button" class="option" data-feedback="A thermistor's resistance falls when it gets hotter. What happens when it gets colder?">Its resistance decreases, so the p.d. across it increases</button>
+          <button type="button" class="option" data-feedback="A thermistor's resistance falls when it gets hotter, so it rises when it gets colder.">Its resistance decreases, so the p.d. across it decreases</button>
+        </div>
+        <div class="q-explain">In the cold the thermistor's resistance <strong>increases</strong>, so it takes a <strong>bigger share</strong> of the supply p.d. That p.d. is across the base and emitter of the transistor. When it reaches about 0.7 V the transistor switches on and the LED lights.</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-mcq" data-qid="58v8v">
+        <p class="q-prompt"><span class="q-num">4.</span>A street light must come on when it gets dark. An LDR and a variable resistor go in places P and Q. Where must the LDR go, and why?</p>
+        <figure class="figure">
+          <svg class="circuit" viewBox="0 0 345 255" role="img" aria-label="A battery with two empty places, P on top and Q below it, making a potential divider. The point between them goes to the base of an npn transistor. A lamp connects the positive rail to the collector, and the emitter goes to the negative rail.">
+            <path class="wire" d="M30 105V25H270V35M270 95V105M30 165V245H270V165M110 25V55M110 95V175M110 215V245M110 135H230"/>
+            <rect class="wire" x="96" y="55" width="28" height="40" stroke-dasharray="5 4"/>
+            <rect class="wire" x="96" y="175" width="28" height="40" stroke-dasharray="5 4"/>
+            <use href="#sym-battery" x="0" y="115" width="60" height="40" transform="rotate(90 30 135)"/>
+            <use href="#sym-lamp" x="240" y="45" width="60" height="40" transform="rotate(90 270 65)"/>
+            <use href="#sym-transistor-npn" x="230" y="105" width="60" height="60"/>
+            <circle class="dot" cx="110" cy="25" r="5"/>
+            <circle class="dot" cx="110" cy="135" r="5"/>
+            <circle class="dot" cx="110" cy="245" r="5"/>
+            <text class="label" x="138" y="82">P</text>
+            <text class="label" x="138" y="202">Q</text>
+            <text class="label" x="292" y="70" style="font-size:16px">lamp</text>
+          </svg>
+        </figure>
+        <div class="options">
+          <button type="button" class="option" data-feedback="An LDR's resistance rises in the dark. Also, the transistor is switched by a voltage, not by current from the LDR.">At P, because in the dark its resistance falls, so more current goes to the transistor</button>
+          <button type="button" class="option" data-feedback="It does take a bigger share in the dark, but at P that p.d. is across the top part. The base and emitter are across Q, the bottom part.">At P, because in the dark it takes a bigger share of the supply p.d.</button>
+          <button type="button" class="option" data-feedback="An LDR's resistance falls in bright light, so in the dark it rises.">At Q, because in the dark its resistance falls, so it takes a smaller share of the supply p.d.</button>
+          <button type="button" class="option" data-correct>At Q, because in the dark its resistance rises, so the p.d. across it rises and switches the transistor on</button>
+        </div>
+        <details class="hint"><summary>Hint</summary><p>Which of P and Q is connected across the base and the emitter of the transistor? That is the p.d. that has to rise in the dark.</p></details>
+        <div class="q-explain">The base–emitter voltage is the p.d. across <strong>Q</strong>. In the dark the LDR's resistance <strong>rises</strong>, so at Q it takes a bigger share of the supply p.d. When that reaches about 0.7 V the transistor switches on and the lamp lights.</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-mcq" data-qid="5ljwg">
+        <p class="q-prompt"><span class="q-num">5.</span>This night light turns its LED on when it gets dark. What is the variable resistor for?</p>
+        <figure class="figure">
+          <svg class="circuit" viewBox="0 0 345 255" role="img" aria-label="A battery with a variable resistor on top and an LDR below it, making a potential divider. The point between them goes to the base of an npn transistor. A resistor and an LED connect the positive rail to the collector, and the emitter goes to the negative rail.">
+            <path class="wire" d="M30 105V25H160M220 25H270V35M270 95V105M30 165V245H270V165M110 25V45M110 105V165M110 225V245M110 135H230"/>
+            <use href="#sym-battery" x="0" y="115" width="60" height="40" transform="rotate(90 30 135)"/>
+            <use href="#sym-variable-resistor" x="80" y="55" width="60" height="40" transform="rotate(90 110 75)"/>
+            <use href="#sym-ldr" x="80" y="175" width="60" height="40" transform="rotate(90 110 195)"/>
+            <use href="#sym-resistor" x="160" y="5" width="60" height="40"/>
+            <use href="#sym-led" x="240" y="45" width="60" height="40" transform="rotate(90 270 65)"/>
+            <use href="#sym-transistor-npn" x="230" y="105" width="60" height="60"/>
+            <circle class="dot" cx="110" cy="25" r="5"/>
+            <circle class="dot" cx="110" cy="135" r="5"/>
+            <circle class="dot" cx="110" cy="245" r="5"/>
+            <text class="label" x="134" y="72" style="font-size:16px"><tspan x="134">variable</tspan><tspan x="134" dy="18">resistor</tspan></text>
+            <text class="label" x="134" y="200" style="font-size:16px">LDR</text>
+            <text class="label" x="292" y="58" style="font-size:16px">LED</text>
+          </svg>
+        </figure>
+        <div class="options">
+          <button type="button" class="option" data-feedback="That's the job of the fixed resistor in series with the LED. The variable resistor is in the potential divider with the LDR.">To limit the current in the LED so it isn't damaged</button>
+          <button type="button" class="option" data-correct>To set how dark it must get before the LED comes on</button>
+          <button type="button" class="option" data-feedback="The LDR senses the light. The variable resistor shares the supply p.d. with it.">To sense how bright it is</button>
+          <button type="button" class="option" data-feedback="The variable resistor isn't in the LED's loop. It changes when the LED comes on, not how bright it is.">To make the LED brighter or dimmer</button>
+        </div>
+        <div class="q-explain">The variable resistor and the LDR share the supply p.d. Changing the variable resistor changes how high the LDR's resistance must rise before the p.d. across it reaches about 0.7 V. So it <strong>sets the light level</strong> at which the LED switches on.</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-match" data-qid="5wpwd">
+        <p class="q-prompt"><span class="q-num">6.</span>This alarm is inside a safe. When the door opens, light falls on the LDR and the LED comes on. Sort what happens as the light level increases.</p>
+        <figure class="figure">
+          <svg class="circuit" viewBox="0 0 380 255" role="img" aria-label="A battery with an LDR on top and a variable resistor below it, making a potential divider. The point between them goes to the gate of a MOSFET. A resistor and an LED connect the positive rail to the drain, and the source goes to the negative rail.">
+            <path class="wire" d="M30 105V25H160M220 25H270V35M270 95V105M30 165V245H270V165M110 25V45M110 105V165M110 225V245M110 135H240"/>
+            <use href="#sym-battery" x="0" y="115" width="60" height="40" transform="rotate(90 30 135)"/>
+            <use href="#sym-ldr" x="80" y="55" width="60" height="40" transform="rotate(90 110 75)"/>
+            <use href="#sym-variable-resistor" x="80" y="175" width="60" height="40" transform="rotate(90 110 195)"/>
+            <use href="#sym-resistor" x="160" y="5" width="60" height="40"/>
+            <use href="#sym-led" x="240" y="45" width="60" height="40" transform="rotate(90 270 65)"/>
+            <use href="#sym-mosfet" x="240" y="105" width="60" height="60"/>
+            <circle class="dot" cx="110" cy="25" r="5"/>
+            <circle class="dot" cx="110" cy="135" r="5"/>
+            <circle class="dot" cx="110" cy="245" r="5"/>
+            <text class="label" x="134" y="80" style="font-size:16px">LDR</text>
+            <text class="label" x="134" y="192" style="font-size:16px"><tspan x="134">variable</tspan><tspan x="134" dy="18">resistor</tspan></text>
+            <text class="label" x="292" y="58" style="font-size:16px">LED</text>
+            <text class="label" x="300" y="140" style="font-size:16px">MOSFET</text>
+          </svg>
+        </figure>
+        <div class="match is-sort">
+          <p class="match-hint">Drag each quantity into a group, or tap a quantity and then its group.</p>
+          <div class="match-items">
+            <button type="button" class="match-item is-text" data-key="up" data-label="Increases" data-feedback="The LDR takes a smaller share, so the variable resistor gets a bigger share of the same supply p.d.">p.d. across the variable resistor</button>
+            <button type="button" class="match-item is-text" data-key="down" data-label="Decreases" data-feedback="An LDR's resistance falls as the light level rises.">Resistance of the LDR</button>
+            <button type="button" class="match-item is-text" data-key="same" data-label="Stays the same" data-feedback="The battery hasn't changed. The light only changes how its p.d. is shared.">Supply p.d.</button>
+            <button type="button" class="match-item is-text" data-key="up" data-label="Increases" data-feedback="The MOSFET switches on, so current can flow through the LED.">Current in the LED</button>
+            <button type="button" class="match-item is-text" data-key="down" data-label="Decreases" data-feedback="A smaller resistance gets a smaller share of the supply p.d.">p.d. across the LDR</button>
+          </div>
+          <div class="match-targets">
+            <button type="button" class="match-target" data-key="up">Increases</button>
+            <button type="button" class="match-target" data-key="down">Decreases</button>
+            <button type="button" class="match-target" data-key="same">Stays the same</button>
+          </div>
+        </div>
+        <details class="hint"><summary>Hint</summary><p>Start with the LDR's resistance. Then think about how the supply p.d. is shared between the LDR and the variable resistor.</p></details>
+        <div class="q-explain">In the light the LDR's resistance <strong>decreases</strong>, so the p.d. across it <strong>decreases</strong> and the p.d. across the variable resistor <strong>increases</strong>. That p.d. is the voltage at the gate: when it is high enough the MOSFET switches on and the LED lights.</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-match" data-qid="5m4oc">
+        <p class="q-prompt"><span class="q-num">7.</span>Put the explanation of how this street light works in order. Two sentences are not needed.</p>
+        <figure class="figure">
+          <svg class="circuit" viewBox="0 0 345 255" role="img" aria-label="A battery with a variable resistor on top and an LDR below it, making a potential divider. The point between them goes to the base of an npn transistor. A lamp connects the positive rail to the collector, and the emitter goes to the negative rail.">
+            <path class="wire" d="M30 105V25H270V35M270 95V105M30 165V245H270V165M110 25V45M110 105V165M110 225V245M110 135H230"/>
+            <use href="#sym-battery" x="0" y="115" width="60" height="40" transform="rotate(90 30 135)"/>
+            <use href="#sym-variable-resistor" x="80" y="55" width="60" height="40" transform="rotate(90 110 75)"/>
+            <use href="#sym-ldr" x="80" y="175" width="60" height="40" transform="rotate(90 110 195)"/>
+            <use href="#sym-lamp" x="240" y="45" width="60" height="40" transform="rotate(90 270 65)"/>
+            <use href="#sym-transistor-npn" x="230" y="105" width="60" height="60"/>
+            <circle class="dot" cx="110" cy="25" r="5"/>
+            <circle class="dot" cx="110" cy="135" r="5"/>
+            <circle class="dot" cx="110" cy="245" r="5"/>
+            <text class="label" x="134" y="72" style="font-size:16px"><tspan x="134">variable</tspan><tspan x="134" dy="18">resistor</tspan></text>
+            <text class="label" x="134" y="200" style="font-size:16px">LDR</text>
+            <text class="label" x="292" y="70" style="font-size:16px">lamp</text>
+          </svg>
+        </figure>
+        <div class="match is-order">
+          <p class="match-hint">Drag each sentence onto its place, or tap a sentence and then its place.</p>
+          <div class="match-items">
+            <button type="button" class="match-item is-text" data-key="3" data-label="3">When the p.d. across the LDR reaches about 0.7 V, the transistor switches on.</button>
+            <button type="button" class="match-item is-text" data-key="no" data-label="Not needed" data-feedback="An LDR's resistance falls as the light gets brighter, so it rises in the dark.">It gets darker, so the resistance of the LDR decreases.</button>
+            <button type="button" class="match-item is-text" data-key="1" data-label="1">It gets darker, so the resistance of the LDR increases.</button>
+            <button type="button" class="match-item is-text" data-key="4" data-label="4">Current flows through the lamp and the transistor, so the lamp lights.</button>
+            <button type="button" class="match-item is-text" data-key="no" data-label="Not needed" data-feedback="The dark doesn't change the variable resistor. It stays where it was set, unless someone adjusts it.">The resistance of the variable resistor increases.</button>
+            <button type="button" class="match-item is-text" data-key="2" data-label="2">The LDR takes a bigger share of the supply p.d., so the p.d. across it increases.</button>
+          </div>
+          <div class="match-targets">
+            <button type="button" class="match-target" data-key="1">1</button>
+            <button type="button" class="match-target" data-key="2">2</button>
+            <button type="button" class="match-target" data-key="3">3</button>
+            <button type="button" class="match-target" data-key="4">4</button>
+            <button type="button" class="match-target" data-key="no">Not needed</button>
+          </div>
+        </div>
+        <div class="q-explain">An exam answer goes in this order: what changes at the input (the LDR's resistance), what that does to the p.d. across it, when the transistor switches on, and what the output does.</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-mcq" data-qid="5r7w5">
+        <p class="q-prompt"><span class="q-num">8.</span>This circuit switches on a greenhouse heater when it gets cold. The heater runs from the mains. Why is there a relay?</p>
+        <figure class="figure">
+          <svg class="circuit" viewBox="0 0 470 255" role="img" aria-label="A battery with a variable resistor on top and a thermistor below it, making a potential divider. The point between them goes to the base of an npn transistor. A relay coil connects the positive rail to the collector, and the emitter goes to the negative rail. The relay's switch is in a separate circuit with a heater and the mains supply.">
+            <path class="wire" d="M30 105V25H270V45M30 165V245H270V185M110 25V45M110 105V165M110 225V245M110 155H230M350 45H450V75M450 135V215H430M370 215H350V125"/>
+            <use href="#sym-battery" x="0" y="115" width="60" height="40" transform="rotate(90 30 135)"/>
+            <use href="#sym-variable-resistor" x="80" y="55" width="60" height="40" transform="rotate(90 110 75)"/>
+            <use href="#sym-thermistor" x="80" y="175" width="60" height="40" transform="rotate(90 110 195)"/>
+            <use href="#sym-transistor-npn" x="230" y="125" width="60" height="60"/>
+            <use href="#sym-relay-open" x="270" y="25" width="80" height="120" transform="rotate(90 310 85)"/>
+            <use href="#sym-heater" x="420" y="85" width="60" height="40" transform="rotate(90 450 105)"/>
+            <use href="#sym-ac-supply" x="370" y="195" width="60" height="40"/>
+            <circle class="dot" cx="110" cy="25" r="5"/>
+            <circle class="dot" cx="110" cy="155" r="5"/>
+            <circle class="dot" cx="110" cy="245" r="5"/>
+            <text class="label" x="134" y="72" style="font-size:16px"><tspan x="134">variable</tspan><tspan x="134" dy="18">resistor</tspan></text>
+            <text class="label" x="134" y="210" style="font-size:16px">thermistor</text>
+            <text class="label" x="316" y="76" text-anchor="middle" style="font-size:16px">relay</text>
+            <text class="label" x="432" y="110" text-anchor="end" style="font-size:16px">heater</text>
+            <text class="label" x="400" y="248" text-anchor="middle" style="font-size:16px">mains</text>
+          </svg>
+        </figure>
+        <div class="options">
+          <button type="button" class="option" data-feedback="The thermistor senses the temperature. The relay is in the transistor's output loop.">The relay senses how cold it is</button>
+          <button type="button" class="option" data-feedback="The p.d. at the base is set by the thermistor and the variable resistor. The relay is switched on by the transistor.">The relay makes the base–emitter voltage reach 0.7 V</button>
+          <button type="button" class="option" data-feedback="That's what a diode does. The relay is a switch.">The relay lets current flow through the heater in one direction only</button>
+          <button type="button" class="option" data-correct>The small current through the transistor works the relay, and the relay's switch turns on the heater's much bigger current from the mains</button>
+        </div>
+        <div class="q-explain">A transistor can only switch a small current. When it switches on, current in the relay's <strong>coil</strong> closes the relay's <strong>switch</strong>, which completes the separate mains circuit with the heater. The big heater current never goes through the transistor.</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-mcq q-challenge" data-qid="5zil3">
+        <p class="q-prompt"><span class="q-tag">Challenge</span><span class="q-num">9.</span>This fan switches on when a room gets hot. The owner wants it to switch on only when the room is hotter than now. What should be done?</p>
+        <figure class="figure">
+          <svg class="circuit" viewBox="0 0 380 255" role="img" aria-label="A battery with a thermistor on top and a variable resistor below it, making a potential divider. The point between them goes to the gate of a MOSFET. A motor connects the positive rail to the drain, and the source goes to the negative rail.">
+            <path class="wire" d="M30 105V25H270V35M270 95V105M30 165V245H270V165M110 25V45M110 105V165M110 225V245M110 135H240"/>
+            <use href="#sym-battery" x="0" y="115" width="60" height="40" transform="rotate(90 30 135)"/>
+            <use href="#sym-thermistor" x="80" y="55" width="60" height="40" transform="rotate(90 110 75)"/>
+            <use href="#sym-variable-resistor" x="80" y="175" width="60" height="40" transform="rotate(90 110 195)"/>
+            <use href="#sym-ring" x="240" y="45" width="60" height="40" transform="rotate(90 270 65)"/>
+            <text class="label" x="270" y="71" text-anchor="middle" style="font-size:16px">M</text>
+            <use href="#sym-mosfet" x="240" y="105" width="60" height="60"/>
+            <circle class="dot" cx="110" cy="25" r="5"/>
+            <circle class="dot" cx="110" cy="135" r="5"/>
+            <circle class="dot" cx="110" cy="245" r="5"/>
+            <text class="label" x="134" y="80" style="font-size:16px">thermistor</text>
+            <text class="label" x="134" y="192" style="font-size:16px"><tspan x="134">variable</tspan><tspan x="134" dy="18">resistor</tspan></text>
+            <text class="label" x="292" y="70" style="font-size:16px">fan motor</text>
+            <text class="label" x="300" y="140" style="font-size:16px">MOSFET</text>
+          </svg>
+        </figure>
+        <div class="options">
+          <button type="button" class="option" data-feedback="A bigger variable resistor gets a bigger share of the supply p.d., so the gate voltage would be high enough sooner, at a lower temperature.">Increase the resistance of the variable resistor</button>
+          <button type="button" class="option" data-correct>Decrease the resistance of the variable resistor</button>
+          <button type="button" class="option" data-feedback="Then the gate voltage would rise as the room got colder: the fan would come on in the cold.">Swap the thermistor and the variable resistor</button>
+          <button type="button" class="option" data-feedback="That would only make the fan turn more slowly once it is on. When it switches on is set by the potential divider.">Put a resistor in series with the motor</button>
+        </div>
+        <details class="hint"><summary>Hint</summary><p>As the room heats up, the thermistor's resistance falls and the p.d. across the variable resistor rises. How could you make that p.d. reach the switching value later?</p></details>
+        <div class="q-explain">The gate voltage is the p.d. across the variable resistor. With a <strong>smaller</strong> variable resistor, its share of the supply p.d. is smaller, so the thermistor's resistance has to fall further, and the room get <strong>hotter</strong>, before the MOSFET switches on.</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">Free for teachers to use. No logins, no tracking.</div>
+  </footer>
+</body>
+</html>

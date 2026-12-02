@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>P = IV, I²R and V²/R · N5 · Sloss Physics</title>
+  <meta name="description" content="National 5 Physics starter (Electricity · Electrical power): choosing between P = IV, P = I²R and P = V²/R, calculations with each including rearranging and square roots, and how the p.d. and resistance change the power developed in a resistor.">
+  <link rel="stylesheet" href="../../assets/css/main.css">
+  <link rel="stylesheet" href="../../assets/css/starter.css">
+  <script src="../../assets/js/circuit-symbols.js" defer></script>
+  <script src="../../assets/js/starter.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../../index.html"><svg viewBox="0 0 34 22" aria-hidden="true"><path d="M2 11Q9.5-3 17 11T32 11" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Sloss<span>Physics</span></a>
+      <nav class="level-nav" aria-label="Levels">
+        <ul>
+          <li><a data-level="bge" href="../../bge/index.html">BGE</a></li>
+          <li><a data-level="n4" href="../../n4/index.html">N4</a></li>
+          <li><a data-level="n5" href="../index.html" aria-current="true">N5</a></li>
+          <li><a data-level="higher" href="../../higher/index.html">Higher</a></li>
+          <li><a data-level="ah" href="../../ah/index.html">AH</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap starter" data-level="n5">
+    <ol class="crumbs">
+      <li><a href="../../index.html">All levels</a></li>
+      <li><a href="../index.html">National 5 Physics</a></li>
+      <li><a href="index.html">Starters</a></li>
+      <li>Electricity</li>
+    </ol>
+
+    <p class="spec-ref">N5 · Electricity · Electrical power</p>
+    <h1>P = IV, I²R and V²/R</h1>
+    <div class="lisc">
+      <p><strong>LI:</strong> I am learning to use P = IV, P = I²R and P = V²/R to find a power, a current or a p.d.</p>
+      <p><strong>SC:</strong> I can choose the relationship from what I am given · I can rearrange the relationships, using a square root where needed · I can say how the p.d. and resistance change the power in a resistor.</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="timer" data-timer>
+        <select aria-label="Timer length">
+          <option value="5">5 min</option>
+          <option value="8" selected>8 min</option>
+          <option value="10">10 min</option>
+        </select>
+        <output class="timer-display">8:00</output>
+        <button type="button" class="tool" data-timer-toggle>Start</button>
+      </div>
+      <button type="button" class="tool" data-reset>Reset</button>
+    </div>
+
+      <div class="q q-match" data-qid="57swh">
+        <p class="q-prompt"><span class="q-num">1.</span>You need to find a power. Match what you are given to the relationship to use.</p>
+        <div class="match">
+          <p class="match-hint">Drag each pair of quantities onto its relationship, or tap a pair and then its relationship.</p>
+          <div class="match-items">
+            <button type="button" class="match-item is-text" data-key="i2r" data-label="P = I²R" data-feedback="Look for the relationship with I and R in it, and no V.">The current and the resistance</button>
+            <button type="button" class="match-item is-text" data-key="et" data-label="P = E/t" data-feedback="Power is the energy transferred each second. Which relationship has E and t in it?">The energy and the time</button>
+            <button type="button" class="match-item is-text" data-key="iv" data-label="P = IV" data-feedback="Look for the relationship with I and V in it, and no R.">The current and the p.d.</button>
+            <button type="button" class="match-item is-text" data-key="v2r" data-label="P = V²/R" data-feedback="Look for the relationship with V and R in it, and no I.">The p.d. and the resistance</button>
+          </div>
+          <div class="match-targets">
+            <button type="button" class="match-target" data-key="iv">P = IV</button>
+            <button type="button" class="match-target" data-key="v2r">P = V²/R</button>
+            <button type="button" class="match-target" data-key="et">P = E/t</button>
+            <button type="button" class="match-target" data-key="i2r">P = I²R</button>
+          </div>
+        </div>
+        <div class="q-explain">Pick the relationship that has the two quantities you know and P in it: <strong>I and V</strong>, P = IV; <strong>I and R</strong>, P = I²R; <strong>V and R</strong>, P = V²/R; <strong>E and t</strong>, P = E/t.</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-input" data-qid="52u3i" data-answer="54" data-v-answer="12 * I"
+        data-vary="what, lo, hi = car headlamp, 3.5, 5.0 | car horn, 3.0, 6.0 | car fan motor, 5.0, 10; I = lo..hi by 0.5; keep nice(12 * I, 2)">
+        <p class="q-prompt"><span class="q-num">2.</span>A <span data-v="what">car headlamp</span> is connected to a 12 V car battery. The current in it is <span data-v="I">4.5</span> A. Calculate its power.</p>
+        <div class="answer-row">
+          <label class="answer-label" for="pq-lamp">P =</label>
+          <input class="answer" id="pq-lamp" type="text" inputmode="decimal" autocomplete="off">
+          <span class="answer-unit">W</span>
+          <button type="button" class="tool q-check">Check</button>
+        </div>
+        <p class="mistake" data-value="2.67" data-v-value="12 / I">You've divided the p.d. by the current. P = IV: multiply them.</p>
+        <p class="mistake" data-value="0.375" data-v-value="I / 12">You've divided the current by the p.d. P = IV: multiply them.</p>
+        <p class="mistake" data-value="16.5" data-v-value="12 + I">You've added. P = IV: multiply the current by the p.d.</p>
+        <details class="hint"><summary>Hint</summary><p>You know the current and the p.d. Which power relationship has I and V in it?</p><details class="hint"><summary>Another hint</summary><p>P = IV. The current is <span data-v="I">4.5</span> A and the p.d. is 12 V.</p><details class="hint"><summary>Another hint</summary><p>P is already on its own, so put the numbers in and multiply.</p></details></details></details>
+        <div class="q-explain">
+          <ul class="working">
+            <li>P = IV</li>
+            <li>P = <span data-v="I">4.5</span> × 12</li>
+            <li>P = <span data-v="12 * I">54</span> W</li>
+          </ul>
+        </div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-input" data-qid="5j5tw" data-answer="48" data-v-answer="I * I * R"
+        data-vary="I = 2.5..5.0 by 0.5; R = 2.0..5.0 by 0.5; keep nice(I * I * R, 2) && I != 2 && R != 2 && I != R && I * R >= 9 && I * R <= 14">
+        <p class="q-prompt"><span class="q-num">3.</span>The current in the heating element of a car seat is <span data-v="I">4.0</span> A. The resistance of the element is <span data-v="R">3.0</span> Ω. Calculate the power of the element.</p>
+        <div class="answer-row">
+          <label class="answer-label" for="pq-seat">P =</label>
+          <input class="answer" id="pq-seat" type="text" inputmode="decimal" autocomplete="off">
+          <span class="answer-unit">W</span>
+          <button type="button" class="tool q-check">Check</button>
+        </div>
+        <p class="mistake" data-value="12" data-v-value="I * R">That's I × R. Have you forgotten to square the current?</p>
+        <p class="mistake" data-value="24" data-v-value="2 * I * R">You've multiplied the current by 2. Squaring means multiplying the current by itself.</p>
+        <p class="mistake" data-value="144" data-v-value="I * I * R * R">You've squared the resistance as well. In P = I²R only the current is squared.</p>
+        <p class="mistake" data-value="36" data-v-value="I * R * R">You've squared the resistance instead of the current. In P = I²R the current is squared.</p>
+        <details class="hint"><summary>Hint</summary><p>You know the current and the resistance. Which power relationship has I and R in it?</p><details class="hint"><summary>Another hint</summary><p>P = I²R. Square the current first: <span data-v="I">4.0</span>².</p><details class="hint"><summary>Another hint</summary><p>Then multiply by the resistance, <span data-v="R">3.0</span> Ω.</p></details></details></details>
+        <div class="q-explain">
+          <ul class="working">
+            <li>P = I²R</li>
+            <li>P = <span data-v="I">4.0</span>² × <span data-v="R">3.0</span></li>
+            <li>P = <span data-v="I * I * R|g">48</span> W</li>
+          </ul>
+        </div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-input" data-qid="5jeqj" data-answer="36" data-v-answer="144 / R"
+        data-vary="what = heated blanket | heated cushion | foot warmer; R = 2.5..8.0 by 0.5; keep nice(144 / R, 2) && R != 6">
+        <p class="q-prompt"><span class="q-num">4.</span>A camping <span data-v="what">heated blanket</span> runs from a 12 V battery. The resistance of its heating element is <span data-v="R">4.0</span> Ω. Calculate the power of the element.</p>
+        <div class="answer-row">
+          <label class="answer-label" for="pq-blanket">P =</label>
+          <input class="answer" id="pq-blanket" type="text" inputmode="decimal" autocomplete="off">
+          <span class="answer-unit">W</span>
+          <button type="button" class="tool q-check">Check</button>
+        </div>
+        <p class="mistake" data-value="3" data-v-value="12 / R">That's V ÷ R, which is the current. Have you forgotten to square the p.d.?</p>
+        <p class="mistake" data-value="6" data-v-value="24 / R">You've multiplied the p.d. by 2. Squaring means multiplying the p.d. by itself.</p>
+        <p class="mistake" data-value="576" data-v-value="144 * R">You've multiplied by the resistance. In P = V²/R you divide by it.</p>
+        <p class="mistake" data-value="9" data-v-value="144 / (R * R)">You've squared the resistance as well. In P = V²/R only the p.d. is squared.</p>
+        <details class="hint"><summary>Hint</summary><p>You know the p.d. and the resistance. Which power relationship has V and R in it?</p><details class="hint"><summary>Another hint</summary><p>P = V²/R. Square the p.d. first: 12² = 144.</p><details class="hint"><summary>Another hint</summary><p>Then divide by the resistance, <span data-v="R">4.0</span> Ω.</p></details></details></details>
+        <div class="q-explain">
+          <ul class="working">
+            <li>P = <span class="frac"><span>V²</span><span>R</span></span></li>
+            <li>P = <span class="frac"><span>12²</span><span><span data-v="R">4.0</span></span></span></li>
+            <li>P = <span data-v="144 / R|g">36</span> W</li>
+          </ul>
+        </div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-mcq" data-qid="5x6xl">
+        <p class="q-prompt"><span class="q-num">5.</span>The p.d. across a resistor is doubled. The resistance stays the same. What happens to the power developed in the resistor?</p>
+        <div class="options">
+          <button type="button" class="option" data-feedback="A bigger p.d. pushes a bigger current through the resistor, so more energy is transferred each second.">It halves</button>
+          <button type="button" class="option" data-feedback="The resistance is the same, but the p.d. has changed. Look at P = V²/R.">It stays the same</button>
+          <button type="button" class="option" data-feedback="The current doubles as well as the p.d. Look at P = V²/R: what is 2²?">It doubles</button>
+          <button type="button" class="option" data-correct>It goes up four times</button>
+        </div>
+        <div class="q-explain">P = V²/R. Doubling V makes V² four times bigger (2² = 4), so the power goes up <strong>four times</strong>. You can also see it from P = IV: the current and the p.d. both double.</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-match" data-qid="5awq7">
+        <p class="q-prompt"><span class="q-num">6.</span>Sort each change by what it does to the power developed in the resistor.</p>
+        <div class="match is-sort">
+          <p class="match-hint">Drag each change into a group, or tap a change and then its group.</p>
+          <div class="match-items">
+            <button type="button" class="match-item is-text" data-key="down" data-label="Power decreases" data-feedback="With the same p.d., use P = V²/R. A bigger number on the bottom makes the power smaller.">A resistor with a bigger resistance, with the same p.d. across it</button>
+            <button type="button" class="match-item is-text" data-key="up" data-label="Power increases" data-feedback="A bigger p.d. gives a bigger current too, so P = IV gets bigger.">A bigger p.d. across the same resistor</button>
+            <button type="button" class="match-item is-text" data-key="up" data-label="Power increases" data-feedback="With the same current, use P = I²R. A bigger R gives a bigger power.">A resistor with a bigger resistance, with the same current in it</button>
+            <button type="button" class="match-item is-text" data-key="down" data-label="Power decreases" data-feedback="P = I²R. With the same resistance, a smaller current means less power.">A smaller current in the same resistor</button>
+            <button type="button" class="match-item is-text" data-key="up" data-label="Power increases" data-feedback="With the same p.d., use P = V²/R. A smaller number on the bottom makes the power bigger.">A resistor with a smaller resistance, with the same p.d. across it</button>
+          </div>
+          <div class="match-targets">
+            <button type="button" class="match-target" data-key="up">Power increases</button>
+            <button type="button" class="match-target" data-key="down">Power decreases</button>
+          </div>
+        </div>
+        <details class="hint"><summary>Hint</summary><p>With the same p.d., use P = V²/R. With the same current, use P = I²R.</p></details>
+        <div class="q-explain">With the <strong>same p.d.</strong>, P = V²/R: a bigger resistance gives <strong>less</strong> power. With the <strong>same current</strong>, P = I²R: a bigger resistance gives <strong>more</strong> power. A bigger p.d. or current in the same resistor always gives more power.</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-input" data-qid="5w5w0" data-answer="10" data-v-answer="I"
+        data-vary="what, lo, hi = kettle, 8.0, 13 | heater, 6.0, 11 | toaster, 3.5, 6.0 | hairdryer, 5.0, 9.0; I = lo..hi by 0.5; R = 15..60; keep nice(I * I * R / 1000, 2) && nice(I, 2) && I * R >= 200 && I * R <= 250">
+        <p class="q-prompt"><span class="q-num">7.</span>The heating element in a <span data-v="what">kettle</span> has a power of <span data-v="I * I * R / 1000|2sf">2.3</span> kW and a resistance of <span data-v="R">23</span> Ω. Calculate the current in the element.</p>
+        <div class="answer-row">
+          <label class="answer-label" for="pq-root">I =</label>
+          <input class="answer" id="pq-root" type="text" inputmode="decimal" autocomplete="off">
+          <span class="answer-unit">A</span>
+          <button type="button" class="tool q-check">Check</button>
+        </div>
+        <p class="mistake" data-value="100" data-v-value="I * I">That's I². Take the square root to find I.</p>
+        <p class="mistake" data-value="0.316" data-v-value="I / sqrt(1000)">Have you changed kW into W? Kilo means × 10³.</p>
+        <p class="mistake" data-value="0.1" data-v-value="I * I / 1000">Have you changed kW into W? Then take the square root at the end.</p>
+        <p class="mistake" data-value="52900" data-v-value="I * I * R * R">You've multiplied the power by the resistance. Rearrange P = I²R: divide by R to get I² on its own.</p>
+        <p class="mistake" data-value="230" data-v-value="I * R">You've multiplied the power by the resistance before taking the square root. Divide by R to get I² on its own.</p>
+        <details class="hint"><summary>Hint</summary><p>You know the power and the resistance. Which power relationship has I and R in it?</p><details class="hint"><summary>Another hint</summary><p>P = I²R. Kilo means × 10³, so <span data-v="I * I * R / 1000|2sf">2.3</span> × 10³ = I² × <span data-v="R">23</span>.</p><details class="hint"><summary>Another hint</summary><p>Divide both sides by <span data-v="R">23</span> to find I², then take the square root.</p></details></details></details>
+        <div class="q-explain">
+          <ul class="working">
+            <li>P = I²R</li>
+            <li><span data-v="I * I * R / 1000|2sf">2.3</span> × 10³ = I² × <span data-v="R">23</span></li>
+            <li>I² = <span data-v="I * I|g">100</span>, so I = <span data-v="I|2sf">10</span> A</li>
+          </ul>
+        </div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-mcq" data-qid="5eazw">
+        <p class="q-prompt"><span class="q-num">8.</span>A 2.0 Ω resistor and a 6.0 Ω resistor are connected in series to a 12 V supply. Which resistor develops the bigger power?</p>
+        <figure class="figure">
+          <svg class="circuit" viewBox="0 0 340 195" role="img" aria-label="A 2.0 ohm resistor and a 6.0 ohm resistor in series with a 12 volt supply.">
+            <path class="wire" d="M30 50H60M120 50H200M260 50H310V150H200M140 150H30V50"/>
+            <use href="#sym-resistor" x="60" y="30" width="60" height="40"/>
+            <use href="#sym-resistor" x="200" y="30" width="60" height="40"/>
+            <use href="#sym-battery" x="140" y="130" width="60" height="40"/>
+            <text class="label" x="90" y="20" text-anchor="middle" style="font-size:16px">2.0 Ω</text>
+            <text class="label" x="230" y="20" text-anchor="middle" style="font-size:16px">6.0 Ω</text>
+            <text class="label" x="170" y="190" text-anchor="middle" style="font-size:16px">12 V</text>
+          </svg>
+        </figure>
+        <div class="options">
+          <button type="button" class="option" data-feedback="In series the current is the same in both resistors. The smaller resistor doesn't get more current.">The 2.0 Ω resistor, because it lets more current through</button>
+          <button type="button" class="option" data-correct>The 6.0 Ω resistor</button>
+          <button type="button" class="option" data-feedback="The current is the same, but P = I²R. With the same current, a bigger resistance gives a bigger power.">Both the same, because the current in them is the same</button>
+          <button type="button" class="option" data-feedback="You don't need the number. The current is the same in both, so compare them with P = I²R.">You can't tell without knowing the current</button>
+        </div>
+        <div class="q-explain">In series the current is the same in both: I = 12 ÷ 8.0 = 1.5 A. P = I²R gives 4.5 W in the 2.0 Ω resistor and <strong>13.5 W in the 6.0 Ω resistor</strong>. In series, the bigger resistor develops the bigger power.</div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="q q-input q-challenge" data-qid="5tuw7" data-answer="2">
+        <p class="q-prompt"><span class="q-tag">Challenge</span><span class="q-num">9.</span>A 4.0 Ω resistor and an 8.0 Ω resistor are connected in series to a 6.0 V supply. Calculate the power developed in the 8.0 Ω resistor.</p>
+        <figure class="figure">
+          <svg class="circuit" viewBox="0 0 340 195" role="img" aria-label="A 4.0 ohm resistor and an 8.0 ohm resistor in series with a 6.0 volt supply.">
+            <path class="wire" d="M30 50H60M120 50H200M260 50H310V150H200M140 150H30V50"/>
+            <use href="#sym-resistor" x="60" y="30" width="60" height="40"/>
+            <use href="#sym-resistor" x="200" y="30" width="60" height="40"/>
+            <use href="#sym-battery" x="140" y="130" width="60" height="40"/>
+            <text class="label" x="90" y="20" text-anchor="middle" style="font-size:16px">4.0 Ω</text>
+            <text class="label" x="230" y="20" text-anchor="middle" style="font-size:16px">8.0 Ω</text>
+            <text class="label" x="170" y="190" text-anchor="middle" style="font-size:16px">6.0 V</text>
+          </svg>
+        </figure>
+        <div class="answer-row">
+          <label class="answer-label" for="pq-series">P =</label>
+          <input class="answer" id="pq-series" type="text" inputmode="decimal" autocomplete="off">
+          <span class="answer-unit">W</span>
+          <button type="button" class="tool q-check">Check</button>
+        </div>
+        <p class="mistake" data-value="4.5">The 6.0 V is shared between the two resistors. Only part of it is across the 8.0 Ω resistor.</p>
+        <p class="mistake" data-value="0.75">You've found the current using only the 8.0 Ω resistor. The current depends on the total resistance.</p>
+        <p class="mistake" data-value="0.5">That's the current, in amperes. Now use it to find the power in the 8.0 Ω resistor.</p>
+        <p class="mistake" data-value="4">That's I × R, the p.d. across the 8.0 Ω resistor. In P = I²R the current is squared.</p>
+        <p class="mistake" data-value="1">That's the power in the 4.0 Ω resistor. The question asks about the 8.0 Ω resistor.</p>
+        <p class="mistake" data-value="3">That's the power of the whole circuit. The question asks about the 8.0 Ω resistor only.</p>
+        <details class="hint"><summary>Hint</summary><p>Find the total resistance first, then the current in the circuit.</p><details class="hint"><summary>Another hint</summary><p>R<sub>T</sub> = 4.0 + 8.0 = 12 Ω. V = IR, so 6.0 = I × 12.</p><details class="hint"><summary>Another hint</summary><p>The current is the same in both resistors. Use P = I²R with the 8.0 Ω resistor.</p></details></details></details>
+        <div class="q-explain">
+          <ul class="working">
+            <li>R<sub>T</sub> = R<sub>1</sub> + R<sub>2</sub> = 4.0 + 8.0 = 12 Ω</li>
+            <li>V = IR, so 6.0 = I × 12 and I = 0.50 A</li>
+            <li>P = I²R</li>
+            <li>P = 0.50² × 8.0</li>
+            <li>P = 2.0 W</li>
+          </ul>
+          <p>The 4.0 Ω resistor develops only 1.0 W: in series, the bigger resistor develops the bigger power.</p>
+        </div>
+        <div class="q-feedback" aria-live="polite"></div>
+      </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">Free for teachers to use. No logins, no tracking.</div>
+  </footer>
+</body>
+</html>

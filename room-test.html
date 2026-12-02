@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Room test · Sloss Physics</title>
+  <meta name="description" content="A test of live rooms: pupils join with a made-up name and their answers appear on the teacher's screen.">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/starter.css">
+  <link rel="stylesheet" href="assets/css/room-test.css">
+  <script src="assets/js/qr.js" defer></script>
+  <script src="assets/js/share-link.js" defer></script>
+  <script src="assets/js/room-test.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html"><svg viewBox="0 0 34 22" aria-hidden="true"><path d="M2 11Q9.5-3 17 11T32 11" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Sloss<span>Physics</span></a>
+      <nav class="level-nav" aria-label="Levels">
+        <ul>
+          <li><a data-level="bge" href="bge/index.html">BGE</a></li>
+          <li><a data-level="n4" href="n4/index.html">N4</a></li>
+          <li><a data-level="n5" href="n5/index.html">N5</a></li>
+          <li><a data-level="higher" href="higher/index.html">Higher</a></li>
+          <li><a data-level="ah" href="ah/index.html">AH</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- The live rooms proof test (see docs/rooms.md). Works only on the Google copy, where
+       Rooms.gs answers the page. Pupils open …/exec?page=room-test&room=CODE. -->
+  <main class="wrap room-test" data-room-test>
+    <ol class="crumbs">
+      <li><a href="index.html">All levels</a></li>
+      <li>Room test</li>
+    </ol>
+
+    <h1>Room test</h1>
+    <p class="rt-msg" data-rt-msg role="alert" hidden></p>
+
+    <!-- On slossphysics.com: rooms need the Google copy -->
+    <section data-rt-view="off" hidden>
+      <p class="rt-lead">Rooms only work on the Google copy of the site.
+        <a data-rt-google href="#">Open the room test there</a>.</p>
+    </section>
+
+    <section data-rt-view="wait" hidden>
+      <p class="rt-lead" data-rt-wait>Joining…</p>
+    </section>
+
+    <!-- Choose: open a room on the teacher's computer, or join one -->
+    <section data-rt-view="start" hidden>
+      <p class="rt-lead">A test of live rooms. The teacher's computer opens a room; pupils join with
+        a made-up name, answer two questions, and their answers appear on the teacher's screen.
+        No logins. The room is deleted within 6 hours.</p>
+      <div class="rt-start">
+        <div class="rt-card">
+          <h2>Teacher</h2>
+          <button type="button" class="tool rt-big" data-rt-open>Open a room</button>
+          <button type="button" class="tool" data-rt-back hidden></button>
+        </div>
+        <form class="rt-card" data-rt-join-form>
+          <h2>Pupil</h2>
+          <label for="rt-code">Room code</label>
+          <div class="rt-row">
+            <input id="rt-code" class="rt-code-input" type="text" inputmode="text" autocomplete="off"
+              autocapitalize="characters" spellcheck="false" maxlength="4" data-rt-code-input>
+            <button type="submit" class="tool">Join</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- The teacher's screen -->
+    <section data-rt-view="teacher" hidden>
+      <div class="rt-host">
+        <div class="rt-card rt-join">
+          <p class="rt-small">Scan to join, or open the room test and type</p>
+          <p class="rt-code" data-rt-code></p>
+          <div class="rt-qr" data-rt-qr></div>
+          <div class="rt-row">
+            <input type="text" readonly aria-label="Link to join" data-rt-link>
+            <button type="button" class="tool" data-rt-copy>Copy link</button>
+          </div>
+        </div>
+        <div class="rt-card rt-results">
+          <div class="rt-head">
+            <h2 data-rt-count>Nobody has joined yet</h2>
+            <button type="button" class="tool" data-rt-close>Close room</button>
+          </div>
+          <div class="rt-table-wrap">
+            <table class="rt-table">
+              <thead><tr><th>Name</th><th>Q1</th><th>Q2</th><th>Last seen</th></tr></thead>
+              <tbody data-rt-rows></tbody>
+            </table>
+          </div>
+          <p class="rt-small" data-rt-status aria-live="polite"></p>
+        </div>
+      </div>
+      <details class="rt-card rt-burst">
+        <summary>Test with made-up pupils</summary>
+        <p>Sends made-up pupils to the room all at once, each joining and answering Q1, to see how
+          Google copes with a whole class answering at the same moment. They show as "(test)".</p>
+        <div class="rt-row">
+          <select aria-label="How many" data-rt-burst-n>
+            <option>10</option>
+            <option selected>30</option>
+            <option>60</option>
+          </select>
+          <button type="button" class="tool" data-rt-burst>Send them</button>
+        </div>
+        <p class="rt-small" data-rt-burst-out aria-live="polite"></p>
+      </details>
+    </section>
+
+    <!-- A pupil's screen -->
+    <section data-rt-view="pupil" hidden>
+      <p class="rt-you">You are <strong data-rt-name></strong> <span class="rt-small">in room <span data-rt-room></span></span></p>
+      <div class="rt-card rt-q" data-rt-q="0">
+        <h2>1. What is 6 × 7?</h2>
+        <div class="rt-row">
+          <input type="text" inputmode="decimal" autocomplete="off" aria-label="Answer to question 1" data-rt-answer>
+          <button type="button" class="tool" data-rt-send>Send</button>
+        </div>
+        <p class="rt-small" data-rt-sent aria-live="polite"></p>
+      </div>
+      <div class="rt-card rt-q" data-rt-q="1">
+        <h2>2. Which of these is a unit of speed?</h2>
+        <div class="rt-options" role="group" aria-label="Answers to question 2">
+          <button type="button" class="tool" data-rt-option>kg</button>
+          <button type="button" class="tool" data-rt-option>m/s</button>
+          <button type="button" class="tool" data-rt-option>N</button>
+          <button type="button" class="tool" data-rt-option>J</button>
+        </div>
+        <p class="rt-small" data-rt-sent aria-live="polite"></p>
+      </div>
+      <p class="rt-small" data-rt-device></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">Free for teachers to use. No logins, no tracking.</div>
+  </footer>
+</body>
+</html>

@@ -80,5 +80,5 @@
     if (dialog.showModal) dialog.showModal(); else dialog.setAttribute('open', '');
   }
 
-  window.SlossShare = { open, link, starterHref, pageHref, target };
+  window.SlossShare = { open, link, starterHref, pageHref, target, google: GOOGLE };
 })();

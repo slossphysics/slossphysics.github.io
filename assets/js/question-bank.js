@@ -79,7 +79,9 @@
   function pickQuestions(n) {
     const chosen = allPages.filter((t) => topics.has(t.key));
     if (!chosen.length) return [];
-    const usable = (t) => t.page.questions.filter((q) => !q.pageOnly);
+    // Not page-only questions, and not revision extras from another unit (a half-life question at
+    // the end of a speed starter): ticking a topic gives that topic's questions only
+    const usable = (t) => t.page.questions.filter((q) => !q.pageOnly && !q.otherUnit);
     const challenges = shuffle(chosen.flatMap((t) => usable(t).filter((q) => q.challenge).map((q) => ({ q, t }))));
     const pools = chosen.map((t) => ({ t, qs: shuffle(usable(t).filter((q) => !q.challenge)) }));
     const total = pools.reduce((s, p) => s + p.qs.length, 0);
@@ -133,7 +135,7 @@
         '<summary class="unit-summary"><span class="unit-head"><h2>' + esc(unit) + '</h2></span>' +
         '<span class="unit-count">' + plural(list.length, 'topic', 'topics') + (n ? ', ' + n + ' ticked' : '') + '</span></summary>' +
         '<ul class="qb-topics">' + list.map((t) => {
-          const qs = t.page.questions.filter((q) => !q.pageOnly).length;
+          const qs = t.page.questions.filter((q) => !q.pageOnly && !q.otherUnit).length;
           return '<li><label class="qb-topic"><input type="checkbox" value="' + esc(t.key) + '"' + (topics.has(t.key) ? ' checked' : '') + '>' +
             '<span class="qb-topic-name">' + esc(t.page.title) + '</span>' +
             '<span class="qb-meta">' + esc(t.page.spec) + ' · ' + plural(qs, 'question', 'questions') + '</span></label></li>';

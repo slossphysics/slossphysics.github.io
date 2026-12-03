@@ -50,6 +50,7 @@
   --n5-bright: #8fb0ff;
   --higher-bright: #fbbf24;
   --ah-bright: #f68cc4;
+  --starters-bright: #a3e635;   /* the Starters tab, which is no one level */
 }
 
 @media (prefers-color-scheme: dark) {
@@ -172,10 +173,13 @@ a { color: var(--accent); }
   color: #1d1442;
 }
 .level-nav a:active { transform: translate(3px, 3px); box-shadow: none; }
+/* The Starters tab (the question bank, every level), set apart from the levels */
+.level-nav .nav-starters { --level-bright: var(--starters-bright); margin-left: 8px; }
 @media (max-width: 640px) {
   .level-nav { flex: 1 1 100%; }
   .level-nav a { min-width: 0; padding: 6px 4px; }
   .level-nav li { flex: 1; }
+  .level-nav .nav-starters { flex: 1.6; margin-left: 0; }
 }
 
 /* Page title panel, on faint squared paper */
